@@ -926,9 +926,191 @@
       "home": "VfB Stuttgart",
       "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-11-28T17:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "b8048581d05d1ffb84094023a8d1d0ac17de4d5ccc5c1889d23cb1cbb704c47d",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.373,
+      "factors": {
+        "expected_goals": [
+          2.09,
+          1.41
+        ],
+        "probabilities": {
+          "home": 0.533,
+          "draw": 0.215,
+          "away": 0.252
+        },
+        "raw_probabilities": {
+          "home": 0.586,
+          "draw": 0.196,
+          "away": 0.218
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.53,
+          "draw": 0.216,
+          "away": 0.254,
+          "weight": 0.944
+        },
+        "home_advantage": 0.233,
+        "trained_on_matches": 703,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Eintracht Frankfurt: Polizei-Gewerkschaft greift Boss Hellmann an",
+              "description": "Eintracht Frankfurt, erste Bundesliga, Hellmann Axel, Krösche Markus, Ultras, Sport - Leuchtturm Zentral",
+              "published": "2026-11-27T17:30:41+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-polizei-gewerkschaft-greift-boss-hellmann-an-6b084f421c4d5a00bfba04e0"
+            },
+            {
+              "title": "Eintracht Frankfurt: Promis verteidigen Freigang nach Doping-Sperre",
+              "description": "Doping-Missbrauch, Frauen Fußball, Frauen Nationalmannschaften, DFB Frauen Nationalmannschaft, Eintracht Frankfurt, Sport - Leuchtturm Zentral",
+              "published": "2026-11-27T16:50:00+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-promis-verteidigen-freigang-nach-doping-sperre-6b098bdb741a4ef947849fcd"
+            },
+            {
+              "title": "Eintracht Frankfurt: Chatzialexiou macht Ebnoutalib zur Chefsache",
+              "description": "Eintracht Frankfurt, erste Bundesliga, Bundesliga, Sport - Leuchtturm Zentral, Hütter Adi, Hardung Timmo, Chatzialexiou Joti",
+              "published": "2026-11-27T16:27:18+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-chatzialexiou-macht-ebnoutalib-zur-chefsache-6b098cd33d0d9d6539f8fde3"
+            },
+            {
+              "title": "Fußball statt GZSZ: RTL ändert Programm für DFB-Pokal",
+              "description": "Desk-Delta, Team First, Content-Pipeline, newsos-import-bild, gute zeiten schlechte zeiten, DFB Pokal Achtelfinale, KI-Test, Fußball, RTL, Fernsehprogramm, Dynamo Dresden, VfB Stuttgart",
+              "published": "2026-11-27T15:17:31+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/news/fussball-statt-gzsz-rtl-aendert-programm-fuer-dfb-pokal-6b097e7098adb43a8b368733"
+            },
+            {
+              "title": "VfB Stuttgart: Riesen-Rückstand droht: Stuttgarts erster Gipfel um Europa!",
+              "description": "erste Bundesliga, Eintracht Frankfurt, VfB Stuttgart, Fußball, Champions League, Sport - Leuchtturm München",
+              "published": "2026-11-27T15:02:41+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-riesen-rueckstand-droht-stuttgarts-erster-gipfel-um-europa-6b094be23902428a0b429424"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 15
+            }
+          ],
+          "total_matches": 16,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2729,
+          "output_tokens": 418,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1394,
+              "output_tokens": 90
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1335,
+              "output_tokens": 328
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp: 2:1 für den VfB, und zwar mit Ansage, denn wenn in Cannstatt die Hütte voll ist und die Brustring-Truppe loslegt, haben die Schwaben gut die Hälfte der Siegchancen auf ihrer Seite. Favorit sind sie, aber kein Selbstläufer, schließlich reisen die Adler vom Main nicht an, um sich die Neckarwiesen anzuschauen, sondern bringen genug Zug nach vorne mit für mindestens einen eigenen Treffer. Mit gut zwei Toren für die Hausherren und anderthalb für die Hessen riecht das eher nach offenem Schlagabtausch als nach Abnutzungskampf, nur dass am Ende das Ländle einmal öfter jubelt. Wer auf Remis setzt, glaubt auch, dass es in Stuttgart Maultaschen ohne Brühe gibt.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "VfB Stuttgart gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.75,
+        "model_probability": 0.5859,
+        "implied_probability": 0.5714,
+        "edge": 0.0254,
+        "expected_value_eur": 0.21,
+        "stake_eur": 8.45,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0338,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "VfB Stuttgart gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.75,
+          "model_probability": 0.5859,
+          "implied_probability": 0.5714,
+          "edge": 0.0254,
+          "expected_value_eur": 0.47,
+          "stake_eur": 18.48,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "00147776c6048e7ca6f9faf5fab7e042"
     }
   ]
 }

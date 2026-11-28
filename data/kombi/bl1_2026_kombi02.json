@@ -5,8 +5,52 @@
   "type": "kombi",
   "mode": "paper",
   "market": "h2h_90min",
-  "status": "sealed",
+  "status": "revealed",
   "hash": "910f82a8f67ffdc8b96cde35b6cf597a806e7cc8d5e17e428ba0dcfd9f674b7b",
   "sealed_at_utc": "2026-11-28T00:01:35Z",
-  "reveal_after_utc": "2026-11-28T17:30:00Z"
+  "reveal_after_utc": "2026-11-28T17:30:00Z",
+  "legs": [
+    {
+      "home": "Hamburger SV",
+      "away": "FC Bayern München",
+      "kickoff_utc": "2026-11-28T14:30:00Z",
+      "selection": "away",
+      "selection_label": "FC Bayern München gewinnt",
+      "odds_decimal": 1.28,
+      "model_probability": 0.8095,
+      "implied_probability": 0.7812,
+      "edge": 0.0361,
+      "source": "tipico_de",
+      "source_label": "Tipico"
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "selection": "home",
+      "selection_label": "VfB Stuttgart gewinnt",
+      "odds_decimal": 1.8,
+      "model_probability": 0.5859,
+      "implied_probability": 0.5556,
+      "edge": 0.0547,
+      "source": "tipico_de",
+      "source_label": "Tipico"
+    }
+  ],
+  "leg_count": 2,
+  "total_odds": 2.304,
+  "combined_probability": 0.4743,
+  "combined_edge": 0.0928,
+  "stake_eur": 17.78,
+  "potential_payout_eur": 40.97,
+  "staking": {
+    "mode": "fractional_kelly",
+    "bankroll_eur": 1000.0,
+    "kelly_fraction": 0.0711,
+    "applied_kelly_fraction": 0.25,
+    "min_stake_eur": 10.0,
+    "max_stake_eur": 100.0
+  },
+  "created_utc": "2026-11-28T00:01:02Z",
+  "salt": "b0d19e5f4840c94fd7d106cbbbfb018b"
 }
