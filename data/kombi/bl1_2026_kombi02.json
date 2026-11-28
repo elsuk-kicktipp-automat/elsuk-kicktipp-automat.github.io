@@ -21,7 +21,12 @@
       "implied_probability": 0.7812,
       "edge": 0.0361,
       "source": "tipico_de",
-      "source_label": "Tipico"
+      "source_label": "Tipico",
+      "result": [
+        0,
+        0
+      ],
+      "won": false
     },
     {
       "home": "VfB Stuttgart",
@@ -34,7 +39,12 @@
       "implied_probability": 0.5556,
       "edge": 0.0547,
       "source": "tipico_de",
-      "source_label": "Tipico"
+      "source_label": "Tipico",
+      "result": [
+        2,
+        2
+      ],
+      "won": false
     }
   ],
   "leg_count": 2,
@@ -52,5 +62,12 @@
     "max_stake_eur": 100.0
   },
   "created_utc": "2026-11-28T00:01:02Z",
-  "salt": "b0d19e5f4840c94fd7d106cbbbfb018b"
+  "salt": "b0d19e5f4840c94fd7d106cbbbfb018b",
+  "result": {
+    "outcome": "lost",
+    "stake_eur": 17.78,
+    "payout_eur": 0.0,
+    "profit_eur": -17.78,
+    "settled_at_utc": "2026-11-28T19:25:45Z"
+  }
 }

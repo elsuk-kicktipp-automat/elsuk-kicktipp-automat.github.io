@@ -5,45 +5,45 @@
   "stage": "11. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 8,
-  "matches_scored": 5,
-  "matches_open": 1,
+  "matches_scored": 6,
+  "matches_open": 0,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
     "tendency": 2,
-    "miss": 2
+    "miss": 3
   },
   "shadow_points": {
     "most_probable": 4,
     "elo_favorite": 8,
-    "always_draw": 4,
+    "always_draw": 6,
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 5,
-    "elo_favorite": 5,
-    "always_draw": 5,
+    "most_probable": 6,
+    "elo_favorite": 6,
+    "always_draw": 6,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.6859,
+  "brier_avg": 0.7323,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 58.05,
+    "stake_total_eur": 66.5,
     "payout_total_eur": 0.0,
-    "profit_total_eur": -58.05,
+    "profit_total_eur": -66.5,
     "roi": -1.0,
-    "bets_scored": 1,
+    "bets_scored": 2,
     "bets_won": 0,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 68.81,
+      "stake_total_eur": 87.29,
       "payout_total_eur": 52.03,
-      "profit_total_eur": -16.78,
-      "roi": -0.2439,
-      "bets_scored": 5,
+      "profit_total_eur": -35.26,
+      "roi": -0.4039,
+      "bets_scored": 6,
       "bets_won": 3,
       "bankroll_start_eur": 1000.0
     }
@@ -328,7 +328,56 @@
       "home": "VfB Stuttgart",
       "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-11-28T17:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        2
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 2
+      },
+      "brier": 0.9638,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "VfB Stuttgart gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.75,
+        "model_probability": 0.5859,
+        "implied_probability": 0.5714,
+        "edge": 0.0254,
+        "expected_value_eur": 0.21,
+        "stake_eur": 8.45,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0338,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "lost",
+        "stake_eur": 8.45,
+        "payout_eur": 0.0,
+        "profit_eur": -8.45
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 18.48,
+          "payout_eur": 0.0,
+          "profit_eur": -18.48
+        }
+      }
     }
   ]
 }
