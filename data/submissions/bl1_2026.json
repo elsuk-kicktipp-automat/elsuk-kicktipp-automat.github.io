@@ -439,6 +439,11 @@
     },
     {
       "home_key": "vfbstuttgart",
+      "away_key": "eintrachtfrankfurt",
+      "verified_at_utc": "2026-11-28T13:32:41Z"
+    },
+    {
+      "home_key": "vfbstuttgart",
       "away_key": "werderbremen",
       "verified_at_utc": "2026-11-07T13:32:04Z"
     },
