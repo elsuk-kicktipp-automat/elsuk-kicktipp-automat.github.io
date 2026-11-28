@@ -206,33 +206,721 @@
       "home": "1. FC Köln",
       "away": "SV 07 Elversberg",
       "kickoff_utc": "2026-11-28T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "7bb3a159a98a5ea1f36b3b47f64d840dbd0832d0e00e58064f9f8ae9db4e648f",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.262,
+      "factors": {
+        "expected_goals": [
+          1.64,
+          1.21
+        ],
+        "probabilities": {
+          "home": 0.472,
+          "draw": 0.249,
+          "away": 0.279
+        },
+        "raw_probabilities": {
+          "home": 0.375,
+          "draw": 0.233,
+          "away": 0.392
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.478,
+          "draw": 0.25,
+          "away": 0.272,
+          "weight": 0.944
+        },
+        "home_advantage": 0.233,
+        "trained_on_matches": 703,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "1. FC Köln: Sonst geht das Theater wieder los... Sieg-Pflicht für Köln-Trainer René Wagner",
+              "description": "1. FC Köln, erste Bundesliga, Fußball, El Mala Said, Kwasniok Lukas, Kessler Thomas, Spieltag 11, SV Elversberg, RheinEnergieStadion, Sport – Leuchtturm Essen, Trainer",
+              "published": "2026-11-27T17:39:11+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-sonst-geht-das-theater-wieder-los-sieg-pflicht-fuer-koeln-trainer-rene-wagner-6b0937403902428a0b429200"
+            },
+            {
+              "title": "„Er ist heiß“: Weltmeister-Comeback in der Bundesliga?",
+              "description": "Hochkant BILD-Video intern, Pressekonferenz, 1. FC Köln, Zieler Ron-Robert, Schwäbe Marvin, Bundesliga",
+              "published": "2026-11-27T15:28:02+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/er-ist-heiss-weltmeister-comeback-in-der-bundesliga-6b0841bd1c4d5a00bfba02ae"
+            },
+            {
+              "title": "1. FC Köln: Marvin Schwäbe hat Rücken: Dieses Bild macht Köln Hoffnung",
+              "description": "1. FC Köln, Zieler Ron-Robert, zweite Bundesliga, Torwart, Schwäbe Marvin, Sport – Leuchtturm Essen, SV Elversberg",
+              "published": "2026-11-27T11:06:15+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-marvin-schwaebe-hat-ruecken-dieses-bild-macht-koeln-hoffnung-6b093b553902428a0b429256"
+            },
+            {
+              "title": "SV Elversberg vor Köln: Trainer Wagner hat ein Luxusproblem.",
+              "description": "SV Elversberg, Fußball, zweite Bundesliga, Saarland, Bundesliga, Sport - Leuchtturm Zentral, 1. FC Köln, Bundesliga bei BILD",
+              "published": "2026-11-27T10:52:43+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/sv-elversberg-vor-koeln-trainer-wagner-hat-ein-luxusproblem-6b092f584f5d4fcd0acd2b22"
+            },
+            {
+              "title": "1. FC Köln: Weiter kein Startelf-Kandidat: Rätsel um Köln-Star Ragnar Ache",
+              "description": "1. FC Köln, erste Bundesliga, Fußball, El Mala Said, Ache Ragnar, Sport – Leuchtturm Essen, SV Elversberg",
+              "published": "2026-11-27T08:54:33+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-weiter-kein-startelf-kandidat-raetsel-um-koeln-star-ragnar-ache-6b07ee877af5dee5d20ac41f"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 9
+            }
+          ],
+          "total_matches": 9,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2738,
+          "output_tokens": 534,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1407,
+              "output_tokens": 222
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1331,
+              "output_tokens": 312
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für den Effzeh, so einfach ist das: Wenn der Geißbock in Müngersdorf vor der vollen Südkurve aufläuft, ist Köln der Favorit, aber kein übermächtiger. Knapp die Hälfte der Wahrscheinlichkeit spricht für einen Heimsieg, und die Saarländer aus Elversberg bringen genug Biss mit, um selbst ein, zwei Mal einzunetzen. Rechnet also mit einem offenen Schlagabtausch mit Toren auf beiden Seiten, bei dem die Rot-Weißen am Ende das kleine Plus an Wucht haben. Wer in Köln trotzdem schon vor dem Anpfiff das Kölsch für die Sause kaltstellt, sollte nicht vergessen, dass der Gast von der Kaiserlinde schon größere Feste gecrasht hat.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FC Köln gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.97,
+        "model_probability": 0.3748,
+        "implied_probability": 0.5076,
+        "edge": -0.2616,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "1. FC Köln gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.97,
+          "model_probability": 0.3748,
+          "implied_probability": 0.5076,
+          "edge": -0.2616,
+          "expected_value_eur": -1.68,
+          "stake_eur": 6.42,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "7007711719dca22033e51336d19421fa"
     },
     {
       "home": "1. FSV Mainz 05",
       "away": "1. FC Union Berlin",
       "kickoff_utc": "2026-11-28T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "445c6eb518377fc13a74ba49b3ac61e8a28d22024b9a0d96e052ba1d723dbf1e",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.617,
+      "factors": {
+        "expected_goals": [
+          2.11,
+          0.96
+        ],
+        "probabilities": {
+          "home": 0.641,
+          "draw": 0.203,
+          "away": 0.156
+        },
+        "raw_probabilities": {
+          "home": 0.578,
+          "draw": 0.226,
+          "away": 0.196
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.645,
+          "draw": 0.201,
+          "away": 0.154,
+          "weight": 0.944
+        },
+        "home_advantage": 0.233,
+        "trained_on_matches": 703,
+        "news_checked": 3,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Union Berlin: Christopher Trimmel: Wird der Kapitän zum Trainer-Retter?",
+              "description": "1. FC Union Berlin, Trimmel Christopher, Trainer, Fußball, Sport - Leuchtturm Berlin, Sport-Tag im Ticker, Bundesliga, Mainz 05, Koch Matthias",
+              "published": "2026-11-27T13:56:25+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/union-berlin-christopher-trimmel-wird-der-kapitaen-zum-trainer-retter-6b097ae33d0d9d6539f8fb4c"
+            },
+            {
+              "title": "Union Berlin: Trainer Jens Härtel im Januar zurück zur U19",
+              "description": "1. FC Union Berlin, Diskriminierung, Trainer, Fußball, comeback, Sport - Leuchtturm Berlin, Sport-Tag im Ticker, Rassismus, Nachwuchstrainer, Bundesliga, Talent, Koch Matthias",
+              "published": "2026-11-27T10:13:05+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/union-berlin-trainer-jens-haertel-im-januar-zurueck-zur-u19-6b0947f646039c5f0be5bf25"
+            },
+            {
+              "title": "Union Berlin: Das sagt Lustrinelli vor dem Schweiz-Duell über Fischer",
+              "description": "1. FC Union Berlin, Fußball, erste Bundesliga, Fischer Urs, Sport-Tag im Ticker, Mainz 05, Khedira Rani, Uduokhai-Felix-Ohis, Sport - Leuchtturm Berlin, Trainer, Schweiz, Thun",
+              "published": "2026-11-26T16:51:55+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/union-berlin-das-sagt-lustrinelli-vor-dem-schweiz-duell-ueber-fischer-6b0848260df5a2a9b72882c5"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 3
+            }
+          ],
+          "total_matches": 3,
+          "returned": 3,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2572,
+          "output_tokens": 624,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1231,
+              "output_tokens": 330
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1341,
+              "output_tokens": 294
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp: 2:1 für Mainz, und wer am Bruchweg-Erbe zweifelt, darf sich gern in der MEWA Arena eines Besseren belehren lassen. Die Nullfünfer gehen als klarer Favorit ins Rennen, knapp zwei Drittel spricht für einen Heimsieg, und rund zwei Treffer der Rheinhessen liegen förmlich in der Luft. Die Eisernen aus Köpenick werden sich natürlich nicht kampflos ergeben und dürften ihr Tor auch schießen, schließlich ist Union nicht für weiße Fahnen bekannt. Am Ende aber sollte rot-weiße Fastnachtsstimmung herrschen, und die Berliner treten die lange Heimfahrt an die Alte Försterei mit leeren Händen an.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          0
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FSV Mainz 05 gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.45,
+        "model_probability": 0.5778,
+        "implied_probability": 0.6897,
+        "edge": -0.1622,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "1. FSV Mainz 05 gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.45,
+          "model_probability": 0.5778,
+          "implied_probability": 0.6897,
+          "edge": -0.1622,
+          "expected_value_eur": -2.92,
+          "stake_eur": 18.02,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "9ca797cfadc071ed3a7efc000d3557f9"
     },
     {
       "home": "Hamburger SV",
       "away": "FC Bayern München",
       "kickoff_utc": "2026-11-28T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "770569cd74fe1555bc6dcfcb2b4dfc058996d1bdbb0037a99d16368caff07ede",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.751,
+      "factors": {
+        "expected_goals": [
+          1.0,
+          2.6
+        ],
+        "probabilities": {
+          "home": 0.116,
+          "draw": 0.16,
+          "away": 0.724
+        },
+        "raw_probabilities": {
+          "home": 0.071,
+          "draw": 0.119,
+          "away": 0.809
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.119,
+          "draw": 0.162,
+          "away": 0.719,
+          "weight": 0.944
+        },
+        "home_advantage": 0.233,
+        "trained_on_matches": 703,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Regionalliga-Reform: Darum knirscht's zwischen dem FC Bayern und BFV-Boss Kern",
+              "description": "Sport - Leuchtturm Leipzig, FC Bayern München, DFB, Regionalliga, Wut, aufstieg, dritte Liga, Fans, Regionalliga Bayern",
+              "published": "2026-11-28T11:29:48+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/regionalliga-reform-darum-knirschts-zwischen-dem-fc-bayern-und-bfv-boss-kern-6b0804ce0307d967a6b52bc3"
+            },
+            {
+              "title": "Harte Analyse vom Insider: „Ohne Kane und Olise ist Bayern keine Spitzenmannschaft“",
+              "description": "Bayern Insider, FC Bayern München, Hochkant BILD-Video intern, erste Bundesliga, Bundesliga, Harry Kane, Olise Michael, clipout",
+              "published": "2026-11-28T11:22:01+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/harte-analyse-vom-insider-ohne-kane-und-olise-ist-bayern-keine-spitzenmannschaft-6b0851c70df5a2a9b7288445"
+            },
+            {
+              "title": "FC Bayern: Neue Sturm-Option für Vincent Kompany!",
+              "description": "FC Bayern München, Champions League, erste Bundesliga, Kompany Vincent, Musiala Jamal, Sport - Leuchtturm München, Gnabry Serge, Davies Alphonso, TorAlarm Top-News, Harry Kane, Saibari Ismael, Olise Michael, DFB Pokal, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-11-28T10:31:25+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-neue-sturm-option-fuer-vincent-kompany-6b09b9243d0d9d6539f908a0"
+            },
+            {
+              "title": "MLS: Debakel-Aus für Lionel Messi und Miami!",
+              "description": "Major League Soccer, Müller Thomas, FC Bayern München, Messi Lionel, Inter Miami CF, Playoffs, Aufmacher-Bereich",
+              "published": "2026-11-28T09:57:52+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/mls-debakel-aus-fuer-lionel-messi-und-miami-6b0a881a741a4ef94784b104"
+            },
+            {
+              "title": "Kolumne „Nachgehakt“: „Fall Musiala“ zeigt, wie pervers der Fußball geworden ist",
+              "description": "FC Bayern München, erste Bundesliga, Musiala Jamal, Hoeneß Uli, spielertransfer, Rummenigge Karl-Heinz, Aufmacher-Bereich, super-a-teaser, quad-teaser",
+              "published": "2026-11-28T09:03:28+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/kolumne-nachgehakt-fall-musiala-zeigt-wie-pervers-der-fussball-geworden-ist-6b093a0b3902428a0b42923a"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 3
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 45
+            }
+          ],
+          "total_matches": 48,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2754,
+          "output_tokens": 323,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1431,
+              "output_tokens": 91
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1323,
+              "output_tokens": 232
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "1:2 heißt mein Tipp, und wer im Volkspark auf eine Sensation hofft, sollte den Glühwein lieber gleich doppelt bestellen. Die Bayern reisen als klarer Favorit an die Elbe, mit gut 70 Prozent Siegchance, und da passt kein Blatt zwischen Rekordmeister und Wettbüros. Der Dino wird sich vor eigenem Publikum nicht kampflos ergeben, ein Ehrentreffer für die Rothosen ist absolut drin. Am Ende dürfte aber das Rot aus dem Süden den Ton angeben und die Punkte gen München mitnehmen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          2
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "FC Bayern München gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.33,
+        "model_probability": 0.8095,
+        "implied_probability": 0.7519,
+        "edge": 0.0766,
+        "expected_value_eur": 4.45,
+        "stake_eur": 58.05,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.2322,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "FC Bayern München gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.33,
+          "model_probability": 0.8095,
+          "implied_probability": 0.7519,
+          "edge": 0.0766,
+          "expected_value_eur": 1.92,
+          "stake_eur": 25.0,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "234bea6a56dcb3eea300d35544f62bbe"
     },
     {
       "home": "SC Paderborn 07",
       "away": "FC Schalke 04",
       "kickoff_utc": "2026-11-28T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "252ce97c78afcc7590378ca3eb381e13af1f00dac97fc7ef56bfb3b9d1611616",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        0
+      ],
+      "advance_tip": null,
+      "expected_points": 1.037,
+      "factors": {
+        "expected_goals": [
+          1.22,
+          1.2
+        ],
+        "probabilities": {
+          "home": 0.363,
+          "draw": 0.282,
+          "away": 0.355
+        },
+        "raw_probabilities": {
+          "home": 0.321,
+          "draw": 0.458,
+          "away": 0.22
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.366,
+          "draw": 0.271,
+          "away": 0.363,
+          "weight": 0.944
+        },
+        "home_advantage": 0.233,
+        "trained_on_matches": 703,
+        "news_checked": 2,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Schluss mit Phrasen: Heute hat Schalke 04 keine Ausreden mehr!",
+              "description": "FC Schalke, Sport – Leuchtturm Essen, Paderborn, SC Paderborn 07, Energieteam Arena, Kitsch Christian, Muslic Miron, Karaman-Kenan, Karius Loris, Sportarten, Sport, Sport, Sportbegriffe, abstieg, Abstiegskampf, Fußball, DFB, Fussball Bundesliga, erste Bundesliga, Bundesliga, Bundesliga bei BiLD, Bundesliga bei BILD, Bundesliga der Samstag",
+              "published": "2026-11-28T05:04:50+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/schluss-mit-phrasen-heute-hat-schalke-04-keine-ausreden-mehr-6b08b4fa1c4d5a00bfba0bcf"
+            },
+            {
+              "title": "1. FC Magdeburg: Sportchef Jaekel verrät Details über Wutrede, die die Wende einleitete",
+              "description": "zweite Bundesliga, Magdeburg, Sport-Tag im Ticker, 1. FC Magdeburg, Magdeburg regional, Sport - Leuchtturm Leipzig, SC Paderborn 07",
+              "published": "2026-11-27T05:07:29+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-magdeburg-sportchef-jaekel-verraet-details-ueber-wutrede-die-die-wende-einleitete-6b07ff340307d967a6b52ae4"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 2
+            }
+          ],
+          "total_matches": 2,
+          "returned": 2,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2504,
+          "output_tokens": 423,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1173,
+              "output_tokens": 93
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1331,
+              "output_tokens": 330
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Ich tippe ein knappes 1:0 für den SCP, und das mit vollem Bewusstsein, dass hier zwei Teams auf Augenhöhe in die Benteler-Arena einlaufen: 36 zu 36 Prozent, gerechter kann man den Kuchen nicht aufteilen. Beide Seiten bringen rund ein Tor pro Spiel mit nach Ostwestfalen, das riecht eher nach Abnutzungskampf als nach Torfestival. Die Königsblauen reisen mit ihrer ganzen Ruhrpott-Wucht und reichlich Tradition im Gepäck an, aber in Paderborn hat schon mancher große Name gemerkt, dass Tradition allein keine Tore schießt. Am Ende gebe ich dem Heimvorteil den Zuschlag: ein dreckiges Tor, danach Beton anrühren, und der Abend gehört den Blau-Schwarzen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Paderborn 07 gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.65,
+        "model_probability": 0.3214,
+        "implied_probability": 0.3774,
+        "edge": -0.1483,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "SC Paderborn 07 gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.65,
+          "model_probability": 0.3214,
+          "implied_probability": 0.3774,
+          "edge": -0.1483,
+          "expected_value_eur": -0.74,
+          "stake_eur": 5.0,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "50a4f633a454264ce2426354afd33af7"
     },
     {
       "home": "VfB Stuttgart",
