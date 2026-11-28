@@ -233,6 +233,14 @@
       "status": "sealed",
       "hash": "252ce97c78afcc7590378ca3eb381e13af1f00dac97fc7ef56bfb3b9d1611616",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "Eintracht Frankfurt",
+      "kickoff_utc": "2026-11-28T17:30:00Z",
+      "status": "sealed",
+      "hash": "b8048581d05d1ffb84094023a8d1d0ac17de4d5ccc5c1889d23cb1cbb704c47d",
+      "paper_bet_status": "sealed"
     }
   ]
 }
