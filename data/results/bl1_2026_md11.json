@@ -5,13 +5,13 @@
   "stage": "11. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 8,
-  "matches_scored": 7,
-  "matches_open": 2,
+  "matches_scored": 8,
+  "matches_open": 1,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
     "tendency": 2,
-    "miss": 4
+    "miss": 5
   },
   "shadow_points": {
     "most_probable": 6,
@@ -20,12 +20,12 @@
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 7,
-    "elo_favorite": 7,
-    "always_draw": 7,
+    "most_probable": 8,
+    "elo_favorite": 8,
+    "always_draw": 8,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.7467,
+  "brier_avg": 0.762,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,11 +39,11 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 94.76,
+      "stake_total_eur": 109.65,
       "payout_total_eur": 52.03,
-      "profit_total_eur": -42.73,
-      "roi": -0.4509,
-      "bets_scored": 7,
+      "profit_total_eur": -57.62,
+      "roi": -0.5255,
+      "bets_scored": 8,
       "bets_won": 3,
       "bankroll_start_eur": 1000.0
     }
@@ -438,7 +438,56 @@
       "home": "TSG Hoffenheim",
       "away": "FC Augsburg",
       "kickoff_utc": "2026-11-29T16:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        0,
+        4
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.8688,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "TSG Hoffenheim gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.8,
+        "model_probability": 0.5231,
+        "implied_probability": 0.5556,
+        "edge": -0.0585,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 14.89,
+          "payout_eur": 0.0,
+          "profit_eur": -14.89
+        }
+      }
     },
     {
       "home": "Borussia Dortmund",
