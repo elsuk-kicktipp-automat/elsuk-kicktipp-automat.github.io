@@ -144,6 +144,11 @@
     },
     {
       "home_key": "borussiadortmund",
+      "away_key": "bayer04leverkusen",
+      "verified_at_utc": "2026-11-29T14:32:53Z"
+    },
+    {
+      "home_key": "borussiadortmund",
       "away_key": "eintrachtfrankfurt",
       "verified_at_utc": "2026-10-24T12:32:04Z"
     },
