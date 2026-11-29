@@ -1127,6 +1127,14 @@
       "status": "sealed",
       "hash": "199762218fdbea24b1248c732866814c4d9a9d2e4be1b414da2dc47afc5e8e62",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "Bayer 04 Leverkusen",
+      "kickoff_utc": "2026-11-29T18:30:00Z",
+      "status": "sealed",
+      "hash": "20933218ef26c927716cb71f3fe74b6086b621d6e38ec9c30e4152a0c01f6f9e",
+      "paper_bet_status": "sealed"
     }
   ]
 }
