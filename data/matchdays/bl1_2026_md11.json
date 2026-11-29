@@ -1116,9 +1116,191 @@
       "home": "SC Freiburg",
       "away": "RB Leipzig",
       "kickoff_utc": "2026-11-29T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "60b522567588f8563108fcb975d59e99785a82c91c0ed95998a535a6f034f239",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.037,
+      "factors": {
+        "expected_goals": [
+          1.49,
+          1.52
+        ],
+        "probabilities": {
+          "home": 0.366,
+          "draw": 0.255,
+          "away": 0.38
+        },
+        "raw_probabilities": {
+          "home": 0.365,
+          "draw": 0.241,
+          "away": 0.393
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.366,
+          "draw": 0.256,
+          "away": 0.379,
+          "weight": 0.947
+        },
+        "home_advantage": 0.256,
+        "trained_on_matches": 708,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Erfolgreich umgeschult: Schusters Anteil an Iriés Aufschwung",
+              "description": "Beim SC Freiburg wird immer wieder die Breite des Kaders betont, jede Position ist nahezu gleichwertig doppelt besetzt. Das gilt auch auf rechts außen: Cyriaque Irié macht Niklas Beste immer mehr Konkurrenz.",
+              "published": "2026-11-29T08:39:49+00:00",
+              "source": "kicker",
+              "source_label": "Kicker",
+              "url": "https://www.kicker.de/erfolgreich-umgeschult-schusters-anteil-an-iries-aufschwung-1275826/artikel#omrss"
+            },
+            {
+              "title": "RB Leipzig will nach oben: Meister-Ansage vor Spitzenspiel in Freiburg",
+              "description": "RB Leipzig, erste Bundesliga, Sport-Tag im Ticker, Demichelis Martin, Champions League, Sport - Leuchtturm Leipzig, SC Freiburg",
+              "published": "2026-11-28T13:00:02+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/rb-leipzig-will-nach-oben-meister-ansage-vor-spitzenspiel-in-freiburg-6b0820357af5dee5d20acbf8"
+            },
+            {
+              "title": "RB Leipzig: Estéve fit für Freiburg! Was Demichelis jetzt von Nkunku fordert",
+              "description": "RB Leipzig, erste Bundesliga, Sport-Tag im Ticker, Demichelis Martin, spielertransfer, Sport - Leuchtturm Leipzig, Nkunku Christopher, SC Freiburg",
+              "published": "2026-11-27T17:19:00+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/rb-leipzig-esteve-fit-fuer-freiburg-was-demichelis-jetzt-von-nkunku-fordert-6b09a5563d0d9d6539f9016d"
+            },
+            {
+              "title": "Bayer Leverkusen: Erst BVB, dann RB: Der doppelte Titel-Test für Bayer 04 in 3 Tagen",
+              "description": "Bayer Leverkusen, Sport – Leuchtturm Essen, RB Leipzig, Borussia Dortmund",
+              "published": "2026-11-27T15:25:17+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bayer-leverkusen-erst-bvb-dann-rb-der-doppelte-titel-test-fuer-bayer-04-in-3-tagen-6b09481b46039c5f0be5bf2e"
+            },
+            {
+              "title": "SC Freiburg: Scherhant freut sich auf Duell der Klopp-Helden",
+              "description": "erste Bundesliga, Klopp Jürgen, Fußball, Deutsche Nationalmannschaft, DFB, Gruda Brajan, Sport - Leuchtturm Zentral",
+              "published": "2026-11-27T12:00:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/sc-freiburg-scherhant-freut-sich-auf-duell-der-klopp-helden-6b08dc8a1c4d5a00bfba0c5c"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 4
+            }
+          ],
+          "total_matches": 6,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2718,
+          "output_tokens": 418,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1395,
+              "output_tokens": 87
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1323,
+              "output_tokens": 331
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Ich tippe 1:2 für die Roten Bullen, aber mit dem Taschentuch in der Hand, denn im Breisgau treffen sich hier zwei Teams auf Augenhöhe, und Leipzig hat gerade mal einen Hauch Vorsprung. Beide Seiten bringen genug Offensivdrang mit, um im Europa-Park-Stadion für ein, zwei Tore pro Nase zu sorgen, ein Abnutzungskampf mit Nullnummer wäre fast schon Verschwendung. Die Freiburger werden mit ihrem Heimpublikum im Rücken alles reinwerfen, was der Schwarzwald hergibt, und ein Remis kann man ihnen keineswegs ausreden. Am Ende hat aber der Gast aus Sachsen den Tick mehr Wucht nach vorne, darum mein Tipp auf einen knappen Auswärtssieg in einer engen Kiste.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "RB Leipzig gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.5,
+        "model_probability": 0.3932,
+        "implied_probability": 0.4,
+        "edge": -0.0169,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "RB Leipzig gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.5,
+          "model_probability": 0.3932,
+          "implied_probability": 0.4,
+          "edge": -0.0169,
+          "expected_value_eur": -0.13,
+          "stake_eur": 7.47,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "554d93d7156e64b5d55c376a111b450e"
     },
     {
       "home": "TSG Hoffenheim",
