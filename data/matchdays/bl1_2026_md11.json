@@ -1111,6 +1111,14 @@
         }
       },
       "salt": "00147776c6048e7ca6f9faf5fab7e042"
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "RB Leipzig",
+      "kickoff_utc": "2026-11-29T14:30:00Z",
+      "status": "sealed",
+      "hash": "60b522567588f8563108fcb975d59e99785a82c91c0ed95998a535a6f034f239",
+      "paper_bet_status": "sealed"
     }
   ]
 }
