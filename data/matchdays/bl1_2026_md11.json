@@ -1119,6 +1119,14 @@
       "status": "sealed",
       "hash": "60b522567588f8563108fcb975d59e99785a82c91c0ed95998a535a6f034f239",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "TSG Hoffenheim",
+      "away": "FC Augsburg",
+      "kickoff_utc": "2026-11-29T16:30:00Z",
+      "status": "sealed",
+      "hash": "199762218fdbea24b1248c732866814c4d9a9d2e4be1b414da2dc47afc5e8e62",
+      "paper_bet_status": "sealed"
     }
   ]
 }
