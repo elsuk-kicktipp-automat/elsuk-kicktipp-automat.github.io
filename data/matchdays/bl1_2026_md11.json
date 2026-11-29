@@ -1480,9 +1480,167 @@
       "home": "Borussia Dortmund",
       "away": "Bayer 04 Leverkusen",
       "kickoff_utc": "2026-11-29T18:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "20933218ef26c927716cb71f3fe74b6086b621d6e38ec9c30e4152a0c01f6f9e",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.213,
+      "factors": {
+        "expected_goals": [
+          1.75,
+          1.39
+        ],
+        "probabilities": {
+          "home": 0.456,
+          "draw": 0.244,
+          "away": 0.3
+        },
+        "raw_probabilities": {
+          "home": 0.549,
+          "draw": 0.231,
+          "away": 0.22
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.451,
+          "draw": 0.244,
+          "away": 0.305,
+          "weight": 0.947
+        },
+        "home_advantage": 0.256,
+        "trained_on_matches": 708,
+        "news_checked": 2,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Schalke-Trainer verschweigt eigene Fehler: Muslic hat ausgezaubert!",
+              "description": "FC Schalke, Sport – Leuchtturm Essen, Kitsch Christian, Backhaus Max, Klemm Constantin, Muslic Miron, Dzeko Edin, Borussia Dortmund, Derby, Paderborn, SC Paderborn 07, Sportarten, Sport, Sport, Sportbegriffe, Fußball, DFB, Fussball Bundesliga, erste Bundesliga, abstieg, Abstiegskampf, Bundesliga, Bundesliga bei BILD, Bundesliga der Samstag, Bundesliga der Sonntag, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-11-29T13:31:18+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/schalke-trainer-verschweigt-eigene-fehler-muslic-hat-ausgezaubert-6b0b369c7df78695bac97337"
+            },
+            {
+              "title": "Bundesliga: Alle Infos und Aufstellungen zum 11. Spieltag – Bayern-Superstar fehlt",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, Bundesliga, Bundesliga Spielbegegnung",
+              "published": "2026-11-28T13:24:18+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-alle-infos-und-aufstellungen-zum-11-spieltag-bayern-superstar-fehlt-6b0944733902428a0b429326"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 2
+            }
+          ],
+          "total_matches": 2,
+          "returned": 2,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2548,
+          "output_tokens": 353,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1209,
+              "output_tokens": 81
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1339,
+              "output_tokens": 272
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für Schwarz-Gelb, und zwar mit breiter Brust: Wenn der BVB im Signal Iduna Park vor der Gelben Wand loslegt, hat die Borussia mit 46 Prozent Siegchance klar die besseren Karten. Ein Selbstläufer wird das trotzdem nicht, denn die Werkself aus Leverkusen bringt genug Wumms mit, um selbst einmal einzunetzen. Beide Seiten dürften kräftig nach vorne spielen, das riecht eher nach offenem Schlagabtausch als nach Abnutzungskampf. Am Ende sollte Dortmund aber einmal mehr jubeln, und die Leverkusener fahren mit hängenden Köpfen zurück ins Rheinland.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Borussia Dortmund gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.05,
+        "model_probability": 0.5489,
+        "implied_probability": 0.4878,
+        "edge": 0.1253,
+        "expected_value_eur": 3.74,
+        "stake_eur": 29.84,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1194,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "Borussia Dortmund gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.05,
+          "model_probability": 0.5489,
+          "implied_probability": 0.4878,
+          "edge": 0.1253,
+          "expected_value_eur": 2.05,
+          "stake_eur": 16.37,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "204555a3f4612545c5315af089d42140"
     }
   ]
 }
