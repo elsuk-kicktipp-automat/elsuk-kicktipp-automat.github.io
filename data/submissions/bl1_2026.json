@@ -364,6 +364,11 @@
     },
     {
       "home_key": "scfreiburg",
+      "away_key": "rbleipzig",
+      "verified_at_utc": "2026-11-29T10:32:58Z"
+    },
+    {
+      "home_key": "scfreiburg",
       "away_key": "werderbremen",
       "verified_at_utc": "2026-08-30T09:31:47Z"
     },
