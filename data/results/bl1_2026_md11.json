@@ -5,13 +5,13 @@
   "stage": "11. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 8,
-  "matches_scored": 8,
-  "matches_open": 1,
+  "matches_scored": 9,
+  "matches_open": 0,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
     "tendency": 2,
-    "miss": 5
+    "miss": 6
   },
   "shadow_points": {
     "most_probable": 6,
@@ -20,30 +20,30 @@
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 8,
-    "elo_favorite": 8,
-    "always_draw": 8,
+    "most_probable": 9,
+    "elo_favorite": 9,
+    "always_draw": 9,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.762,
+  "brier_avg": 0.7615,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 66.5,
+    "stake_total_eur": 96.34,
     "payout_total_eur": 0.0,
-    "profit_total_eur": -66.5,
+    "profit_total_eur": -96.34,
     "roi": -1.0,
-    "bets_scored": 2,
+    "bets_scored": 3,
     "bets_won": 0,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 109.65,
+      "stake_total_eur": 126.02,
       "payout_total_eur": 52.03,
-      "profit_total_eur": -57.62,
-      "roi": -0.5255,
-      "bets_scored": 8,
+      "profit_total_eur": -73.99,
+      "roi": -0.5871,
+      "bets_scored": 9,
       "bets_won": 3,
       "bankroll_start_eur": 1000.0
     }
@@ -493,7 +493,56 @@
       "home": "Borussia Dortmund",
       "away": "Bayer 04 Leverkusen",
       "kickoff_utc": "2026-11-29T18:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        1,
+        2
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.7575,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Borussia Dortmund gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.05,
+        "model_probability": 0.5489,
+        "implied_probability": 0.4878,
+        "edge": 0.1253,
+        "expected_value_eur": 3.74,
+        "stake_eur": 29.84,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1194,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "lost",
+        "stake_eur": 29.84,
+        "payout_eur": 0.0,
+        "profit_eur": -29.84
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 16.37,
+          "payout_eur": 0.0,
+          "profit_eur": -16.37
+        }
+      }
     }
   ]
 }
