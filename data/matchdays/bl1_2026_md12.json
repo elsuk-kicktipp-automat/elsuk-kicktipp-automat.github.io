@@ -16,9 +16,191 @@
       "home": "FC Bayern München",
       "away": "SC Paderborn 07",
       "kickoff_utc": "2026-12-04T19:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "de9a2960f0631a3978674c5de839b12db90f754862e2d0478fe9dd366a56dfdf",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        3,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.948,
+      "factors": {
+        "expected_goals": [
+          3.33,
+          1.02
+        ],
+        "probabilities": {
+          "home": 0.831,
+          "draw": 0.105,
+          "away": 0.064
+        },
+        "raw_probabilities": {
+          "home": 0.824,
+          "draw": 0.113,
+          "away": 0.064
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.832,
+          "draw": 0.104,
+          "away": 0.064,
+          "weight": 0.948
+        },
+        "home_advantage": 0.244,
+        "trained_on_matches": 711,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "FC Bayern nur auf Platz 6: Die ehrlichste Tabelle der Bundesliga",
+              "description": "FC Bayern München, Borussia Dortmund, Borussia Mönchengladbach, Hamburger SV, Eintracht Frankfurt, Bayer Leverkusen, Sport – Leuchtturm Essen, FC Schalke, VfB Stuttgart, SC Freiburg, Kovac Niko, 1. FC Köln, Werder Bremen",
+              "published": "2026-12-04T15:45:01+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-nur-auf-platz-6-die-ehrlichste-tabelle-der-bundesliga-6b0fed5039eb86163fa35a4c"
+            },
+            {
+              "title": "FC Bayern: Beim letzten Mal zürnte Hoeneß – Droht den Bayern wieder Schiri-Ärger?",
+              "description": "FC Bayern München, Bundesliga, erste Bundesliga, Schwalbe, Schiedsrichter, rote Karte, Kompany Vincent, Hoeneß Uli, Sport - Leuchtturm München, Allianz Arena, DFB",
+              "published": "2026-12-04T13:52:25+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-beim-letzten-mal-zuernte-hoeness-droht-den-bayern-wieder-schiri-aerger-6b12a817ddca4313c1253183"
+            },
+            {
+              "title": "FC Bayern will Union-Toptalent (16) im Winter kaufen!",
+              "description": "erste Bundesliga, FC Bayern München, Kompany Vincent, spielertransfer, Fußball, Sport - Leuchtturm München, Sport - Leuchtturm Berlin, TorAlarm Top-News, Eberl Max, DFB Pokal, 1. FC Union Berlin, Musiala Jamal, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-04T11:31:14+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-eberl-und-kompany-wollen-union-toptalent-linus-guether-16-im-winter-holen-6b11d8165dd56e60f2c8c3e4"
+            },
+            {
+              "title": "FC Bayern: Lewandowski kann sich Rückkehr als Ersatz von Harry Kane vorstellen",
+              "description": "spielertransfer, Lewandowski Robert, FC Bayern München, Major League Soccer, FC Barcelona, Fußball, Bundesliga, Sport - Leuchtturm München, Aufmacher-Bereich, quad-teaser, super-a-teaser",
+              "published": "2026-12-04T11:30:19+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-lewandowski-kann-sich-rueckkehr-als-ersatz-von-harry-kane-vorstellen-6b11829e5dd56e60f2c8bda8"
+            },
+            {
+              "title": "FC Bayern: Kompany warnt seine Stars vor Paderborn nach dem 8:1 gegen Schalke!",
+              "description": "erste Bundesliga, FC Bayern München, Kompany Vincent, Fußball, Champions League, Sport - Leuchtturm München, SC Paderborn 07, TorAlarm Top-News, DFB Pokal, Neuer Manuel, Kimmich Joshua, Harry Kane, Saibari Ismael, Gnabry Serge, Davies Alphonso, Laimer Konrad, Musiala Jamal",
+              "published": "2026-12-04T09:47:07+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-kompany-warnt-seine-stars-vor-paderborn-nach-dem-8-1-gegen-schalke-6b1155dad08af517bfabb99a"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 14
+            }
+          ],
+          "total_matches": 15,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2958,
+          "output_tokens": 346,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1630,
+              "output_tokens": 82
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1328,
+              "output_tokens": 264
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "3:1 für die Bayern – und wer in der Allianz Arena auf eine Paderborner Sensation wettet, hat vermutlich auch schon mal gegen den Sonnenaufgang gesetzt. Der Rekordmeister geht als haushoher Favorit in dieses Duell, mit gut 83 Prozent Siegchance ist das eine ziemlich klare Rollenverteilung zwischen Isar und Ostwestfalen. Rund drei Tore traut man den Roten zu, also eher Torfestival als Abwehrschlacht. Den einen Treffer für die Ostwestfalen lassen wir trotzdem stehen, denn ganz ohne Gegenwehr reisen die Paderborner sicher nicht nach Fröttmaning.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          3,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Bayern München gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.14,
+        "model_probability": 0.8236,
+        "implied_probability": 0.8772,
+        "edge": -0.0611,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "FC Bayern München gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.14,
+          "model_probability": 0.8236,
+          "implied_probability": 0.8772,
+          "edge": -0.0611,
+          "expected_value_eur": -1.53,
+          "stake_eur": 25.0,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "099607d4f6ea1476bd243a3d21c30e3c"
     }
   ]
 }
