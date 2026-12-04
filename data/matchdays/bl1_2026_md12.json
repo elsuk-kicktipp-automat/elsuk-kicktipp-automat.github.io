@@ -1,0 +1,24 @@
+{
+  "competition": "bl1",
+  "season": 2026,
+  "matchday": 12,
+  "stage": "12. Spieltag",
+  "model_version": "dixon-coles-elo-3-market-llm-news",
+  "kicktipp_scheme": {
+    "exact": 4,
+    "goal_diff": 3,
+    "tendency": 2,
+    "advance": 2
+  },
+  "sealed_at_utc": "2026-12-04T15:31:45Z",
+  "matches": [
+    {
+      "home": "FC Bayern München",
+      "away": "SC Paderborn 07",
+      "kickoff_utc": "2026-12-04T19:30:00Z",
+      "status": "sealed",
+      "hash": "de9a2960f0631a3978674c5de839b12db90f754862e2d0478fe9dd366a56dfdf",
+      "paper_bet_status": "sealed"
+    }
+  ]
+}
