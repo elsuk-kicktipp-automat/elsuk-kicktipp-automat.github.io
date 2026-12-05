@@ -5,27 +5,27 @@
   "stage": "12. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 6,
-  "matches_scored": 4,
-  "matches_open": 3,
+  "matches_scored": 6,
+  "matches_open": 1,
   "hits": {
     "exact": 0,
     "goal_diff": 0,
     "tendency": 3,
-    "miss": 1
+    "miss": 3
   },
   "shadow_points": {
-    "most_probable": 4,
+    "most_probable": 8,
     "elo_favorite": 7,
-    "always_draw": 0,
-    "llm_adjusted": 0
-  },
-  "shadow_matches": {
-    "most_probable": 4,
-    "elo_favorite": 4,
     "always_draw": 4,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.415,
+  "shadow_matches": {
+    "most_probable": 6,
+    "elo_favorite": 6,
+    "always_draw": 6,
+    "llm_adjusted": 0
+  },
+  "brier_avg": 0.5407,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,11 +39,11 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 83.92,
+      "stake_total_eur": 107.66,
       "payout_total_eur": 85.45,
-      "profit_total_eur": 1.53,
-      "roi": 0.0182,
-      "bets_scored": 4,
+      "profit_total_eur": -22.21,
+      "roi": -0.2063,
+      "bets_scored": 6,
       "bets_won": 3,
       "bankroll_start_eur": 1000.0
     }
@@ -108,7 +108,56 @@
       "home": "1. FC Union Berlin",
       "away": "Hamburger SV",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        0
+      ],
+      "result": [
+        1,
+        2
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.6725,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FC Union Berlin gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 2.4,
+        "model_probability": 0.4059,
+        "implied_probability": 0.4167,
+        "edge": -0.0259,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 8.19,
+          "payout_eur": 0.0,
+          "profit_eur": -8.19
+        }
+      }
     },
     {
       "home": "Bayer 04 Leverkusen",
@@ -279,7 +328,56 @@
       "home": "SC Freiburg",
       "away": "TSG Hoffenheim",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        1,
+        1
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 4,
+        "elo_favorite": 0,
+        "always_draw": 4
+      },
+      "brier": 0.9113,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Freiburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.77,
+        "model_probability": 0.5346,
+        "implied_probability": 0.565,
+        "edge": -0.0537,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 15.55,
+          "payout_eur": 0.0,
+          "profit_eur": -15.55
+        }
+      }
     },
     {
       "home": "Eintracht Frankfurt",
