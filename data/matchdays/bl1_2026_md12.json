@@ -1156,9 +1156,191 @@
       "home": "Eintracht Frankfurt",
       "away": "SV Werder Bremen",
       "kickoff_utc": "2026-12-05T17:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "40eb0dd33e0150cbbeb58dad6790763c0c8eda40a1890c4153b2231c1da92085",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.231,
+      "factors": {
+        "expected_goals": [
+          1.77,
+          1.38
+        ],
+        "probabilities": {
+          "home": 0.464,
+          "draw": 0.242,
+          "away": 0.295
+        },
+        "raw_probabilities": {
+          "home": 0.515,
+          "draw": 0.222,
+          "away": 0.263
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.461,
+          "draw": 0.243,
+          "away": 0.296,
+          "weight": 0.949
+        },
+        "home_advantage": 0.243,
+        "trained_on_matches": 712,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 18:30 Uhr. Werder Bremen spielt in Frankfurt am Main.",
+              "published": "2026-12-05T18:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html"
+            },
+            {
+              "title": "Schalke gegen BVB: Revierderby wird zur Krisenprobe",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich",
+              "published": "2026-12-05T11:07:21+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-spielt-mit-nur-13-profis-gegen-paderborn-6b12811f5dd56e60f2c8ca2b"
+            },
+            {
+              "title": "Eintracht Frankfurt: Überrascht Adi Hütter Werder mit der Aufstellung?",
+              "description": "erste Bundesliga, Eintracht Frankfurt, Hütter Adi, Bundesliga, Sport - Leuchtturm Zentral",
+              "published": "2026-12-05T11:00:25+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-ueberrascht-adi-huetter-werder-mit-der-aufstellung-6b12e9daddca4313c125387c"
+            },
+            {
+              "title": "Noah Atubolu: Eintrachts neuer Anführer auf und neben dem Platz",
+              "description": "Eintracht Frankfurt, erste Bundesliga, Hütter Adi, Bundesliga, Sport - Leuchtturm Zentral, Atubolu Noah",
+              "published": "2026-12-05T05:00:00+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/noah-atubolu-eintrachts-neuer-anfuehrer-auf-und-neben-dem-platz-6b12b26966480c799eaa4b57"
+            },
+            {
+              "title": "BVB: So viel muss Dortmund für Ebnoutalib hinlegen",
+              "description": "erste Bundesliga, Borussia Dortmund, Eintracht Frankfurt, spielertransfer, Fußball, Sport – Leuchtturm Essen",
+              "published": "2026-12-04T19:30:13+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bvb-so-viel-muss-dortmund-fuer-ebnoutalib-hinlegen-6b11ecab5dd56e60f2c8c479"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 3
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 12
+            }
+          ],
+          "total_matches": 15,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2695,
+          "output_tokens": 404,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1360,
+              "output_tokens": 96
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1335,
+              "output_tokens": 308
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für die Eintracht – mehr Mut braucht es am Main an diesem 12. Spieltag nicht, aber auch nicht weniger. Die Adler gehen vor heimischer Kulisse im Frankfurter Stadtwald als leichter Favorit ins Rennen, knapp jede zweite Wette spricht für einen Heimsieg, doch von einer Machtdemonstration ist das noch ein gutes Stück entfernt. Die Grün-Weißen von der Weser bringen genug Zug nach vorne mit, um selbst zu treffen, rund drei Tore liegen in der Luft, und ein Abnutzungskampf wird das eher nicht. Am Ende sollte die Eintracht einmal öfter jubeln, während Werder auf der Heimfahrt Richtung Norden mit dem Gefühl hadert, dass mehr drin gewesen wäre.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Eintracht Frankfurt gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 2.05,
+        "model_probability": 0.5153,
+        "implied_probability": 0.4878,
+        "edge": 0.0563,
+        "expected_value_eur": 0.76,
+        "stake_eur": 13.41,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0537,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "Eintracht Frankfurt gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 2.05,
+          "model_probability": 0.5153,
+          "implied_probability": 0.4878,
+          "edge": 0.0563,
+          "expected_value_eur": 0.81,
+          "stake_eur": 14.45,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "497c6898b6cd6c103208cb5cc43ab7cc"
     }
   ]
 }
