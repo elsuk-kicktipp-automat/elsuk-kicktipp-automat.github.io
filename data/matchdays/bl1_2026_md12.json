@@ -206,41 +206,951 @@
       "home": "1. FC Union Berlin",
       "away": "Hamburger SV",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "8f43d16c2c1484bc9769ec3fb3e49daa409343938d30b0cc75d4d5d404b9621d",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        0
+      ],
+      "advance_tip": null,
+      "expected_points": 1.083,
+      "factors": {
+        "expected_goals": [
+          1.32,
+          1.21
+        ],
+        "probabilities": {
+          "home": 0.387,
+          "draw": 0.279,
+          "away": 0.333
+        },
+        "raw_probabilities": {
+          "home": 0.406,
+          "draw": 0.284,
+          "away": 0.31
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.386,
+          "draw": 0.279,
+          "away": 0.335,
+          "weight": 0.949
+        },
+        "home_advantage": 0.243,
+        "trained_on_matches": 712,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: 1. FC Union Berlin gegen Hamburger SV - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. Hamburger SV spielt in Berlin.",
+              "published": "2026-12-05T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-hamburger-sv,audiostream-1-fc-union-berlin-gegen-hamburger-sv-102.html"
+            },
+            {
+              "title": "FC Bayern: Eberl und Kompany wollen Linus Güther (16) – Das ist das Wunderkind von Union!",
+              "description": "1. FC Union Berlin, erste Bundesliga, Fußball, FC Bayern München, Musiala Jamal, Kompany Vincent, Eberl Max, TorAlarm Top-News, Sport - Leuchtturm München, Sport - Leuchtturm Berlin, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-04T20:25:35+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-eberl-und-kompany-wollen-linus-guether-16-das-ist-das-wunderkind-von-union-6b127cb266480c799eaa43a2"
+            },
+            {
+              "title": "Zingler unter Druck: Das spricht für Güthers Blitz-Wechsel im Winter",
+              "description": "Sport - Leuchtturm Berlin, 1. FC Union Berlin, Regio Sport Berlin, Berlin regional news",
+              "published": "2026-12-04T17:37:50+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/zingler-unter-druck-das-spricht-fuer-guethers-blitz-wechsel-im-winter-6b129317d08af517bfabd431"
+            },
+            {
+              "title": "HSV: Der Köpenix-Fluch! Was bei Union Berlin noch nie gelang",
+              "description": "Hamburger SV, zweite Bundesliga, erste Bundesliga, Stadion An der Alten Försterei, Polzin Merlin, Sport - Leuchtturm Hamburg",
+              "published": "2026-12-04T16:17:50+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/hsv-der-koepenix-fluch-was-bei-union-berlin-noch-nie-gelang-6b129be1ddca4313c1252f88"
+            },
+            {
+              "title": "FC Bayern nur auf Platz 6: Die ehrlichste Tabelle der Bundesliga",
+              "description": "FC Bayern München, Borussia Dortmund, Borussia Mönchengladbach, Hamburger SV, Eintracht Frankfurt, Bayer Leverkusen, Sport – Leuchtturm Essen, FC Schalke, VfB Stuttgart, SC Freiburg, Kovac Niko, 1. FC Köln, Werder Bremen",
+              "published": "2026-12-04T15:45:01+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-nur-auf-platz-6-die-ehrlichste-tabelle-der-bundesliga-6b0fed5039eb86163fa35a4c"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 13
+            }
+          ],
+          "total_matches": 14,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2776,
+          "output_tokens": 433,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1445,
+              "output_tokens": 87
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1331,
+              "output_tokens": 346
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "An der Alten Försterei tippe ich ein knappes 1:0 für die Eisernen, und zwar mit dem Bauchgefühl eines Mannes, der weiß, dass hier niemand dem anderen etwas schenkt. Viel mehr als ein Hauch Heimvorteil steckt allerdings nicht drin: 39 Prozent für Union gegen 33 für die Rothosen, das ist ein Duell auf Augenhöhe und kein Spaziergang durch die Wuhlheide. Gut ein Tor pro Seite ist zu erwarten, also eher Abnutzungskampf als Torfestival, bei dem ein einziger Treffer nach Standard oder Gewühl den Unterschied machen dürfte. Wenn die Köpenicker Ränge ihre Mannschaft nach vorne brüllen, reicht das vielleicht genau für dieses eine Tor, aber wer auf ein Remis setzt, muss sich am Stammtisch auch nicht verstecken.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FC Union Berlin gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 2.4,
+        "model_probability": 0.4059,
+        "implied_probability": 0.4167,
+        "edge": -0.0259,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "1. FC Union Berlin gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 2.4,
+          "model_probability": 0.4059,
+          "implied_probability": 0.4167,
+          "edge": -0.0259,
+          "expected_value_eur": -0.21,
+          "stake_eur": 8.19,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "69d756737017001f3768a533be65f4e8"
     },
     {
       "home": "Bayer 04 Leverkusen",
       "away": "Borussia Mönchengladbach",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "e0c3afd94ef87886ab21b2c185d357a1e0d8ef68f06e6d6b890d5f51b0604130",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.746,
+      "factors": {
+        "expected_goals": [
+          2.69,
+          1.06
+        ],
+        "probabilities": {
+          "home": 0.727,
+          "draw": 0.158,
+          "away": 0.116
+        },
+        "raw_probabilities": {
+          "home": 0.706,
+          "draw": 0.167,
+          "away": 0.127
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.728,
+          "draw": 0.157,
+          "away": 0.115,
+          "weight": 0.949
+        },
+        "home_advantage": 0.243,
+        "trained_on_matches": 712,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: Bayer Leverkusen gegen Borussia Mönchengladbach - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. Borussia Mönchengladbach spielt in Leverkusen.",
+              "published": "2026-12-05T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/bayer-leverkusen-gegen-borussia-moenchengladbach,audiostream-bayer-leverkusen-gegen-borussia-moenchengladbach-106.html"
+            },
+            {
+              "title": "Borussia Mönchengladbach: Nur Florian Neuhaus jubelte gegen Leverkusen",
+              "description": "erste Bundesliga, Borussia Mönchengladbach, Sport – Leuchtturm Essen, Blessin Alexander, Neuhaus Florian, Kleindienst Tim, BayArena, Bayer Leverkusen",
+              "published": "2026-12-05T06:01:19+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-nur-florian-neuhaus-jubelte-gegen-leverkusen-6b12c108ddca4313c1253459"
+            },
+            {
+              "title": "Als Gladbach Leverkusen ein halbes Dutzend einschenkte",
+              "description": "Seit 2010 hat Leverkusen in der Bundesliga nicht mehr sechs oder mehr Gegentore bekommen. Die Mannschaft der das damals gelang? Borussia Mönchengladbach, mit einem 18-jährigen Patrick Herrmann, dem bei seinem Startelf-Debüt ein Doppelpack gelang.",
+              "published": "2026-12-04T22:39:20+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/als-gladbach-leverkusen-ein-halbes-dutzend-einschenkte,historie-leverkusen-gladbach-100.html"
+            },
+            {
+              "title": "Borussia Mönchengladbach: Blessin-Ansage an Konoplia und Lidberg",
+              "description": "erste Bundesliga, Borussia Mönchengladbach, Blessin Alexander, Schröder Rouven, Sport – Leuchtturm Essen, Fußball",
+              "published": "2026-12-04T17:56:47+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-blessin-ansage-an-konoplia-und-lidberg-6b12e46966480c799eaa5186"
+            },
+            {
+              "title": "FC Bayern nur auf Platz 6: Die ehrlichste Tabelle der Bundesliga",
+              "description": "FC Bayern München, Borussia Dortmund, Borussia Mönchengladbach, Hamburger SV, Eintracht Frankfurt, Bayer Leverkusen, Sport – Leuchtturm Essen, FC Schalke, VfB Stuttgart, SC Freiburg, Kovac Niko, 1. FC Köln, Werder Bremen",
+              "published": "2026-12-04T15:45:01+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-nur-auf-platz-6-die-ehrlichste-tabelle-der-bundesliga-6b0fed5039eb86163fa35a4c"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 2
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 5
+            }
+          ],
+          "total_matches": 7,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2833,
+          "output_tokens": 338,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1488,
+              "output_tokens": 83
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1345,
+              "output_tokens": 255
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für die Werkself – und wer bei diesem Duell in der BayArena auf die Fohlen setzt, sollte vorher noch mal kräftig durchlüften. Drei von vier Wegen führen hier zum Leverkusener Heimsieg, die Schwarz-Roten sind klarer Favorit und dürften das Spiel über weite Strecken an sich reißen. Dass Gladbach trotzdem ein Tor mit über den Rhein nimmt, ist kein Gnadenbrot, sondern realistisch: Ganz zahnlos reist die Borussia nicht an. Am Ende aber zählt, wer vorne mehr Wucht hat, und da hat Leverkusen die deutlich schwerere Faust.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Bayer 04 Leverkusen gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.3,
+        "model_probability": 0.7057,
+        "implied_probability": 0.7692,
+        "edge": -0.0826,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "Bayer 04 Leverkusen gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.3,
+          "model_probability": 0.7057,
+          "implied_probability": 0.7692,
+          "edge": -0.0826,
+          "expected_value_eur": -2.06,
+          "stake_eur": 25.0,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "2f1eea10c891b4963ce95f0be133bc08"
     },
     {
       "home": "FC Augsburg",
       "away": "1. FC Köln",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "14c6ad09ae9e4af9d5f9fab94e0c002555dfb864da4a9d94f8f68746289d9745",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.266,
+      "factors": {
+        "expected_goals": [
+          1.8,
+          1.34
+        ],
+        "probabilities": {
+          "home": 0.479,
+          "draw": 0.24,
+          "away": 0.281
+        },
+        "raw_probabilities": {
+          "home": 0.482,
+          "draw": 0.241,
+          "away": 0.277
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.479,
+          "draw": 0.24,
+          "away": 0.281,
+          "weight": 0.949
+        },
+        "home_advantage": 0.243,
+        "trained_on_matches": 712,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: FC Augsburg gegen 1. FC Köln - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. 1. FC Köln spielt in Augsburg.",
+              "published": "2026-12-05T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/fc-augsburg-gegen-1-fc-koeln,audiostream-fc-augsburg-gegen-1-fc-koeln-106.html"
+            },
+            {
+              "title": "1. FC Köln: Trainer Wagner reagiert auf Littbarskis Kindergarten-Kritik",
+              "description": "Sport – Leuchtturm Essen, Fußball, Bundesliga, erste Bundesliga, 1. FC Köln, Köln, Littbarski Pierre, FC Augsburg 1907",
+              "published": "2026-12-04T16:17:53+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-trainer-wagner-reagiert-auf-littbarskis-kindergarten-kritik-6b121f3ed08af517bfabcac0"
+            },
+            {
+              "title": "FC Bayern nur auf Platz 6: Die ehrlichste Tabelle der Bundesliga",
+              "description": "FC Bayern München, Borussia Dortmund, Borussia Mönchengladbach, Hamburger SV, Eintracht Frankfurt, Bayer Leverkusen, Sport – Leuchtturm Essen, FC Schalke, VfB Stuttgart, SC Freiburg, Kovac Niko, 1. FC Köln, Werder Bremen",
+              "published": "2026-12-04T15:45:01+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-nur-auf-platz-6-die-ehrlichste-tabelle-der-bundesliga-6b0fed5039eb86163fa35a4c"
+            },
+            {
+              "title": "1. FC Köln: Entwarnung bei Torhüter Schwäbe aber neue Abwer-Sorgen",
+              "description": "Sport – Leuchtturm Essen, Bundesliga, erste Bundesliga, 1. FC Köln, Köln, Fußball, Zieler Ron-Robert, Schwäbe Marvin, FC Augsburg 1907",
+              "published": "2026-12-04T15:13:36+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-entwarnung-bei-torhueter-marvin-schwaebe-vor-augsburg-spiel-6b121d2dd08af517bfabcab4"
+            },
+            {
+              "title": "1. FC Köln: Hector macht Schluss mit Podcast „Schlag und fertig“",
+              "description": "1. FC Köln, Hector Jonas, erste Bundesliga, Fußball, Podcast, no-sport-app",
+              "published": "2026-12-03T15:11:29+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-hector-macht-schluss-mit-podcast-schlag-und-fertig-6b116e3e5761721afdd6e1b2"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 6
+            }
+          ],
+          "total_matches": 7,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2732,
+          "output_tokens": 610,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1408,
+              "output_tokens": 168
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1324,
+              "output_tokens": 442
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für Augsburg, und zwar mit Ansage: Die Fuggerstädter gehen in der heimischen WWK Arena als Favorit ins Rennen, knapp jeder zweite Ausgang dieser Partie endet mit einem Heimsieg. Ein Selbstläufer wird das aber nicht, denn die Geißböcke reisen nicht als Kanonenfutter aus der Domstadt an und bringen genug Wumms mit, um selbst mindestens einmal zu treffen. Bei 1,80 zu 1,34 erwarteten Toren riecht das eher nach offenem Schlagabtausch als nach zähem Abnutzungskampf, nur dass die Schwaben am Ende den einen Treffer mehr im Köcher haben. Wer in Köln schon das Kölsch für die Rückfahrt kalt stellt, sollte also eher auf ein Trostbier setzen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Augsburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.95,
+        "model_probability": 0.482,
+        "implied_probability": 0.5128,
+        "edge": -0.0601,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "FC Augsburg gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.95,
+          "model_probability": 0.482,
+          "implied_probability": 0.5128,
+          "edge": -0.0601,
+          "expected_value_eur": -0.75,
+          "stake_eur": 12.54,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "68da82ce450303645b203572fd2a87f7"
     },
     {
       "home": "RB Leipzig",
       "away": "1. FSV Mainz 05",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "62eb4c89d9cf0c7faa5a924e65ddf94ae99c4c320621fef91e0a57a9c4da1bfa",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.555,
+      "factors": {
+        "expected_goals": [
+          2.26,
+          1.18
+        ],
+        "probabilities": {
+          "home": 0.619,
+          "draw": 0.2,
+          "away": 0.18
+        },
+        "raw_probabilities": {
+          "home": 0.637,
+          "draw": 0.191,
+          "away": 0.172
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.618,
+          "draw": 0.201,
+          "away": 0.181,
+          "weight": 0.949
+        },
+        "home_advantage": 0.243,
+        "trained_on_matches": 712,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: RB Leipzig gegen 1. FSV Mainz 05 - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. 1. FSV Mainz 05 spielt in Leipzig.",
+              "published": "2026-12-05T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-1-fsv-mainz-05,audiostream-rb-leipzig-gegen-1-fsv-mainz-05-108.html"
+            },
+            {
+              "title": "Ein Team ohne Deutsche ist ein No-Go – Kolumne von Alfred Draxler",
+              "description": "erste Bundesliga, Klopp Jürgen, DFB, RB Leipzig, DFB Pokal, Bayer Leverkusen",
+              "published": "2026-12-05T11:18:35+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/ein-team-ohne-deutsche-ist-ein-no-go-kolumne-von-alfred-draxler-6b127171ddca4313c12529d1"
+            },
+            {
+              "title": "Verband hat entschieden! Bundesligist bekommt neues Team in 6. Liga",
+              "description": "RB Leipzig, erste Bundesliga, Fußball, Sport-Tag im Ticker, Sport - Leuchtturm Leipzig",
+              "published": "2026-12-05T11:08:25+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/verband-hat-entschieden-bundesligist-bekommt-neues-team-in-6-liga-6b129b3e66480c799eaa4843"
+            },
+            {
+              "title": "Schalke gegen BVB: Revierderby wird zur Krisenprobe",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich",
+              "published": "2026-12-05T11:07:21+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-spielt-mit-nur-13-profis-gegen-paderborn-6b12811f5dd56e60f2c8ca2b"
+            },
+            {
+              "title": "RB Leipzig: Wilde Woche! Bundesliga-Star Benjamin Henrichs winkt Belohnung",
+              "description": "RB Leipzig, erste Bundesliga, Sport-Tag im Ticker, spielertransfer, Sport - Leuchtturm Leipzig, Henrichs Benjamin",
+              "published": "2026-12-05T06:07:19+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/regionalsport/rb-leipzig-wilde-woche-bundesliga-star-benjamin-henrichs-winkt-belohnung-6b1288d366480c799eaa452b"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 3
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 11
+            }
+          ],
+          "total_matches": 14,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2706,
+          "output_tokens": 316,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1373,
+              "output_tokens": 84
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1333,
+              "output_tokens": 232
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für die Roten Bullen, und zwar ohne großes Zögern: Leipzig geht als klarer Favorit in dieses Duell. Mit gut sechs von zehn Chancen auf den Heimsieg sollten die Sachsen vor eigenem Publikum in der Red Bull Arena den Ton angeben und das Tempo hochhalten. Die Nullfünfer aus Mainz reisen aber nicht nur zum Zuschauen an den Cottaweg und dürften ihr Törchen durchaus mitnehmen. Am Ende reicht es für Leipzig trotzdem, weil die Bullen mehr Wucht nach vorne haben.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "RB Leipzig gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.52,
+        "model_probability": 0.6367,
+        "implied_probability": 0.6579,
+        "edge": -0.0322,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "RB Leipzig gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.52,
+          "model_probability": 0.6367,
+          "implied_probability": 0.6579,
+          "edge": -0.0322,
+          "expected_value_eur": -0.69,
+          "stake_eur": 21.38,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "a583fe80040c71c453e9d78893319fde"
     },
     {
       "home": "SC Freiburg",
       "away": "TSG Hoffenheim",
       "kickoff_utc": "2026-12-05T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "86fbd0db57930fdc2d33f17df03b493a8a005d2abff62637f0c19ab98db218fe",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.369,
+      "factors": {
+        "expected_goals": [
+          1.84,
+          1.19
+        ],
+        "probabilities": {
+          "home": 0.523,
+          "draw": 0.238,
+          "away": 0.239
+        },
+        "raw_probabilities": {
+          "home": 0.535,
+          "draw": 0.224,
+          "away": 0.242
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.523,
+          "draw": 0.238,
+          "away": 0.239,
+          "weight": 0.949
+        },
+        "home_advantage": 0.243,
+        "trained_on_matches": 712,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: SC Freiburg gegen TSG Hoffenheim - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 15:30 Uhr. TSG Hoffenheim spielt in Freiburg.",
+              "published": "2026-12-05T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-tsg-hoffenheim,audiostream-sc-freiburg-gegen-tsg-hoffenheim-100.html"
+            },
+            {
+              "title": "Schalke gegen BVB: Revierderby wird zur Krisenprobe",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich",
+              "published": "2026-12-05T11:07:21+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-spielt-mit-nur-13-profis-gegen-paderborn-6b12811f5dd56e60f2c8ca2b"
+            },
+            {
+              "title": "SC Freiburg: Bundesliga-Star hat jetzt eigenen Hit",
+              "description": "erste Bundesliga, SC Freiburg, Matanovic Igor, Fußball, Sport - Leuchtturm Zentral",
+              "published": "2026-12-04T16:10:21+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/sc-freiburg-bundesliga-star-hat-jetzt-eigenen-hit-6b12c1c166480c799eaa4d2f"
+            },
+            {
+              "title": "FC Bayern nur auf Platz 6: Die ehrlichste Tabelle der Bundesliga",
+              "description": "FC Bayern München, Borussia Dortmund, Borussia Mönchengladbach, Hamburger SV, Eintracht Frankfurt, Bayer Leverkusen, Sport – Leuchtturm Essen, FC Schalke, VfB Stuttgart, SC Freiburg, Kovac Niko, 1. FC Köln, Werder Bremen",
+              "published": "2026-12-04T15:45:01+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-nur-auf-platz-6-die-ehrlichste-tabelle-der-bundesliga-6b0fed5039eb86163fa35a4c"
+            },
+            {
+              "title": "Fußball: Matanovic macht Freiburg-Star zum Breisgau-Messi",
+              "description": "SC Freiburg, erste Bundesliga, Schuster Julian, Bundesliga, Fußball, Sport - Leuchtturm Zentral",
+              "published": "2026-12-03T11:48:00+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fussball-matanovic-macht-freiburg-star-zum-breisgau-messi-6b108394fd65533eadfc7045"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 3
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 4
+            }
+          ],
+          "total_matches": 7,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2740,
+          "output_tokens": 330,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1411,
+              "output_tokens": 84
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1329,
+              "output_tokens": 246
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für den Sport-Club – und das sage ich mit voller Überzeugung, denn im Europa-Park-Stadion haben die Breisgauer hier die Nase vorn, mit gut der Hälfte aller Chancen auf den Dreier. Ein Selbstläufer wird das trotzdem nicht, denn die Kraichgauer aus Sinsheim reisen nicht zum Kaffeetrinken an und dürften sich ihr Tor durchaus holen. Aber Freiburg hat mehr Wucht nach vorn, knapp zwei Treffer sind da drin, und am Ende feiert der Schwarzwald einen verdienten, wenn auch schwitzigen Heimsieg.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Freiburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.77,
+        "model_probability": 0.5346,
+        "implied_probability": 0.565,
+        "edge": -0.0537,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "SC Freiburg gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.77,
+          "model_probability": 0.5346,
+          "implied_probability": 0.565,
+          "edge": -0.0537,
+          "expected_value_eur": -0.84,
+          "stake_eur": 15.55,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "e5a16e0974df3a462d3fa97b6682a66f"
     },
     {
       "home": "Eintracht Frankfurt",
