@@ -201,6 +201,46 @@
         }
       },
       "salt": "099607d4f6ea1476bd243a3d21c30e3c"
+    },
+    {
+      "home": "1. FC Union Berlin",
+      "away": "Hamburger SV",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "status": "sealed",
+      "hash": "8f43d16c2c1484bc9769ec3fb3e49daa409343938d30b0cc75d4d5d404b9621d",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "Bayer 04 Leverkusen",
+      "away": "Borussia Mönchengladbach",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "status": "sealed",
+      "hash": "e0c3afd94ef87886ab21b2c185d357a1e0d8ef68f06e6d6b890d5f51b0604130",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "1. FC Köln",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "status": "sealed",
+      "hash": "14c6ad09ae9e4af9d5f9fab94e0c002555dfb864da4a9d94f8f68746289d9745",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "1. FSV Mainz 05",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "status": "sealed",
+      "hash": "62eb4c89d9cf0c7faa5a924e65ddf94ae99c4c320621fef91e0a57a9c4da1bfa",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "TSG Hoffenheim",
+      "kickoff_utc": "2026-12-05T14:30:00Z",
+      "status": "sealed",
+      "hash": "86fbd0db57930fdc2d33f17df03b493a8a005d2abff62637f0c19ab98db218fe",
+      "paper_bet_status": "sealed"
     }
   ]
 }
