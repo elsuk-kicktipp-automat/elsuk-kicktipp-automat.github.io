@@ -241,6 +241,14 @@
       "status": "sealed",
       "hash": "86fbd0db57930fdc2d33f17df03b493a8a005d2abff62637f0c19ab98db218fe",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "Eintracht Frankfurt",
+      "away": "SV Werder Bremen",
+      "kickoff_utc": "2026-12-05T17:30:00Z",
+      "status": "sealed",
+      "hash": "40eb0dd33e0150cbbeb58dad6790763c0c8eda40a1890c4153b2231c1da92085",
+      "paper_bet_status": "sealed"
     }
   ]
 }
