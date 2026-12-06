@@ -4,12 +4,12 @@
   "matchday": 12,
   "stage": "12. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 10,
-  "matches_scored": 7,
-  "matches_open": 2,
+  "points_total": 13,
+  "matches_scored": 8,
+  "matches_open": 1,
   "hits": {
     "exact": 1,
-    "goal_diff": 0,
+    "goal_diff": 1,
     "tendency": 3,
     "miss": 3
   },
@@ -20,31 +20,31 @@
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 7,
-    "elo_favorite": 7,
-    "always_draw": 7,
+    "most_probable": 8,
+    "elo_favorite": 8,
+    "always_draw": 8,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.5253,
+  "brier_avg": 0.4921,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 13.41,
-    "payout_total_eur": 27.49,
-    "profit_total_eur": 14.08,
-    "roi": 1.05,
-    "bets_scored": 1,
-    "bets_won": 1,
+    "stake_total_eur": 64.52,
+    "payout_total_eur": 110.29,
+    "profit_total_eur": 45.77,
+    "roi": 0.7094,
+    "bets_scored": 2,
+    "bets_won": 2,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 122.11,
-      "payout_total_eur": 115.07,
-      "profit_total_eur": -7.04,
-      "roi": -0.0577,
-      "bets_scored": 7,
-      "bets_won": 4,
+      "stake_total_eur": 146.85,
+      "payout_total_eur": 155.15,
+      "profit_total_eur": 8.3,
+      "roi": 0.0565,
+      "bets_scored": 8,
+      "bets_won": 5,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -438,7 +438,56 @@
       "home": "FC Schalke 04",
       "away": "Borussia Dortmund",
       "kickoff_utc": "2026-12-06T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        2
+      ],
+      "result": [
+        0,
+        1
+      ],
+      "points": 3,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.2597,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "Borussia Dortmund gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.62,
+        "model_probability": 0.6955,
+        "implied_probability": 0.6173,
+        "edge": 0.1268,
+        "expected_value_eur": 6.48,
+        "stake_eur": 51.11,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.2044,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "won",
+        "stake_eur": 51.11,
+        "payout_eur": 82.8,
+        "profit_eur": 31.69
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 24.74,
+          "payout_eur": 40.08,
+          "profit_eur": 15.34
+        }
+      }
     },
     {
       "home": "SV 07 Elversberg",
