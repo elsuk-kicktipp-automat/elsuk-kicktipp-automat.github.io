@@ -1341,6 +1341,14 @@
         }
       },
       "salt": "497c6898b6cd6c103208cb5cc43ab7cc"
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "kickoff_utc": "2026-12-06T14:30:00Z",
+      "status": "sealed",
+      "hash": "961fe56320698b7d28ff8f4d385ac12d377f60192bb5d931054e3e98431ab002",
+      "paper_bet_status": "sealed"
     }
   ]
 }
