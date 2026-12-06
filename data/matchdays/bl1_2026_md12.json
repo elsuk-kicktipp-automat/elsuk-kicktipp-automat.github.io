@@ -1346,9 +1346,191 @@
       "home": "FC Schalke 04",
       "away": "Borussia Dortmund",
       "kickoff_utc": "2026-12-06T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "961fe56320698b7d28ff8f4d385ac12d377f60192bb5d931054e3e98431ab002",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.505,
+      "factors": {
+        "expected_goals": [
+          1.0,
+          1.91
+        ],
+        "probabilities": {
+          "home": 0.186,
+          "draw": 0.23,
+          "away": 0.585
+        },
+        "raw_probabilities": {
+          "home": 0.082,
+          "draw": 0.223,
+          "away": 0.696
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.191,
+          "draw": 0.23,
+          "away": 0.579,
+          "weight": 0.951
+        },
+        "home_advantage": 0.238,
+        "trained_on_matches": 718,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: FC Schalke 04 gegen Borussia Dortmund - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 15:30 Uhr. Borussia Dortmund spielt in Gelsenkirchen.",
+              "published": "2026-12-06T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-dortmund,audiostream-fc-schalke-04-gegen-borussia-dortmund-102.html"
+            },
+            {
+              "title": "„Als würden wir Kinder essen“: So lebt es sich als Schalker in Dortmund",
+              "description": "Borussia Dortmund, erste Bundesliga, FC Schalke, Trikot, FC Bayern München, Sport – Leuchtturm Essen, Backhaus Max",
+              "published": "2026-12-06T11:05:55+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/als-wuerden-wir-kinder-essen-so-lebt-es-sich-als-schalker-in-dortmund-6b106f5e901e76113b46553a"
+            },
+            {
+              "title": "BVB: Im Derby gegen Schalke droht Ausfall von wichtigem Star",
+              "description": "Borussia Dortmund, erste Bundesliga, Kovac Niko, Fußball, spielertransfer, FC Schalke, Aufmacher-Bereich, super-a-teaser, Hüber Yannick, Weiler Jörg, Schröer Michel, Sport – Leuchtturm Essen",
+              "published": "2026-12-06T10:41:32+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bvb-im-derby-gegen-schalke-droht-ausfall-von-wichtigem-star-6b1518845dd56e60f2c8f397"
+            },
+            {
+              "title": "Das \"fragile Gebilde\" BVB: \"Sofort wird alles in Frage gestellt\"",
+              "description": "Vor dem Revierderby haben sowohl der FC Schalke 04, als auch Borussia Dortmund gehörig Druck. Warum die Ereignisse in der Vorwoche eigentlich keine Rolle spielen, erklärt kicker-Reporter Patrick Kleinmann.",
+              "published": "2026-12-06T09:11:19+00:00",
+              "source": "kicker",
+              "source_label": "Kicker",
+              "url": "https://www.kicker.de/das-fragile-gebilde-bvb-sofort-wird-alles-in-frage-gestellt-1277653/video#omrss"
+            },
+            {
+              "title": "Schalke gegen den BVB! Legende Andy Möller verrät Derby-Wunsch",
+              "description": "erste Bundesliga, Borussia Dortmund, Fußball, Kovac Niko, spielertransfer, Sport – Leuchtturm Essen, Weiler Jörg, Möller Andreas, FC Schalke",
+              "published": "2026-12-06T08:34:36+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/schalke-gegen-den-bvb-legende-andy-moeller-verraet-derby-wunsch-6b12ccd566480c799eaa4e8f"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 2
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 14
+            }
+          ],
+          "total_matches": 17,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2755,
+          "output_tokens": 449,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1425,
+              "output_tokens": 137
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1330,
+              "output_tokens": 312
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp fürs Revierderby: 1:2 – die Schwarzgelben nehmen die Punkte mit aus Gelsenkirchen, und das hat mit Bauchgefühl wenig zu tun. Mit knapp 60 Prozent Siegchance reist Dortmund als klarer Favorit an, während die Knappen auf Schalke eher auf ein Wunder im eigenen Wohnzimmer hoffen müssen als auf einen Pflichtsieg. Ein Tor trauen wir den Königsblauen vor eigenem Publikum durchaus zu, die Arena wird schon dafür sorgen, dass keiner im Ruhrpott einschläft. Am Ende dürfte der BVB aber einmal mehr nachlegen – und die Kneipen zwischen Buer und Borsigplatz haben ihren Gesprächsstoff für die nächsten Wochen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "Borussia Dortmund gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.62,
+        "model_probability": 0.6955,
+        "implied_probability": 0.6173,
+        "edge": 0.1268,
+        "expected_value_eur": 6.48,
+        "stake_eur": 51.11,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.2044,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "Borussia Dortmund gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.62,
+          "model_probability": 0.6955,
+          "implied_probability": 0.6173,
+          "edge": 0.1268,
+          "expected_value_eur": 3.14,
+          "stake_eur": 24.74,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "f6326db9a54ce232e1cbd0f8e47b7c84"
     },
     {
       "home": "SV 07 Elversberg",
