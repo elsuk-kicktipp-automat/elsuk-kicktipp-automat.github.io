@@ -1349,6 +1349,14 @@
       "status": "sealed",
       "hash": "961fe56320698b7d28ff8f4d385ac12d377f60192bb5d931054e3e98431ab002",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
+      "status": "sealed",
+      "hash": "6e6961b75404502f7fedd590687228e98d99fddb48ad81e27a3dd86d2665df00",
+      "paper_bet_status": "sealed"
     }
   ]
 }

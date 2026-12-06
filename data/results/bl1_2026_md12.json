@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 10,
   "matches_scored": 7,
-  "matches_open": 1,
+  "matches_open": 2,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
@@ -438,6 +438,12 @@
       "home": "FC Schalke 04",
       "away": "Borussia Dortmund",
       "kickoff_utc": "2026-12-06T14:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "kickoff_utc": "2026-12-06T16:30:00Z",
       "status": "sealed"
     }
   ]
