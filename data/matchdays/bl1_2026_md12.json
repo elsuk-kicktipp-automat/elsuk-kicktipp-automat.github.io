@@ -1536,9 +1536,203 @@
       "home": "SV 07 Elversberg",
       "away": "VfB Stuttgart",
       "kickoff_utc": "2026-12-06T16:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "6e6961b75404502f7fedd590687228e98d99fddb48ad81e27a3dd86d2665df00",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.252,
+      "factors": {
+        "expected_goals": [
+          1.46,
+          1.9
+        ],
+        "probabilities": {
+          "home": 0.291,
+          "draw": 0.233,
+          "away": 0.477
+        },
+        "raw_probabilities": {
+          "home": 0.28,
+          "draw": 0.212,
+          "away": 0.508
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.291,
+          "draw": 0.234,
+          "away": 0.475,
+          "weight": 0.951
+        },
+        "home_advantage": 0.238,
+        "trained_on_matches": 718,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
+              "description": "12. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 17:30 Uhr. VfB Stuttgart spielt in Elversberg.",
+              "published": "2026-12-06T17:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-vfb-stuttgart,audiostream-sv-07-elversberg-gegen-vfb-stuttgart-100.html"
+            },
+            {
+              "title": "Ab 17.30 Uhr live - Elversberg empfängt Stuttgart",
+              "description": "Zum Abschluss des 12. Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
+              "published": "2026-12-05T23:32:37+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker"
+            },
+            {
+              "title": "Schalke gegen BVB: Revierderby wird zur Krisenprobe",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich",
+              "published": "2026-12-05T11:07:21+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-spielt-mit-nur-13-profis-gegen-paderborn-6b12811f5dd56e60f2c8ca2b"
+            },
+            {
+              "title": "VfB Stuttgart: Nörgel-Stimmung: Hoeneß: „Mit Krisengerede kann ich nichts anfangen!“",
+              "description": "VfB Stuttgart, Fußball, Hoeneß Sebastian, Wohlgemuth Fabian, Wehrle Alexander, Sport - Leuchtturm München, SV Elversberg",
+              "published": "2026-12-04T17:34:17+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-noergel-stimmung-hoeness-mit-krisengerede-kann-ich-nichts-anfangen-6b12bcb266480c799eaa4c8e"
+            },
+            {
+              "title": "VfB Stuttgart: Jeff Chabot verletzt, Finn Jeltsch angeschlagen: Abwehr-Puzzle beim VfB",
+              "description": "VfB Stuttgart, Hoeneß Sebastian, Fußball, Wehrle Alexander, Wohlgemuth Fabian, Jeltsch Finn",
+              "published": "2026-12-04T16:41:06+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-jeff-chabot-verletzt-finn-jeltsch-angeschlagen-abwehr-puzzle-beim-vfb-6b128a7bd08af517bfabd2cd"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 2
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 6
+            }
+          ],
+          "total_matches": 8,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": {
+          "tip": [
+            2,
+            2
+          ],
+          "grund": "Stuttgarts Stammverteidiger Chabot fällt verletzt aus und Jeltsch ist angeschlagen, was die VfB-Abwehr schwächt.",
+          "news_count": 5,
+          "applied": false
+        },
+        "llm_usage": {
+          "input_tokens": 2828,
+          "output_tokens": 748,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1408,
+              "output_tokens": 223
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1420,
+              "output_tokens": 525
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Ich tippe 1:2 für den VfB, denn die Schwaben reisen als klarer Favorit an die Kaiserlinde und haben fast eine Fifty-fifty-Chance auf den Dreier. Leicht wird das im kleinen Saarland-Dorf trotzdem nicht: Elversberg trifft in diesem Duell durchaus, und mit rund zwei Toren für Stuttgart und anderthalb für die Gastgeber riecht das eher nach munterem Schlagabtausch als nach Abnutzungskampf. Ein Haar in der Brustring-Suppe gibt es: Chabot fällt aus und Jeltsch ist angeschlagen, da wackelt die rot-weiße Abwehr womöglich mehr als den Schwaben lieb ist, und ein 2:2 hätte durchaus seinen Reiz. Am Ende sollte die Qualität der Gäste aber reichen, damit die SVE trotz Heimkulisse knapp leer ausgeht.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ],
+        "llm_adjusted": [
+          2,
+          2
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "VfB Stuttgart gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 1.97,
+        "model_probability": 0.5077,
+        "implied_probability": 0.5076,
+        "edge": 0.0002,
+        "expected_value_eur": 0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0002,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "VfB Stuttgart gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 1.97,
+          "model_probability": 0.5077,
+          "implied_probability": 0.5076,
+          "edge": 0.0002,
+          "expected_value_eur": 0.0,
+          "stake_eur": 14.01,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "c3564f9fa4768a974d8b736c7aceca2a"
     }
   ]
 }
