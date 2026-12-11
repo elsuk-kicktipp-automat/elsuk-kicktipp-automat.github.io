@@ -1,0 +1,24 @@
+{
+  "competition": "bl1",
+  "season": 2026,
+  "matchday": 13,
+  "stage": "13. Spieltag",
+  "model_version": "dixon-coles-elo-3-market-llm-news",
+  "kicktipp_scheme": {
+    "exact": 4,
+    "goal_diff": 3,
+    "tendency": 2,
+    "advance": 2
+  },
+  "sealed_at_utc": "2026-12-11T15:31:39Z",
+  "matches": [
+    {
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "kickoff_utc": "2026-12-11T19:30:00Z",
+      "status": "sealed",
+      "hash": "080ae78c520fca6b8ce342237300d35ee4c6cc570446319bc17e8720ac710812",
+      "paper_bet_status": "sealed"
+    }
+  ]
+}
