@@ -5,13 +5,13 @@
   "stage": "13. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 0,
-  "matches_scored": 0,
-  "matches_open": 1,
+  "matches_scored": 1,
+  "matches_open": 0,
   "hits": {
     "exact": 0,
     "goal_diff": 0,
     "tendency": 0,
-    "miss": 0
+    "miss": 1
   },
   "shadow_points": {
     "most_probable": 0,
@@ -20,30 +20,89 @@
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 0,
-    "elo_favorite": 0,
-    "always_draw": 0,
+    "most_probable": 1,
+    "elo_favorite": 1,
+    "always_draw": 1,
     "llm_adjusted": 0
   },
-  "brier_avg": null,
+  "brier_avg": 0.7414,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 0.0,
+    "stake_total_eur": 48.17,
     "payout_total_eur": 0.0,
-    "profit_total_eur": 0.0,
-    "roi": null,
-    "bets_scored": 0,
+    "profit_total_eur": -48.17,
+    "roi": -1.0,
+    "bets_scored": 1,
     "bets_won": 0,
-    "bankroll_start_eur": null
+    "bankroll_start_eur": 1000.0
   },
-  "shadow_betting": {},
+  "shadow_betting": {
+    "locker": {
+      "stake_total_eur": 16.98,
+      "payout_total_eur": 0.0,
+      "profit_total_eur": -16.98,
+      "roi": -1.0,
+      "bets_scored": 1,
+      "bets_won": 0,
+      "bankroll_start_eur": 1000.0
+    }
+  },
   "matches": [
     {
       "home": "Hamburger SV",
       "away": "FC Schalke 04",
       "kickoff_utc": "2026-12-11T19:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        0
+      ],
+      "result": [
+        1,
+        3
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.7414,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Hamburger SV gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.2,
+        "model_probability": 0.5596,
+        "implied_probability": 0.4545,
+        "edge": 0.2312,
+        "expected_value_eur": 11.14,
+        "stake_eur": 48.17,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1927,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "lost",
+        "stake_eur": 48.17,
+        "payout_eur": 0.0,
+        "profit_eur": -48.17
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 16.98,
+          "payout_eur": 0.0,
+          "profit_eur": -16.98
+        }
+      }
     }
   ]
 }
