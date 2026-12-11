@@ -349,6 +349,11 @@
     },
     {
       "home_key": "hamburgersv",
+      "away_key": "fcschalke04",
+      "verified_at_utc": "2026-12-11T15:32:55Z"
+    },
+    {
+      "home_key": "hamburgersv",
       "away_key": "fsvmainz05",
       "verified_at_utc": "2026-09-06T09:31:47Z"
     },
