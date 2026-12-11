@@ -16,9 +16,191 @@
       "home": "Hamburger SV",
       "away": "FC Schalke 04",
       "kickoff_utc": "2026-12-11T19:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "080ae78c520fca6b8ce342237300d35ee4c6cc570446319bc17e8720ac710812",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        0
+      ],
+      "advance_tip": null,
+      "expected_points": 1.171,
+      "factors": {
+        "expected_goals": [
+          1.46,
+          1.19
+        ],
+        "probabilities": {
+          "home": 0.428,
+          "draw": 0.269,
+          "away": 0.303
+        },
+        "raw_probabilities": {
+          "home": 0.56,
+          "draw": 0.299,
+          "away": 0.141
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.422,
+          "draw": 0.267,
+          "away": 0.311,
+          "weight": 0.952
+        },
+        "home_advantage": 0.245,
+        "trained_on_matches": 720,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "HSV: Obwohl sie sich nicht kennen! Darum schickte Polzin Muslic ein Buch",
+              "description": "Hamburger SV, zweite Bundesliga, Polzin Merlin, erste Bundesliga, Jordan Michael, FC Schalke, Sport - Leuchtturm Hamburg, Muslic Miron",
+              "published": "2026-12-11T15:09:34+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/hsv-obwohl-sie-sich-nicht-kennen-darum-schickte-polzin-muslic-ein-buch-6b1bea7d496b28e5683f217a"
+            },
+            {
+              "title": "HSV: Rot in Spanien! Schlag-Skandal um Leihprofi",
+              "description": "Hamburger SV, erste Bundesliga, zweite Bundesliga, Polzin Merlin, Primera División - La Liga, Sport - Leuchtturm Hamburg, RCD Mallorca, Soumahoro Aboubaka, Andorra, rote Karte",
+              "published": "2026-12-11T14:53:51+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/hsv-rot-in-spanien-schlag-skandal-um-leihprofi-6b1be2bdcb5b5040a94f5e76"
+            },
+            {
+              "title": "Bundesliga: HSV gegen Schalke 04 läuft heute Abend im Free-TV",
+              "description": "Fußball, SKY, RTL+, Hamburger SV, FC Schalke, Bundesliga, erste Bundesliga",
+              "published": "2026-12-11T14:17:07+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-hsv-gegen-schalke-04-laeuft-heute-abend-im-free-tv-6b1bf2bca7d2b2399fb9d3c8"
+            },
+            {
+              "title": "Union Berlin: Thorup gibt Aussortiertem neue Chance",
+              "description": "1. FC Union Berlin, Fußball, Sport-Tag im Ticker, erste Bundesliga, Hamburger SV, Trainer, Abstiegskampf, Sport - Leuchtturm Berlin",
+              "published": "2026-12-11T13:04:09+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/union-berlin-thorup-gibt-aussortiertem-neue-chance-6b1af085d4bc975648bf502f"
+            },
+            {
+              "title": "Bundesliga: Das sind die Einkaufslisten aller 18 Klubs!",
+              "description": "erste Bundesliga, spielertransfer, Transferperiode, Borussia Dortmund, FC Bayern München, Eintracht Frankfurt, 1899 Hoffenheim, Bayer Leverkusen, RB Leipzig, SV Elversberg, Werder Bremen, 1. FC Köln, Borussia Mönchengladbach, Mainz 05, FC Augsburg 1907, Hamburger SV, VfB Stuttgart, 1. FC Union Berlin, SC Freiburg, FC Schalke, SC Paderborn 07, Aufmacher-Bereich, super-a-teaser, quad-teaser",
+              "published": "2026-12-11T11:25:20+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-das-sind-die-einkaufslisten-aller-18-klubs-6b1a7975a269d01651fa58f1"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 10
+            }
+          ],
+          "total_matches": 10,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2841,
+          "output_tokens": 390,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1515,
+              "output_tokens": 97
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1326,
+              "output_tokens": 293
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Ich tippe 1:0 für den HSV, und zwar ohne großes Feuerwerk, eher ein Sieg mit Zähneknirschen im Volksparkstadion. Die Rothosen haben das Heimrecht und einen Hauch mehr Durchschlagskraft, 43 Prozent für den Dreier sprechen für einen leichten Vorteil, aber keinesfalls für einen Selbstläufer. Die Knappen aus dem Pott reisen mit genug Biss an, um den Hamburgern das Leben zäh zu machen, und ein Remis wäre in dieser engen Kiste alles andere als eine Sensation. Zwei Traditionsklubs, die sich nichts schenken: Ich rechne mit einem Abnutzungskampf, den am Ende ein einziger Treffer an der Elbe entscheidet.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Hamburger SV gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.2,
+        "model_probability": 0.5596,
+        "implied_probability": 0.4545,
+        "edge": 0.2312,
+        "expected_value_eur": 11.14,
+        "stake_eur": 48.17,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1927,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "Hamburger SV gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.2,
+          "model_probability": 0.5596,
+          "implied_probability": 0.4545,
+          "edge": 0.2312,
+          "expected_value_eur": 3.93,
+          "stake_eur": 16.98,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "aa31bd9228e9d849dea241cc37522c96"
     }
   ]
 }
