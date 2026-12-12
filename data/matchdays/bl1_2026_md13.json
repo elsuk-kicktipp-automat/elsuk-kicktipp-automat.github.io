@@ -206,33 +206,745 @@
       "home": "1. FC Köln",
       "away": "RB Leipzig",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "02c1f3570433ac1d8eb8580287c0555c77a88421a9b29288be0c85747e5a389c",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.343,
+      "factors": {
+        "expected_goals": [
+          1.34,
+          1.96
+        ],
+        "probabilities": {
+          "home": 0.255,
+          "draw": 0.229,
+          "away": 0.516
+        },
+        "raw_probabilities": {
+          "home": 0.283,
+          "draw": 0.233,
+          "away": 0.484
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.254,
+          "draw": 0.228,
+          "away": 0.518,
+          "weight": 0.952
+        },
+        "home_advantage": 0.239,
+        "trained_on_matches": 721,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: 1. FC Köln gegen RB Leipzig - Bundesliga",
+              "description": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. RB Leipzig spielt in Köln.",
+              "published": "2026-12-12T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/1-fc-koeln-gegen-rb-leipzig,audiostream-1-fc-koeln-gegen-rb-leipzig-106.html"
+            },
+            {
+              "title": "1. FC Köln: Schluss mit Fertig-Küche: Privat-Koch macht Said El Mala für Leipzig fit",
+              "description": "1. FC Köln, erste Bundesliga, FC Viktoria Köln, Kwasniok Lukas, dritte Liga, El Mala Said, Sternekoch, Koch, zweite Bundesliga, Spieltag 13, RheinEnergieStadion, Sport – Leuchtturm Essen",
+              "published": "2026-12-12T09:18:26+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-schluss-mit-fertig-kueche-privat-koch-macht-said-el-mala-fuer-leipzig-fit-6b1b96cd1a30e4a8a3a5d9c2"
+            },
+            {
+              "title": "Bundesliga: Neue Studie enthüllt! Hier ist RB Leipzig schon besser als der FC Bayern",
+              "description": "RB Leipzig, erste Bundesliga, FC Bayern München, Sport-Tag im Ticker, Fußball, Sport - Leuchtturm Leipzig",
+              "published": "2026-12-12T07:07:33+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-neue-studie-enthuellt-hier-ist-rb-leipzig-schon-besser-als-der-fc-bayern-6b1c2df3496b28e5683f2b3a"
+            },
+            {
+              "title": "RB Leipzig: Dreister Betrug! Instagram-Account von Bundesliga-Star geknackt",
+              "description": "erste Bundesliga, RB Leipzig, Sport-Tag im Ticker, spielertransfer, Sport - Leuchtturm Leipzig, Instagram, Vandevoordt Maarten",
+              "published": "2026-12-12T05:33:31+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/rb-leipzig-dreister-betrug-instagram-account-von-bundesliga-star-geknackt-6b1bf00d68370b80b0981cbe"
+            },
+            {
+              "title": "Bundesliga: Alle Infos und Aufstellungen zum 13. Spieltag",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-11T17:30:57+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-alle-infos-und-aufstellungen-zum-13-spieltag-6b1bb6c3045f645ee4f6098f"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 17
+            }
+          ],
+          "total_matches": 18,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2783,
+          "output_tokens": 378,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1458,
+              "output_tokens": 90
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1325,
+              "output_tokens": 288
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "1:2 heißt mein Tipp, und da gibt's am Stammtisch wenig zu diskutieren: Mit gut der Hälfte aller Chancen auf einen Auswärtssieg reisen die Roten Bullen als klarer Favorit an den Rhein. Der Effzeh wird sich vor eigenem Publikum im Müngersdorfer Stadion nicht verstecken, die Geißböcke dürfen ruhig auf ein Tor hoffen, wenn die Südkurve sie nach vorne peitscht. Am Ende hat Leipzig aber vorne schlicht mehr Wucht, und knapp zwei erwartete Treffer der Sachsen sprechen eine deutliche Sprache. Für Köln bleibt da wohl nur der Ehrentreffer und ein Kölsch zum Trost.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "RB Leipzig gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.8,
+        "model_probability": 0.4839,
+        "implied_probability": 0.5556,
+        "edge": -0.1291,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "RB Leipzig gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.8,
+          "model_probability": 0.4839,
+          "implied_probability": 0.5556,
+          "edge": -0.1291,
+          "expected_value_eur": -1.63,
+          "stake_eur": 12.65,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "383815aff28fdbd722b5aaaac5719eeb"
     },
     {
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "5254b1cff79b46817c2246c3dd3b866ca20498c7280c5a13ae1723cc3d062cac",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.499,
+      "factors": {
+        "expected_goals": [
+          2.19,
+          1.23
+        ],
+        "probabilities": {
+          "home": 0.591,
+          "draw": 0.209,
+          "away": 0.2
+        },
+        "raw_probabilities": {
+          "home": 0.662,
+          "draw": 0.201,
+          "away": 0.137
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.588,
+          "draw": 0.209,
+          "away": 0.203,
+          "weight": 0.952
+        },
+        "home_advantage": 0.239,
+        "trained_on_matches": 721,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: Borussia Dortmund gegen FC Augsburg - Bundesliga",
+              "description": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. FC Augsburg spielt in Dortmund.",
+              "published": "2026-12-12T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-gegen-fc-augsburg,audiostream-borussia-dortmund-gegen-fc-augsburg-108.html"
+            },
+            {
+              "title": "BVB: Die Wahrheit über den Vertrag von Jan-Luca Riedl",
+              "description": "Borussia Dortmund, erste Bundesliga, spielertransfer, Fußball, Sport – Leuchtturm Essen, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-12T10:38:03+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bvb-die-wahrheit-ueber-den-vertrag-von-jan-luca-riedl-6b1b2b8ccb5b5040a94f4f95"
+            },
+            {
+              "title": "Nicht nur eine Frage des Tempos: Dortmund sucht die offensive Durchschlagskraft",
+              "description": "Viel Dominanz, wenig Gefahr: Die erste Hälfte von Borussia Dortmund gegen Inter Mailand offenbarte Probleme in der Entstehung von Torchancen. Auch, weil wichtige Kreative fehlen.",
+              "published": "2026-12-12T08:00:06+00:00",
+              "source": "kicker",
+              "source_label": "Kicker",
+              "url": "https://www.kicker.de/nicht-nur-eine-frage-des-tempos-dortmund-sucht-die-offensive-durchschlagskraft-1280106/artikel#omrss"
+            },
+            {
+              "title": "Bundesliga: Alles hängt an Dahmen – Das ist Augsburgs Torwart-Plan für den Sommer",
+              "description": "erste Bundesliga, FC Augsburg 1907, Neuer Manuel, FC Bayern München, DFB, Sport - Leuchtturm München, Dahmen Finn",
+              "published": "2026-12-11T18:36:45+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-alles-haengt-an-dahmen-das-ist-augsburgs-torwart-plan-fuer-den-sommer-6b1be2b1dada07c247d81ba7"
+            },
+            {
+              "title": "Bundesliga: Alle Infos und Aufstellungen zum 13. Spieltag",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-11T17:30:57+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-alle-infos-und-aufstellungen-zum-13-spieltag-6b1bb6c3045f645ee4f6098f"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 13
+            }
+          ],
+          "total_matches": 15,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2754,
+          "output_tokens": 381,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1427,
+              "output_tokens": 83
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1327,
+              "output_tokens": 298
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für den BVB, und zwar mit breiter Brust: Wenn die Schwarz-Gelben vor der Gelben Wand im Westfalenstadion aufspielen, ist Dortmund mit rund 59 Prozent der klare Favorit. Die Borussia dürfte vorne mehrfach durchbrechen, gut zwei Treffer sind an so einem Nachmittag im Revier fast Pflicht. Ganz ohne Gegentor wird es aber nicht gehen, denn die Fuggerstädter reisen nicht nur zum Bratwurstessen an und stochern sich ihr Törchen schon irgendwie zusammen. Am Ende jubelt die Südtribüne, und Augsburg nimmt die Erkenntnis mit nach Schwaben, dass ein Achtungserfolg eben noch kein Punkt ist.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Borussia Dortmund gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.6,
+        "model_probability": 0.6621,
+        "implied_probability": 0.625,
+        "edge": 0.0593,
+        "expected_value_eur": 1.47,
+        "stake_eur": 24.71,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0988,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "Borussia Dortmund gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.6,
+          "model_probability": 0.6621,
+          "implied_probability": 0.625,
+          "edge": 0.0593,
+          "expected_value_eur": 1.35,
+          "stake_eur": 22.83,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "62bd6b9d3f71c2fb35c063001180e147"
     },
     {
       "home": "SC Paderborn 07",
       "away": "SV 07 Elversberg",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "3ab7c82f78c668d7bf83fa2ed29578fac389bb3c738096d7ea978385ac77064c",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.107,
+      "factors": {
+        "expected_goals": [
+          1.62,
+          1.46
+        ],
+        "probabilities": {
+          "home": 0.41,
+          "draw": 0.25,
+          "away": 0.341
+        },
+        "raw_probabilities": {
+          "home": 0.526,
+          "draw": 0.22,
+          "away": 0.254
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.404,
+          "draw": 0.251,
+          "away": 0.345,
+          "weight": 0.952
+        },
+        "home_advantage": 0.239,
+        "trained_on_matches": 721,
+        "news_checked": 3,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: SC Paderborn 07 gegen SV 07 Elversberg - Bundesliga",
+              "description": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. SV 07 Elversberg spielt in Paderborn.",
+              "published": "2026-12-12T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/sc-paderborn-07-gegen-sv-07-elversberg,audiostream-sc-paderborn-07-gegen-sv-07-elversberg-106.html"
+            },
+            {
+              "title": "Bundesliga: Das sind die Einkaufslisten aller 18 Klubs!",
+              "description": "erste Bundesliga, spielertransfer, Transferperiode, Borussia Dortmund, FC Bayern München, Eintracht Frankfurt, 1899 Hoffenheim, Bayer Leverkusen, RB Leipzig, SV Elversberg, Werder Bremen, 1. FC Köln, Borussia Mönchengladbach, Mainz 05, FC Augsburg 1907, Hamburger SV, VfB Stuttgart, 1. FC Union Berlin, SC Freiburg, FC Schalke, SC Paderborn 07, Aufmacher-Bereich, super-a-teaser, quad-teaser",
+              "published": "2026-12-11T11:25:20+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-das-sind-die-einkaufslisten-aller-18-klubs-6b1a7975a269d01651fa58f1"
+            },
+            {
+              "title": "Bundesliga: RB Leipzig verzichtete im Winter auf Camp und Testspiel",
+              "description": "RB Leipzig, erste Bundesliga, Schäfer Marcel, Sport - Leuchtturm Leipzig, Demichelis Martin, Winter, Trainingslager, SC Paderborn 07",
+              "published": "2026-12-10T12:40:39+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-rb-leipzig-verzichtete-im-winter-auf-camp-und-testspiel-6b1a8abf638220b07f48760f"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 2
+            }
+          ],
+          "total_matches": 3,
+          "returned": 3,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2627,
+          "output_tokens": 398,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1293,
+              "output_tokens": 83
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1334,
+              "output_tokens": 315
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für den SC Paderborn – mehr als ein knapper Heimvorteil ist hier aber nicht drin, denn das ist ein Duell auf Augenhöhe, bei dem die Ostwestfalen nur eine Nasenspitze vorn liegen. Mit gut 40 Prozent Siegchance gehen die Paderborner ins Rennen, doch die Saarländer aus Elversberg reisen keineswegs als Kanonenfutter an und dürften ihre eigenen Treffer mitbringen. Auf beiden Seiten riecht es nach Toren statt nach zähem Abnutzungskampf, und am Ende sollte die Heimkulisse in Paderborn den einen Treffer Unterschied machen. Wer hier blind auf einen Spaziergang für Blau-Schwarz setzt, hat die Rechnung ohne die Gäste aus dem Saarland gemacht.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Paderborn 07 gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.45,
+        "model_probability": 0.5255,
+        "implied_probability": 0.4082,
+        "edge": 0.2875,
+        "expected_value_eur": 14.25,
+        "stake_eur": 49.57,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1983,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "SC Paderborn 07 gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.45,
+          "model_probability": 0.5255,
+          "implied_probability": 0.4082,
+          "edge": 0.2875,
+          "expected_value_eur": 4.32,
+          "stake_eur": 15.03,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "431a93677a16b0560e0a8b261e853e87"
     },
     {
       "home": "VfB Stuttgart",
       "away": "1. FC Union Berlin",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "b00e0a2b3f390f02b7fb76a7952d85e66c9e8b57d99a9708f2c459423016b30a",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.644,
+      "factors": {
+        "expected_goals": [
+          2.44,
+          1.12
+        ],
+        "probabilities": {
+          "home": 0.667,
+          "draw": 0.183,
+          "away": 0.15
+        },
+        "raw_probabilities": {
+          "home": 0.691,
+          "draw": 0.182,
+          "away": 0.128
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.666,
+          "draw": 0.183,
+          "away": 0.151,
+          "weight": 0.952
+        },
+        "home_advantage": 0.239,
+        "trained_on_matches": 721,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: VfB Stuttgart gegen 1. FC Union Berlin - Bundesliga",
+              "description": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. 1. FC Union Berlin spielt in Stuttgart.",
+              "published": "2026-12-12T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-gegen-1-fc-union-berlin,audiostream-vfb-stuttgart-gegen-1-fc-union-berlin-110.html"
+            },
+            {
+              "title": "Bundesliga: Alle Infos und Aufstellungen zum 13. Spieltag",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-11T17:30:57+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-alle-infos-und-aufstellungen-zum-13-spieltag-6b1bb6c3045f645ee4f6098f"
+            },
+            {
+              "title": "VfB Stuttgart: Top-Stars stürzen ab! Stuttgart größter Marktwert-Verlierer der Liga",
+              "description": "VfB Stuttgart, Fußball, Hoeneß Sebastian, erste Bundesliga, Wehrle Alexander, Wohlgemuth Fabian, Undav Deniz, Leweling Jamie, Stiller Angelo, Sport - Leuchtturm München, Bundesliga, Champions League, Champions League, Transfermarkt.de",
+              "published": "2026-12-11T14:37:25+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-top-stars-stuerzen-ab-stuttgart-groesster-marktwert-verlierer-der-liga-6b1bdadc045f645ee4f60e91"
+            },
+            {
+              "title": "VfB Stuttgart „Charaktertest!“: Chef-Druck vor dem Krisengipfel gegen Union",
+              "description": "VfB Stuttgart, Fußball, Hoeneß Sebastian, Wohlgemuth Fabian, Wehrle Alexander, Sport - Leuchtturm München",
+              "published": "2026-12-11T14:25:00+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-charaktertest-chef-druck-vor-dem-krisengipfel-gegen-union-6b1bdb07dada07c247d81a23"
+            },
+            {
+              "title": "VfB Stuttgart: Er verletzte sich gegen Lille: VfB-Star Ramon Hendriks fehlt mehrere Wochen",
+              "description": "VfB Stuttgart, Fußball, Hoeneß Sebastian, Wehrle Alexander, Wohlgemuth Fabian, Sport - Leuchtturm München",
+              "published": "2026-12-11T13:37:29+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-er-verletzte-sich-gegen-lille-vfb-star-ramon-hendriks-fehlt-mehrere-wochen-6b1beb2ba7d2b2399fb9d2af"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 13
+            }
+          ],
+          "total_matches": 14,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2832,
+          "output_tokens": 606,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1498,
+              "output_tokens": 304
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1334,
+              "output_tokens": 302
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp für den 13. Spieltag: 2:1 für den VfB, und wer in Cannstatt auf etwas anderes setzt, hat zu viel Trollinger erwischt. Die Schwaben gehen als klarer Favorit ins Spiel, zwei von drei Partien dieser Art gewinnen die Brustringträger, und die Gastgeber bringen mit rund zweieinhalb Toren genug Wucht mit, um die Eisernen aus Köpenick ordentlich durchzuschütteln. Ganz ohne Gegentor wird das aber nicht abgehen, denn Union kommt selten mit leeren Händen und stochert sich gern mal einen rein. Am Ende jubelt die Cannstatter Kurve, die Berliner fahren mit einem Ehrentreffer und einer langen Heimfahrt zurück an die Spree.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "VfB Stuttgart gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.42,
+        "model_probability": 0.6906,
+        "implied_probability": 0.7042,
+        "edge": -0.0193,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "VfB Stuttgart gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.42,
+          "model_probability": 0.6906,
+          "implied_probability": 0.7042,
+          "edge": -0.0193,
+          "expected_value_eur": -0.47,
+          "stake_eur": 24.47,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "d0906876ef7f36bf15209b9484e36507"
     },
     {
       "home": "Borussia Mönchengladbach",

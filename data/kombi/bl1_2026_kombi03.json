@@ -5,8 +5,52 @@
   "type": "kombi",
   "mode": "paper",
   "market": "h2h_90min",
-  "status": "sealed",
+  "status": "revealed",
   "hash": "802f984e7ef1b1afb1b5b0612754dbbf2aeaddf0097277e80cc2bf07b49576ca",
   "sealed_at_utc": "2026-12-12T13:32:17Z",
-  "reveal_after_utc": "2026-12-12T14:30:00Z"
+  "reveal_after_utc": "2026-12-12T14:30:00Z",
+  "legs": [
+    {
+      "home": "VfB Stuttgart",
+      "away": "1. FC Union Berlin",
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "selection": "home",
+      "selection_label": "VfB Stuttgart gewinnt",
+      "odds_decimal": 1.5,
+      "model_probability": 0.6906,
+      "implied_probability": 0.6667,
+      "edge": 0.036,
+      "source": "tipico_de",
+      "source_label": "Tipico"
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "selection": "home",
+      "selection_label": "Borussia Dortmund gewinnt",
+      "odds_decimal": 1.55,
+      "model_probability": 0.6621,
+      "implied_probability": 0.6452,
+      "edge": 0.0262,
+      "source": "tipico_de",
+      "source_label": "Tipico"
+    }
+  ],
+  "leg_count": 2,
+  "total_odds": 2.325,
+  "combined_probability": 0.4572,
+  "combined_edge": 0.0631,
+  "stake_eur": 11.91,
+  "potential_payout_eur": 27.69,
+  "staking": {
+    "mode": "fractional_kelly",
+    "bankroll_eur": 1000.0,
+    "kelly_fraction": 0.0476,
+    "applied_kelly_fraction": 0.25,
+    "min_stake_eur": 10.0,
+    "max_stake_eur": 100.0
+  },
+  "created_utc": "2026-12-12T13:31:45Z",
+  "salt": "39dfe56b3ea87357e1b5a0b78196e0ae"
 }
