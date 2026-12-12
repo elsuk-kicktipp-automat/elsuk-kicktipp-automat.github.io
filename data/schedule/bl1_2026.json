@@ -807,14 +807,14 @@
           "kickoff_utc": "2027-01-13T19:30:00Z"
         },
         {
-          "home": "FC Schalke 04",
-          "away": "SV Werder Bremen",
-          "kickoff_utc": "2027-01-13T19:30:00Z"
-        },
-        {
           "home": "SC Freiburg",
           "away": "Hamburger SV",
           "kickoff_utc": "2027-01-13T19:30:00Z"
+        },
+        {
+          "home": "FC Schalke 04",
+          "away": "SV Werder Bremen",
+          "kickoff_utc": "2027-01-14T19:30:00Z"
         }
       ]
     },
