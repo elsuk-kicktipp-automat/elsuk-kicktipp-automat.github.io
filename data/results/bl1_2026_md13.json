@@ -4,47 +4,47 @@
   "matchday": 13,
   "stage": "13. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 0,
-  "matches_scored": 1,
-  "matches_open": 5,
+  "points_total": 2,
+  "matches_scored": 3,
+  "matches_open": 3,
   "hits": {
     "exact": 0,
     "goal_diff": 0,
-    "tendency": 0,
-    "miss": 1
+    "tendency": 1,
+    "miss": 2
   },
   "shadow_points": {
-    "most_probable": 0,
-    "elo_favorite": 0,
+    "most_probable": 2,
+    "elo_favorite": 4,
     "always_draw": 0,
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 1,
-    "elo_favorite": 1,
-    "always_draw": 1,
+    "most_probable": 3,
+    "elo_favorite": 3,
+    "always_draw": 3,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.7414,
+  "brier_avg": 0.622,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 48.17,
-    "payout_total_eur": 0.0,
-    "profit_total_eur": -48.17,
-    "roi": -1.0,
-    "bets_scored": 1,
-    "bets_won": 0,
+    "stake_total_eur": 72.88,
+    "payout_total_eur": 39.54,
+    "profit_total_eur": -33.34,
+    "roi": -0.4575,
+    "bets_scored": 2,
+    "bets_won": 1,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 16.98,
-      "payout_total_eur": 0.0,
-      "profit_total_eur": -16.98,
-      "roi": -1.0,
-      "bets_scored": 1,
-      "bets_won": 0,
+      "stake_total_eur": 52.46,
+      "payout_total_eur": 36.53,
+      "profit_total_eur": -15.93,
+      "roi": -0.3037,
+      "bets_scored": 3,
+      "bets_won": 1,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -108,13 +108,111 @@
       "home": "1. FC Köln",
       "away": "RB Leipzig",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        2
+      ],
+      "result": [
+        4,
+        1
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 2,
+        "always_draw": 0
+      },
+      "brier": 0.8737,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "RB Leipzig gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.8,
+        "model_probability": 0.4839,
+        "implied_probability": 0.5556,
+        "edge": -0.1291,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 12.65,
+          "payout_eur": 0.0,
+          "profit_eur": -12.65
+        }
+      }
     },
     {
       "home": "Borussia Dortmund",
       "away": "FC Augsburg",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        4,
+        2
+      ],
+      "points": 2,
+      "shadow_points": {
+        "most_probable": 2,
+        "elo_favorite": 2,
+        "always_draw": 0
+      },
+      "brier": 0.251,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Borussia Dortmund gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.6,
+        "model_probability": 0.6621,
+        "implied_probability": 0.625,
+        "edge": 0.0593,
+        "expected_value_eur": 1.47,
+        "stake_eur": 24.71,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0988,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "won",
+        "stake_eur": 24.71,
+        "payout_eur": 39.54,
+        "profit_eur": 14.83
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 22.83,
+          "payout_eur": 36.53,
+          "profit_eur": 13.7
+        }
+      }
     },
     {
       "home": "SC Paderborn 07",
