@@ -144,6 +144,11 @@
     },
     {
       "home_key": "bormonchengladbach",
+      "away_key": "eintrachtfrankfurt",
+      "verified_at_utc": "2026-12-12T13:33:03Z"
+    },
+    {
+      "home_key": "bormonchengladbach",
       "away_key": "fsvmainz05",
       "verified_at_utc": "2026-09-19T09:32:39Z"
     },
