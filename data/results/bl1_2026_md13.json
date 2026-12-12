@@ -4,47 +4,47 @@
   "matchday": 13,
   "stage": "13. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 2,
-  "matches_scored": 3,
-  "matches_open": 3,
+  "points_total": 6,
+  "matches_scored": 5,
+  "matches_open": 1,
   "hits": {
-    "exact": 0,
+    "exact": 1,
     "goal_diff": 0,
     "tendency": 1,
-    "miss": 2
+    "miss": 3
   },
   "shadow_points": {
-    "most_probable": 2,
-    "elo_favorite": 4,
+    "most_probable": 6,
+    "elo_favorite": 8,
     "always_draw": 0,
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 3,
-    "elo_favorite": 3,
-    "always_draw": 3,
+    "most_probable": 5,
+    "elo_favorite": 5,
+    "always_draw": 5,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.622,
+  "brier_avg": 0.5396,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 72.88,
+    "stake_total_eur": 122.45,
     "payout_total_eur": 39.54,
-    "profit_total_eur": -33.34,
-    "roi": -0.4575,
-    "bets_scored": 2,
+    "profit_total_eur": -82.91,
+    "roi": -0.6771,
+    "bets_scored": 3,
     "bets_won": 1,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 52.46,
-      "payout_total_eur": 36.53,
-      "profit_total_eur": -15.93,
-      "roi": -0.3037,
-      "bets_scored": 3,
-      "bets_won": 1,
+      "stake_total_eur": 91.96,
+      "payout_total_eur": 71.28,
+      "profit_total_eur": -20.68,
+      "roi": -0.2249,
+      "bets_scored": 5,
+      "bets_won": 2,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -218,13 +218,111 @@
       "home": "SC Paderborn 07",
       "away": "SV 07 Elversberg",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        1,
+        4
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.6649,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Paderborn 07 gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.45,
+        "model_probability": 0.5255,
+        "implied_probability": 0.4082,
+        "edge": 0.2875,
+        "expected_value_eur": 14.25,
+        "stake_eur": 49.57,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1983,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "lost",
+        "stake_eur": 49.57,
+        "payout_eur": 0.0,
+        "profit_eur": -49.57
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 15.03,
+          "payout_eur": 0.0,
+          "profit_eur": -15.03
+        }
+      }
     },
     {
       "home": "VfB Stuttgart",
       "away": "1. FC Union Berlin",
       "kickoff_utc": "2026-12-12T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 4,
+      "shadow_points": {
+        "most_probable": 4,
+        "elo_favorite": 4,
+        "always_draw": 0
+      },
+      "brier": 0.1669,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "VfB Stuttgart gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.42,
+        "model_probability": 0.6906,
+        "implied_probability": 0.7042,
+        "edge": -0.0193,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 24.47,
+          "payout_eur": 34.75,
+          "profit_eur": 10.28
+        }
+      }
     },
     {
       "home": "Borussia Mönchengladbach",

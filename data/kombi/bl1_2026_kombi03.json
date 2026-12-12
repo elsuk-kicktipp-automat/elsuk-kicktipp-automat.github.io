@@ -21,7 +21,12 @@
       "implied_probability": 0.6667,
       "edge": 0.036,
       "source": "tipico_de",
-      "source_label": "Tipico"
+      "source_label": "Tipico",
+      "result": [
+        2,
+        1
+      ],
+      "won": true
     },
     {
       "home": "Borussia Dortmund",
@@ -34,7 +39,12 @@
       "implied_probability": 0.6452,
       "edge": 0.0262,
       "source": "tipico_de",
-      "source_label": "Tipico"
+      "source_label": "Tipico",
+      "result": [
+        4,
+        2
+      ],
+      "won": true
     }
   ],
   "leg_count": 2,
@@ -52,5 +62,12 @@
     "max_stake_eur": 100.0
   },
   "created_utc": "2026-12-12T13:31:45Z",
-  "salt": "39dfe56b3ea87357e1b5a0b78196e0ae"
+  "salt": "39dfe56b3ea87357e1b5a0b78196e0ae",
+  "result": {
+    "outcome": "won",
+    "stake_eur": 11.91,
+    "payout_eur": 27.69,
+    "profit_eur": 15.78,
+    "settled_at_utc": "2026-12-12T16:31:13Z"
+  }
 }
