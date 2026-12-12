@@ -233,6 +233,14 @@
       "status": "sealed",
       "hash": "b00e0a2b3f390f02b7fb76a7952d85e66c9e8b57d99a9708f2c459423016b30a",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "Borussia Mönchengladbach",
+      "away": "Eintracht Frankfurt",
+      "kickoff_utc": "2026-12-12T17:30:00Z",
+      "status": "sealed",
+      "hash": "611c07cd5e121745c6d00be4f4d047990c8bc96a11c48232b911066ed74c1095",
+      "paper_bet_status": "sealed"
     }
   ]
 }
