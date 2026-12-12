@@ -5,27 +5,27 @@
   "stage": "13. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 6,
-  "matches_scored": 5,
-  "matches_open": 1,
+  "matches_scored": 6,
+  "matches_open": 0,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
     "tendency": 1,
-    "miss": 3
+    "miss": 4
   },
   "shadow_points": {
-    "most_probable": 6,
+    "most_probable": 8,
     "elo_favorite": 8,
-    "always_draw": 0,
+    "always_draw": 2,
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 5,
-    "elo_favorite": 5,
-    "always_draw": 5,
+    "most_probable": 6,
+    "elo_favorite": 6,
+    "always_draw": 6,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.5396,
+  "brier_avg": 0.5949,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,11 +39,11 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 91.96,
+      "stake_total_eur": 99.84,
       "payout_total_eur": 71.28,
-      "profit_total_eur": -20.68,
-      "roi": -0.2249,
-      "bets_scored": 5,
+      "profit_total_eur": -28.56,
+      "roi": -0.2861,
+      "bets_scored": 6,
       "bets_won": 2,
       "bankroll_start_eur": 1000.0
     }
@@ -328,7 +328,56 @@
       "home": "Borussia Mönchengladbach",
       "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-12-12T17:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        2
+      ],
+      "result": [
+        2,
+        2
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 2,
+        "elo_favorite": 0,
+        "always_draw": 2
+      },
+      "brier": 0.8716,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "Eintracht Frankfurt gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.15,
+        "model_probability": 0.4004,
+        "implied_probability": 0.4651,
+        "edge": -0.1391,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 7.88,
+          "payout_eur": 0.0,
+          "profit_eur": -7.88
+        }
+      }
     }
   ]
 }
