@@ -950,9 +950,191 @@
       "home": "Borussia Mönchengladbach",
       "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-12-12T17:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "611c07cd5e121745c6d00be4f4d047990c8bc96a11c48232b911066ed74c1095",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.151,
+      "factors": {
+        "expected_goals": [
+          1.51,
+          1.75
+        ],
+        "probabilities": {
+          "home": 0.329,
+          "draw": 0.24,
+          "away": 0.431
+        },
+        "raw_probabilities": {
+          "home": 0.366,
+          "draw": 0.234,
+          "away": 0.4
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.327,
+          "draw": 0.241,
+          "away": 0.432,
+          "weight": 0.952
+        },
+        "home_advantage": 0.239,
+        "trained_on_matches": 721,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: Borussia Mönchengladbach gegen Eintracht Frankfurt - Bundesliga",
+              "description": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 18:30 Uhr. Eintracht Frankfurt spielt in Mönchengladbach.",
+              "published": "2026-12-12T18:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/borussia-moenchengladbach-gegen-eintracht-frankfurt,audiostream-borussia-moenchengladbach-gegen-eintracht-frankfurt-106.html"
+            },
+            {
+              "title": "Frankfurt hält Bremen auf Distanz",
+              "description": "Am 12. Spieltag der Frauen-Bundesliga hat Werder Bremen die Chance verpasst, mit Eintracht Frankfurt gleichzuziehen.",
+              "published": "2026-12-12T14:08:53+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306343/werder-bremen_eintracht-frankfurt/liveticker"
+            },
+            {
+              "title": "Borussia Mönchengladbach: Gladbach-Profis zofften sich bei WhatsApp!",
+              "description": "erste Bundesliga, Borussia Mönchengladbach, Batz Daniel, Nicolas Moritz, Schröder Rouven, Sport – Leuchtturm Essen, Aufmacher-Bereich, super-a-teaser, quad-teaser",
+              "published": "2026-12-12T12:29:18+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-gladbach-profis-zofften-sich-bei-whatsapp-6b1ba7badada07c247d812d8"
+            },
+            {
+              "title": "Borussia Mönchengladbach: Blessin will endlich faire Schiedsrichter",
+              "description": "erste Bundesliga, Borussia Mönchengladbach, Blessin Alexander, Schröder Rouven, Fußball, Sport – Leuchtturm Essen, Eintracht Frankfurt",
+              "published": "2026-12-12T11:09:56+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-blessin-will-endlich-faire-schiedsrichter-6b1d14478324fcf23b7416d9"
+            },
+            {
+              "title": "Borussia Mönchengladbach: Joe Scally plant den 1. Frankfurt-Dreier",
+              "description": "Borussia Mönchengladbach, erste Bundesliga, Sport – Leuchtturm Essen, Scally Joe, Hütter Adi, Stöger Kevin, Blessin Alexander",
+              "published": "2026-12-12T06:01:31+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/borussia-moenchengladbach-joe-scally-plant-den-1-frankfurt-dreier-6b19a12197dbfc886198d7e4"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 2
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 15
+            }
+          ],
+          "total_matches": 17,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2715,
+          "output_tokens": 376,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1374,
+              "output_tokens": 84
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1341,
+              "output_tokens": 292
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp für den Borussia-Park: 1:2, die Eintracht nimmt die Punkte mit an den Main. Die Hessen reisen als leichter Favorit an den Niederrhein, mit 43 Prozent Siegchance sind sie die Truppe, auf die man sein Bier setzen sollte, ohne gleich die ganze Runde zu verwetten. Die Fohlen werden vor eigener Kulisse ordentlich galoppieren und ihr Tor machen, aber hinten dürfte die Adlerträger-Offensive einmal mehr durchkommen, als den Grün-Weiß-Schwarzen lieb ist. Kein Abnutzungskampf also, sondern eine offene Partie mit Toren auf beiden Seiten, in der Frankfurt am Ende den einen Schritt cleverer ist.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "Eintracht Frankfurt gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.15,
+        "model_probability": 0.4004,
+        "implied_probability": 0.4651,
+        "edge": -0.1391,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "Eintracht Frankfurt gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.15,
+          "model_probability": 0.4004,
+          "implied_probability": 0.4651,
+          "edge": -0.1391,
+          "expected_value_eur": -1.1,
+          "stake_eur": 7.88,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "88bac3515c9af029c107af805f1ee849"
     }
   ]
 }
