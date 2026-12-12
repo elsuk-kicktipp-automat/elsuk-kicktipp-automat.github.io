@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 0,
   "matches_scored": 1,
-  "matches_open": 0,
+  "matches_open": 4,
   "hits": {
     "exact": 0,
     "goal_diff": 0,
@@ -103,6 +103,30 @@
           "profit_eur": -16.98
         }
       }
+    },
+    {
+      "home": "1. FC Köln",
+      "away": "RB Leipzig",
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "Borussia Dortmund",
+      "away": "FC Augsburg",
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "SC Paderborn 07",
+      "away": "SV 07 Elversberg",
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "VfB Stuttgart",
+      "away": "1. FC Union Berlin",
+      "kickoff_utc": "2026-12-12T14:30:00Z",
+      "status": "sealed"
     }
   ]
 }
