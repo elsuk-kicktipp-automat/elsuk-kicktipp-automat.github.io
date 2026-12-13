@@ -1135,6 +1135,14 @@
         }
       },
       "salt": "88bac3515c9af029c107af805f1ee849"
+    },
+    {
+      "home": "1. FSV Mainz 05",
+      "away": "SC Freiburg",
+      "kickoff_utc": "2026-12-13T14:30:00Z",
+      "status": "sealed",
+      "hash": "d6b75c211d8d45a9f060483904c296763aa66236d10c291a41ff207153b2d6bc",
+      "paper_bet_status": "sealed"
     }
   ]
 }
