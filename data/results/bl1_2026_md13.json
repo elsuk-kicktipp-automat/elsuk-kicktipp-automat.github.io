@@ -5,13 +5,13 @@
   "stage": "13. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 6,
-  "matches_scored": 6,
-  "matches_open": 3,
+  "matches_scored": 7,
+  "matches_open": 2,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
     "tendency": 1,
-    "miss": 4
+    "miss": 5
   },
   "shadow_points": {
     "most_probable": 8,
@@ -20,30 +20,30 @@
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 6,
-    "elo_favorite": 6,
-    "always_draw": 6,
+    "most_probable": 7,
+    "elo_favorite": 7,
+    "always_draw": 7,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.5949,
+  "brier_avg": 0.6043,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 122.45,
+    "stake_total_eur": 132.31,
     "payout_total_eur": 39.54,
-    "profit_total_eur": -82.91,
-    "roi": -0.6771,
-    "bets_scored": 3,
+    "profit_total_eur": -92.77,
+    "roi": -0.7012,
+    "bets_scored": 4,
     "bets_won": 1,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 99.84,
+      "stake_total_eur": 108.62,
       "payout_total_eur": 71.28,
-      "profit_total_eur": -28.56,
-      "roi": -0.2861,
-      "bets_scored": 6,
+      "profit_total_eur": -37.34,
+      "roi": -0.3438,
+      "bets_scored": 7,
       "bets_won": 2,
       "bankroll_start_eur": 1000.0
     }
@@ -383,7 +383,56 @@
       "home": "1. FSV Mainz 05",
       "away": "SC Freiburg",
       "kickoff_utc": "2026-12-13T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        0
+      ],
+      "result": [
+        1,
+        4
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.6605,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FSV Mainz 05 gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.55,
+        "model_probability": 0.4161,
+        "implied_probability": 0.3922,
+        "edge": 0.0611,
+        "expected_value_eur": 0.6,
+        "stake_eur": 9.86,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0394,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "lost",
+        "stake_eur": 9.86,
+        "payout_eur": 0.0,
+        "profit_eur": -9.86
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 8.78,
+          "payout_eur": 0.0,
+          "profit_eur": -8.78
+        }
+      }
     },
     {
       "home": "TSG Hoffenheim",
