@@ -1143,6 +1143,14 @@
       "status": "sealed",
       "hash": "d6b75c211d8d45a9f060483904c296763aa66236d10c291a41ff207153b2d6bc",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "TSG Hoffenheim",
+      "away": "FC Bayern München",
+      "kickoff_utc": "2026-12-13T16:30:00Z",
+      "status": "sealed",
+      "hash": "318b746300559ea7905efb44a75829f4bfdd54113c26dbee12e44d3042c50fbd",
+      "paper_bet_status": "sealed"
     }
   ]
 }

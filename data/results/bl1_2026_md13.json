@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 6,
   "matches_scored": 6,
-  "matches_open": 1,
+  "matches_open": 2,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
@@ -383,6 +383,12 @@
       "home": "1. FSV Mainz 05",
       "away": "SC Freiburg",
       "kickoff_utc": "2026-12-13T14:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "TSG Hoffenheim",
+      "away": "FC Bayern München",
+      "kickoff_utc": "2026-12-13T16:30:00Z",
       "status": "sealed"
     }
   ]
