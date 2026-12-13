@@ -4,13 +4,13 @@
   "matchday": 13,
   "stage": "13. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 6,
-  "matches_scored": 8,
-  "matches_open": 1,
+  "points_total": 8,
+  "matches_scored": 9,
+  "matches_open": 0,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
-    "tendency": 1,
+    "tendency": 2,
     "miss": 6
   },
   "shadow_points": {
@@ -20,12 +20,12 @@
     "llm_adjusted": 0
   },
   "shadow_matches": {
-    "most_probable": 8,
-    "elo_favorite": 8,
-    "always_draw": 8,
+    "most_probable": 9,
+    "elo_favorite": 9,
+    "always_draw": 9,
     "llm_adjusted": 0
   },
-  "brier_avg": 0.633,
+  "brier_avg": 0.6037,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,12 +39,12 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 133.62,
-      "payout_total_eur": 71.28,
-      "profit_total_eur": -62.34,
-      "roi": -0.4665,
-      "bets_scored": 8,
-      "bets_won": 2,
+      "stake_total_eur": 146.33,
+      "payout_total_eur": 94.79,
+      "profit_total_eur": -51.54,
+      "roi": -0.3522,
+      "bets_scored": 9,
+      "bets_won": 3,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -493,7 +493,56 @@
       "home": "SV Werder Bremen",
       "away": "Bayer 04 Leverkusen",
       "kickoff_utc": "2026-12-13T18:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        2
+      ],
+      "result": [
+        0,
+        3
+      ],
+      "points": 2,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.3694,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "Bayer 04 Leverkusen gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.85,
+        "model_probability": 0.485,
+        "implied_probability": 0.5405,
+        "edge": -0.1027,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 12.71,
+          "payout_eur": 23.51,
+          "profit_eur": 10.8
+        }
+      }
     }
   ]
 }
