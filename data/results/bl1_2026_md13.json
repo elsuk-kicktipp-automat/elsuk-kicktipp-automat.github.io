@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 6,
   "matches_scored": 6,
-  "matches_open": 2,
+  "matches_open": 3,
   "hits": {
     "exact": 1,
     "goal_diff": 0,
@@ -389,6 +389,12 @@
       "home": "TSG Hoffenheim",
       "away": "FC Bayern München",
       "kickoff_utc": "2026-12-13T16:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "SV Werder Bremen",
+      "away": "Bayer 04 Leverkusen",
+      "kickoff_utc": "2026-12-13T18:30:00Z",
       "status": "sealed"
     }
   ]

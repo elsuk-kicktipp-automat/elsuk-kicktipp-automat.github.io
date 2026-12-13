@@ -1151,6 +1151,14 @@
       "status": "sealed",
       "hash": "318b746300559ea7905efb44a75829f4bfdd54113c26dbee12e44d3042c50fbd",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "SV Werder Bremen",
+      "away": "Bayer 04 Leverkusen",
+      "kickoff_utc": "2026-12-13T18:30:00Z",
+      "status": "sealed",
+      "hash": "9f30c1854a4a81ea3a82266c7b2887e78a5e7dfab76b6ed7ebb94dec2d654d51",
+      "paper_bet_status": "sealed"
     }
   ]
 }
