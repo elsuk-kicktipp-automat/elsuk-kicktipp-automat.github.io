@@ -554,6 +554,11 @@
     },
     {
       "home_key": "werderbremen",
+      "away_key": "bayer04leverkusen",
+      "verified_at_utc": "2026-12-13T14:32:48Z"
+    },
+    {
+      "home_key": "werderbremen",
       "away_key": "bormonchengladbach",
       "verified_at_utc": "2026-11-27T18:37:35Z"
     },
