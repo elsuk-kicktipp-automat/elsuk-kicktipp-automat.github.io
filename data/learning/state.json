@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-12-12T19:31:28Z",
+  "updated_utc": "2026-12-13T16:31:10Z",
   "competition": "bl1",
   "season": 2026,
-  "scored_matches": 113,
+  "scored_matches": 114,
   "llm_trust": {
     "samples": 7,
     "min_samples": 10,
@@ -12,14 +12,14 @@
     "trusted": false
   },
   "market_weight": {
-    "samples": 111,
+    "samples": 112,
     "min_samples": 20,
     "default": 0.7,
     "best": 1.0,
-    "applied": 0.954,
+    "applied": 0.955,
     "log_loss": {
-      "best": 0.9919,
-      "default": 1.0012
+      "best": 0.9927,
+      "default": 1.002
     }
   }
 }
