@@ -1140,9 +1140,175 @@
       "home": "1. FSV Mainz 05",
       "away": "SC Freiburg",
       "kickoff_utc": "2026-12-13T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "d6b75c211d8d45a9f060483904c296763aa66236d10c291a41ff207153b2d6bc",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        0
+      ],
+      "advance_tip": null,
+      "expected_points": 1.067,
+      "factors": {
+        "expected_goals": [
+          1.31,
+          1.23
+        ],
+        "probabilities": {
+          "home": 0.381,
+          "draw": 0.28,
+          "away": 0.339
+        },
+        "raw_probabilities": {
+          "home": 0.416,
+          "draw": 0.254,
+          "away": 0.33
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.38,
+          "draw": 0.281,
+          "away": 0.34,
+          "weight": 0.954
+        },
+        "home_advantage": 0.238,
+        "trained_on_matches": 726,
+        "news_checked": 3,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Bundesliga: Alle Infos und Aufstellungen zum 13. Spieltag",
+              "description": "Borussia Dortmund, Bayer Leverkusen, 1899 Hoffenheim, Mühlenbeck Marcus, FC Schalke, RB Leipzig, Mainz 05, Eintracht Frankfurt, VfB Stuttgart, SC Freiburg, TorAlarm Top-News, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-11T17:30:57+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bundesliga-alle-infos-und-aufstellungen-zum-13-spieltag-6b1bb6c3045f645ee4f6098f"
+            },
+            {
+              "title": "SC Freiburg: So reagiert Matanovic auf seinen Mega-Wert",
+              "description": "erste Bundesliga, SC Freiburg, Fußball, Bundesliga, Schuster Julian, Matanovic Igor, Sport - Leuchtturm Zentral",
+              "published": "2026-12-11T14:28:24+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/sc-freiburg-so-reagiert-matanovic-auf-seinen-mega-wert-6b1bf4c6496b28e5683f22ec"
+            },
+            {
+              "title": "Fußball: Freiburg-Superstar spricht über seine Zukunft",
+              "description": "erste Bundesliga, SC Freiburg, Fußball, Schuster Julian, Bundesliga, Matanovic Igor, Sport - Leuchtturm Zentral",
+              "published": "2026-12-11T12:29:22+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fussball-freiburg-superstar-spricht-ueber-seine-zukunft-6b1bd513ab5ac9bfce4cdeca"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 3
+            }
+          ],
+          "total_matches": 3,
+          "returned": 3,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2507,
+          "output_tokens": 397,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1173,
+              "output_tokens": 87
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1334,
+              "output_tokens": 310
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Ich tippe 1:0 für die Nullfünfer – und zwar mit einem schiefen Grinsen, denn das hier ist ein Duell auf Augenhöhe, bei dem der Heimvorteil gerade so den Ausschlag geben dürfte. Mainz hat mit 38 Prozent knapp die Nase vorn, aber die Breisgauer reisen nicht als Kanonenfutter an den Rhein, sondern als ebenbürtiger Gegner, der jederzeit selbst zustechen kann. Ein Torfestival erwarte ich nicht, eher einen zähen Abnutzungskampf, in dem ein einziger Treffer vor heimischer Kulisse in der Mewa Arena das Ding entscheidet. Wer am Ende jubelt, hat sich das hart erarbeitet – und ich setze darauf, dass es die Rot-Weißen sind.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FSV Mainz 05 gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.55,
+        "model_probability": 0.4161,
+        "implied_probability": 0.3922,
+        "edge": 0.0611,
+        "expected_value_eur": 0.6,
+        "stake_eur": 9.86,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0394,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "1. FSV Mainz 05 gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.55,
+          "model_probability": 0.4161,
+          "implied_probability": 0.3922,
+          "edge": 0.0611,
+          "expected_value_eur": 0.54,
+          "stake_eur": 8.78,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "3c4c5491614de3f095c69c4235e9f98f"
     },
     {
       "home": "TSG Hoffenheim",
