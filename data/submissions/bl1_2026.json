@@ -339,6 +339,11 @@
     },
     {
       "home_key": "fsvmainz05",
+      "away_key": "scfreiburg",
+      "verified_at_utc": "2026-12-13T10:32:38Z"
+    },
+    {
+      "home_key": "fsvmainz05",
       "away_key": "scpaderborn07",
       "verified_at_utc": "2026-08-29T09:33:41Z"
     },
