@@ -1504,9 +1504,144 @@
       "home": "SV Werder Bremen",
       "away": "Bayer 04 Leverkusen",
       "kickoff_utc": "2026-12-13T18:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "9f30c1854a4a81ea3a82266c7b2887e78a5e7dfab76b6ed7ebb94dec2d654d51",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.32,
+      "factors": {
+        "expected_goals": [
+          1.32,
+          1.88
+        ],
+        "probabilities": {
+          "home": 0.262,
+          "draw": 0.234,
+          "away": 0.504
+        },
+        "raw_probabilities": {
+          "home": 0.284,
+          "draw": 0.231,
+          "away": 0.485
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.261,
+          "draw": 0.234,
+          "away": 0.505,
+          "weight": 0.954
+        },
+        "home_advantage": 0.238,
+        "trained_on_matches": 726,
+        "news_checked": 0,
+        "news_sources": {
+          "snippets": [],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 0
+            }
+          ],
+          "total_matches": 0,
+          "returned": 0,
+          "has_news": false
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 1322,
+          "output_tokens": 251,
+          "calls": [
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1322,
+              "output_tokens": 251
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp für das Weserstadion: 1:2 für die Werkself, und zwar ohne großes Zittern auf der Gästebank. Leverkusen kommt als klarer Favorit an die Weser, bei jedem zweiten Ausgang dieses Spiels nehmen die Rheinländer die Punkte mit, und so sehen es auch die Buchmacher. Werder wird mit grün-weißem Herzblut und dem Rückenwind der Ostkurve dagegenhalten und dürfte seinen Treffer auch bekommen. Am Ende hat die Werkself aber vorne schlicht die schärferen Klingen, und die Fischbrötchen schmecken danach in Bremen eher nach Frust.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "Bayer 04 Leverkusen gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.85,
+        "model_probability": 0.485,
+        "implied_probability": 0.5405,
+        "edge": -0.1027,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "Bayer 04 Leverkusen gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.85,
+          "model_probability": 0.485,
+          "implied_probability": 0.5405,
+          "edge": -0.1027,
+          "expected_value_eur": -1.31,
+          "stake_eur": 12.71,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "d35610b691ef89a6eabbb3cd88ebe921"
     }
   ]
 }
