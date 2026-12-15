@@ -61,3 +61,28 @@ jobs:
       - id: deployment-retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+      # Pages kann "Erfolg" melden und trotzdem leere Dateien ausliefern
+      # (13.12.2026: index.html mit 0 Byte nach dem Retry, zwei Tage
+      # unbemerkt). Deshalb die ausgelieferte Seite selbst prüfen: Version
+      # muss diesem Commit entsprechen, Startseite und Archiv eine
+      # Mindestgröße haben. Cache-Buster umgeht den 10-Minuten-CDN-Cache.
+      - name: Ausgelieferte Seite prüfen
+        timeout-minutes: 20
+        env:
+          BASE: ${{ steps.deployment-retry.outputs.page_url || steps.deployment.outputs.page_url }}
+        run: |
+          for versuch in $(seq 1 23); do
+            nonce="$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-$versuch"
+            version=$(curl -fsS --connect-timeout 5 --max-time 20 "${BASE}site-version.json?n=$nonce" | jq -r .version) || version=""
+            index=$(curl -fsS --connect-timeout 5 --max-time 20 -o /dev/null -w '%{size_download}' "${BASE}index.html?n=$nonce") || index=0
+            archiv=$(curl -fsS --connect-timeout 5 --max-time 20 -o /dev/null -w '%{size_download}' "${BASE}archiv/index.html?n=$nonce") || archiv=0
+            echo "Versuch $versuch: Version $version, index.html $index Byte, archiv $archiv Byte"
+            if [ "$version" = "$GITHUB_SHA" ] && [ "${index:-0}" -ge 10000 ] && [ "${archiv:-0}" -ge 10000 ]; then
+              echo "Seite vollständig ausgeliefert."
+              exit 0
+            fi
+            sleep 30
+          done
+          echo "::error::Ausgelieferte Seite unvollständig oder veraltet – Deploy-Workflow neu starten."
+          exit 1
