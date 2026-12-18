@@ -1,0 +1,12 @@
+{
+  "id": "bl1_2026_kombi04",
+  "competition": "bl1",
+  "season": 2026,
+  "type": "kombi",
+  "mode": "paper",
+  "market": "h2h_90min",
+  "status": "sealed",
+  "hash": "1dac0c395e75fd5b406e91acb2201712034de37c1a1813d3f7860eac479a0be3",
+  "sealed_at_utc": "2026-12-18T14:31:42Z",
+  "reveal_after_utc": "2026-12-19T14:30:00Z"
+}
