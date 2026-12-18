@@ -4,46 +4,106 @@
   "matchday": 14,
   "stage": "14. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 0,
-  "matches_scored": 0,
-  "matches_open": 1,
+  "points_total": 3,
+  "matches_scored": 1,
+  "matches_open": 0,
   "hits": {
     "exact": 0,
-    "goal_diff": 0,
+    "goal_diff": 1,
     "tendency": 0,
     "miss": 0
   },
   "shadow_points": {
-    "most_probable": 0,
-    "elo_favorite": 0,
+    "most_probable": 2,
+    "elo_favorite": 2,
     "always_draw": 0,
-    "llm_adjusted": 0
+    "llm_adjusted": 2
   },
   "shadow_matches": {
-    "most_probable": 0,
-    "elo_favorite": 0,
-    "always_draw": 0,
-    "llm_adjusted": 0
+    "most_probable": 1,
+    "elo_favorite": 1,
+    "always_draw": 1,
+    "llm_adjusted": 1
   },
-  "brier_avg": null,
+  "brier_avg": 0.1137,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 0.0,
-    "payout_total_eur": 0.0,
-    "profit_total_eur": 0.0,
-    "roi": null,
-    "bets_scored": 0,
-    "bets_won": 0,
-    "bankroll_start_eur": null
+    "stake_total_eur": 81.83,
+    "payout_total_eur": 106.38,
+    "profit_total_eur": 24.55,
+    "roi": 0.3,
+    "bets_scored": 1,
+    "bets_won": 1,
+    "bankroll_start_eur": 1000.0
   },
-  "shadow_betting": {},
+  "shadow_betting": {
+    "locker": {
+      "stake_total_eur": 25.0,
+      "payout_total_eur": 32.5,
+      "profit_total_eur": 7.5,
+      "roi": 0.3,
+      "bets_scored": 1,
+      "bets_won": 1,
+      "bankroll_start_eur": 1000.0
+    }
+  },
   "matches": [
     {
       "home": "FC Bayern München",
       "away": "SV Werder Bremen",
       "kickoff_utc": "2026-12-18T19:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        3,
+        1
+      ],
+      "result": [
+        2,
+        0
+      ],
+      "points": 3,
+      "shadow_points": {
+        "most_probable": 2,
+        "elo_favorite": 2,
+        "always_draw": 0,
+        "llm_adjusted": 2
+      },
+      "brier": 0.1137,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Bayern München gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.3,
+        "model_probability": 0.8448,
+        "implied_probability": 0.7692,
+        "edge": 0.0982,
+        "expected_value_eur": 8.04,
+        "stake_eur": 81.83,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.3273,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "won",
+        "stake_eur": 81.83,
+        "payout_eur": 106.38,
+        "profit_eur": 24.55
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 25.0,
+          "payout_eur": 32.5,
+          "profit_eur": 7.5
+        }
+      }
     }
   ]
 }
