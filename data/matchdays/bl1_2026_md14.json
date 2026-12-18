@@ -16,9 +16,203 @@
       "home": "FC Bayern München",
       "away": "SV Werder Bremen",
       "kickoff_utc": "2026-12-18T19:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "eaf92daa79317e6fdadcce4b5db49638c29bd4a175d0787799693b3a7a1a8f00",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        3,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.738,
+      "factors": {
+        "expected_goals": [
+          2.8,
+          1.16
+        ],
+        "probabilities": {
+          "home": 0.725,
+          "draw": 0.154,
+          "away": 0.12
+        },
+        "raw_probabilities": {
+          "home": 0.845,
+          "draw": 0.101,
+          "away": 0.054
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.72,
+          "draw": 0.157,
+          "away": 0.124,
+          "weight": 0.955
+        },
+        "home_advantage": 0.234,
+        "trained_on_matches": 729,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
+              "description": "FC Bayern München, erste Bundesliga, Kompany Vincent, Kimmich Joshua, Sport - Leuchtturm München, TorAlarm Top-News, Pavlovic Aleksandar, Bischof Tom, Olise Michael, Saibari Ismael, Harry Kane, Diaz Luis, Karl Lennart, Neuer Manuel, Laimer Konrad, Musiala Jamal",
+              "published": "2026-12-18T15:14:58+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942"
+            },
+            {
+              "title": "Nach SEK-Einsatz wegen Eindringling: Verstärkt Bayern das Sicherheitskonzept?",
+              "description": "erste Bundesliga, FC Bayern München, Champions League, Kompany Vincent, Kimmich Joshua, Sport - Leuchtturm München, TorAlarm Top-News, Polizei, Spezialeinsatzkommando",
+              "published": "2026-12-18T14:17:33+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/nach-sek-einsatz-wegen-eindringling-verstaerkt-bayern-das-sicherheitskonzept-6b24e94b6ec86d15206c509c"
+            },
+            {
+              "title": "Champions League: FC Bayern im Viertelfinale gegen Arsenal oder Paris",
+              "description": "Champions League, FC Bayern München, Real Madrid, Fußball, Frauen Fußball, FC Arsenal, Paris Saint-Germain, FC Chelsea, AS Rom",
+              "published": "2026-12-18T13:52:54+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/champions-league-fc-bayern-im-viertelfinale-gegen-arsenal-oder-paris-6b25266c8046f03a1d38c279"
+            },
+            {
+              "title": "Nach seiner Muskelverletzung: Positive Musiala-Entwicklung bei Bayern",
+              "description": "FC Bayern München, erste Bundesliga, Musiala Jamal, Kompany Vincent, Champions League, no-sport-app",
+              "published": "2026-12-18T13:04:53+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/news-vom-verletzten-superstar-positive-musiala-entwicklung-bei-bayern-6b250100c07b4235d0165740"
+            },
+            {
+              "title": "FC Bayern: Merkwürdige Verletzten-Aussage von Kompany – Er nennt nicht mal mehr Namen!",
+              "description": "FC Bayern München, erste Bundesliga, Kompany Vincent, Neuer Manuel, Sport - Leuchtturm München, Musiala Jamal, TorAlarm Top-News, Saibari Ismael, Champions League, DFB Pokal, Harry Kane, Olise Michael, Laimer Konrad, Diaz Luis, Karl Lennart",
+              "published": "2026-12-18T11:35:48+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/fc-bayern-merkwuerdige-verletzten-aussage-von-kompany-er-nennt-nicht-mal-mehr-namen-6b23ae1c2864999b0c269ee1"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 24
+            }
+          ],
+          "total_matches": 24,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": {
+          "tip": [
+            2,
+            1
+          ],
+          "grund": "Bayern fehlt neben weiteren Verletzten auch Schlüsselspieler Pavlovic gegen Bremen.",
+          "news_count": 5,
+          "applied": false
+        },
+        "llm_usage": {
+          "input_tokens": 2920,
+          "output_tokens": 608,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1522,
+              "output_tokens": 172
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1398,
+              "output_tokens": 436
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp steht: 3:1 für den FC Bayern, und der Weg dahin dürfte für die Roten in der Allianz Arena eher Spaziergang als Bergetappe werden. Mit rund drei zu eins Siegchancen gehen die Münchner als klarer Favorit ins Spiel, und vorne spricht alles dafür, dass das Netz mehr als zweimal zappelt. Dass neben weiteren Verletzten auch Pavlovic fehlt, mag dem Rekordmeister etwas Ordnung im Mittelfeld kosten, aber am Ende kommt es so: Bremen verkauft sich teuer, der Ehrentreffer für die Grün-Weißen von der Weser ist drin, und mehr als ein Tor gibt's für die Hanseaten an der Isar eher selten.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ],
+        "llm_adjusted": [
+          2,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Bayern München gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.3,
+        "model_probability": 0.8448,
+        "implied_probability": 0.7692,
+        "edge": 0.0982,
+        "expected_value_eur": 8.04,
+        "stake_eur": 81.83,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.3273,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "FC Bayern München gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.3,
+          "model_probability": 0.8448,
+          "implied_probability": 0.7692,
+          "edge": 0.0982,
+          "expected_value_eur": 2.45,
+          "stake_eur": 25.0,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "ad5eb67449217033991f31412b652ed6"
     }
   ]
 }
