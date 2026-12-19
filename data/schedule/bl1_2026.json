@@ -925,33 +925,13 @@
       "stage": "19. Spieltag",
       "matches": [
         {
-          "home": "1. FC Köln",
-          "away": "VfB Stuttgart",
-          "kickoff_utc": "2027-01-30T14:30:00Z"
-        },
-        {
-          "home": "1. FC Union Berlin",
-          "away": "Bayer 04 Leverkusen",
-          "kickoff_utc": "2027-01-30T14:30:00Z"
+          "home": "FC Augsburg",
+          "away": "Eintracht Frankfurt",
+          "kickoff_utc": "2027-01-29T19:30:00Z"
         },
         {
           "home": "1. FSV Mainz 05",
           "away": "Hamburger SV",
-          "kickoff_utc": "2027-01-30T14:30:00Z"
-        },
-        {
-          "home": "Borussia Dortmund",
-          "away": "TSG Hoffenheim",
-          "kickoff_utc": "2027-01-30T14:30:00Z"
-        },
-        {
-          "home": "FC Augsburg",
-          "away": "Eintracht Frankfurt",
-          "kickoff_utc": "2027-01-30T14:30:00Z"
-        },
-        {
-          "home": "FC Bayern München",
-          "away": "FC Schalke 04",
           "kickoff_utc": "2027-01-30T14:30:00Z"
         },
         {
@@ -968,6 +948,26 @@
           "home": "SV 07 Elversberg",
           "away": "Borussia Mönchengladbach",
           "kickoff_utc": "2027-01-30T14:30:00Z"
+        },
+        {
+          "home": "FC Bayern München",
+          "away": "FC Schalke 04",
+          "kickoff_utc": "2027-01-30T17:30:00Z"
+        },
+        {
+          "home": "1. FC Union Berlin",
+          "away": "Bayer 04 Leverkusen",
+          "kickoff_utc": "2027-01-31T14:30:00Z"
+        },
+        {
+          "home": "Borussia Dortmund",
+          "away": "TSG Hoffenheim",
+          "kickoff_utc": "2027-01-31T16:30:00Z"
+        },
+        {
+          "home": "1. FC Köln",
+          "away": "VfB Stuttgart",
+          "kickoff_utc": "2027-01-31T18:30:00Z"
         }
       ]
     },
@@ -975,6 +975,11 @@
       "matchday": 20,
       "stage": "20. Spieltag",
       "matches": [
+        {
+          "home": "SV Werder Bremen",
+          "away": "1. FC Köln",
+          "kickoff_utc": "2027-02-05T19:30:00Z"
+        },
         {
           "home": "Bayer 04 Leverkusen",
           "away": "FC Augsburg",
@@ -991,34 +996,29 @@
           "kickoff_utc": "2027-02-06T14:30:00Z"
         },
         {
-          "home": "FC Bayern München",
-          "away": "SV 07 Elversberg",
-          "kickoff_utc": "2027-02-06T14:30:00Z"
-        },
-        {
           "home": "FC Schalke 04",
           "away": "1. FC Union Berlin",
-          "kickoff_utc": "2027-02-06T14:30:00Z"
-        },
-        {
-          "home": "Hamburger SV",
-          "away": "RB Leipzig",
-          "kickoff_utc": "2027-02-06T14:30:00Z"
-        },
-        {
-          "home": "SC Paderborn 07",
-          "away": "Borussia Dortmund",
-          "kickoff_utc": "2027-02-06T14:30:00Z"
-        },
-        {
-          "home": "SV Werder Bremen",
-          "away": "1. FC Köln",
           "kickoff_utc": "2027-02-06T14:30:00Z"
         },
         {
           "home": "VfB Stuttgart",
           "away": "TSG Hoffenheim",
           "kickoff_utc": "2027-02-06T14:30:00Z"
+        },
+        {
+          "home": "Hamburger SV",
+          "away": "RB Leipzig",
+          "kickoff_utc": "2027-02-06T17:30:00Z"
+        },
+        {
+          "home": "FC Bayern München",
+          "away": "SV 07 Elversberg",
+          "kickoff_utc": "2027-02-07T14:30:00Z"
+        },
+        {
+          "home": "SC Paderborn 07",
+          "away": "Borussia Dortmund",
+          "kickoff_utc": "2027-02-07T16:30:00Z"
         }
       ]
     },
@@ -1027,9 +1027,9 @@
       "stage": "21. Spieltag",
       "matches": [
         {
-          "home": "1. FC Köln",
-          "away": "Hamburger SV",
-          "kickoff_utc": "2027-02-13T14:30:00Z"
+          "home": "SV 07 Elversberg",
+          "away": "FC Schalke 04",
+          "kickoff_utc": "2027-02-12T19:30:00Z"
         },
         {
           "home": "1. FC Union Berlin",
@@ -1047,29 +1047,29 @@
           "kickoff_utc": "2027-02-13T14:30:00Z"
         },
         {
-          "home": "FC Augsburg",
-          "away": "SV Werder Bremen",
-          "kickoff_utc": "2027-02-13T14:30:00Z"
-        },
-        {
           "home": "RB Leipzig",
           "away": "Bayer 04 Leverkusen",
-          "kickoff_utc": "2027-02-13T14:30:00Z"
-        },
-        {
-          "home": "SC Freiburg",
-          "away": "Eintracht Frankfurt",
-          "kickoff_utc": "2027-02-13T14:30:00Z"
-        },
-        {
-          "home": "SV 07 Elversberg",
-          "away": "FC Schalke 04",
           "kickoff_utc": "2027-02-13T14:30:00Z"
         },
         {
           "home": "TSG Hoffenheim",
           "away": "SC Paderborn 07",
           "kickoff_utc": "2027-02-13T14:30:00Z"
+        },
+        {
+          "home": "1. FC Köln",
+          "away": "Hamburger SV",
+          "kickoff_utc": "2027-02-13T17:30:00Z"
+        },
+        {
+          "home": "FC Augsburg",
+          "away": "SV Werder Bremen",
+          "kickoff_utc": "2027-02-14T14:30:00Z"
+        },
+        {
+          "home": "SC Freiburg",
+          "away": "Eintracht Frankfurt",
+          "kickoff_utc": "2027-02-14T16:30:00Z"
         }
       ]
     },
@@ -1078,33 +1078,13 @@
       "stage": "22. Spieltag",
       "matches": [
         {
-          "home": "Bayer 04 Leverkusen",
-          "away": "1. FSV Mainz 05",
-          "kickoff_utc": "2027-02-20T14:30:00Z"
-        },
-        {
-          "home": "Borussia Mönchengladbach",
-          "away": "1. FC Köln",
-          "kickoff_utc": "2027-02-20T14:30:00Z"
-        },
-        {
-          "home": "Eintracht Frankfurt",
-          "away": "RB Leipzig",
-          "kickoff_utc": "2027-02-20T14:30:00Z"
+          "home": "FC Schalke 04",
+          "away": "SC Freiburg",
+          "kickoff_utc": "2027-02-19T19:30:00Z"
         },
         {
           "home": "FC Bayern München",
           "away": "FC Augsburg",
-          "kickoff_utc": "2027-02-20T14:30:00Z"
-        },
-        {
-          "home": "FC Schalke 04",
-          "away": "SC Freiburg",
-          "kickoff_utc": "2027-02-20T14:30:00Z"
-        },
-        {
-          "home": "Hamburger SV",
-          "away": "TSG Hoffenheim",
           "kickoff_utc": "2027-02-20T14:30:00Z"
         },
         {
@@ -1121,6 +1101,26 @@
           "home": "VfB Stuttgart",
           "away": "SC Paderborn 07",
           "kickoff_utc": "2027-02-20T14:30:00Z"
+        },
+        {
+          "home": "Eintracht Frankfurt",
+          "away": "RB Leipzig",
+          "kickoff_utc": "2027-02-20T17:30:00Z"
+        },
+        {
+          "home": "Borussia Mönchengladbach",
+          "away": "1. FC Köln",
+          "kickoff_utc": "2027-02-21T14:30:00Z"
+        },
+        {
+          "home": "Hamburger SV",
+          "away": "TSG Hoffenheim",
+          "kickoff_utc": "2027-02-21T16:30:00Z"
+        },
+        {
+          "home": "Bayer 04 Leverkusen",
+          "away": "1. FSV Mainz 05",
+          "kickoff_utc": "2027-02-21T18:30:00Z"
         }
       ]
     },
