@@ -218,33 +218,729 @@
       "home": "1. FSV Mainz 05",
       "away": "1. FC Köln",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "fa4002400318224dea3e2eee0dbc5293de7b590b13eefbdd79c02fc50a0af565",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.246,
+      "factors": {
+        "expected_goals": [
+          1.68,
+          1.27
+        ],
+        "probabilities": {
+          "home": 0.467,
+          "draw": 0.25,
+          "away": 0.282
+        },
+        "raw_probabilities": {
+          "home": 0.47,
+          "draw": 0.244,
+          "away": 0.286
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.467,
+          "draw": 0.251,
+          "away": 0.282,
+          "weight": 0.956
+        },
+        "home_advantage": 0.234,
+        "trained_on_matches": 730,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, SC Freiburg, RB Leipzig, Eintracht Frankfurt, Werder Bremen, SV Elversberg, FC Augsburg 1907, VfB Stuttgart, 1. FC Köln, Mainz 05, Hamburger SV, SC Paderborn 07, FC Schalke, 1. FC Union Berlin, Borussia Mönchengladbach, erste Bundesliga, Spieltag 14",
+              "published": "2026-12-18T23:08:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+            },
+            {
+              "title": "1. FC Köln: Nicht mal mehr im Kader: Bitterer Jahresabschluss für diesen Köln-Star",
+              "description": "1. FC Köln, erste Bundesliga, Waldschmidt Luca, Baumgart Steffen, Fußball, Sport – Leuchtturm Essen",
+              "published": "2026-12-18T16:03:31+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-nicht-mal-mehr-im-kader-bitterer-jahresabschluss-fuer-diesen-koeln-star-6b25486f8046f03a1d38c77e"
+            },
+            {
+              "title": "1. FC Köln: Überraschende Zahlen: Köln will diesen Baumgart-Rekord knacken",
+              "description": "1. FC Köln, erste Bundesliga, Fußball, Baumgart Steffen, Kwasniok Lukas, Sport – Leuchtturm Essen",
+              "published": "2026-12-18T12:26:40+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-ueberraschende-zahlen-koeln-will-diesen-baumgart-rekord-knacken-6b23bcae13d9c2a4b2c3f575"
+            },
+            {
+              "title": "BVB schnappte Bayern Supertalent Jan-Luca Riedl weg",
+              "description": "Borussia Dortmund, erste Bundesliga, Fußball, Kovac Niko, spielertransfer, Bayer Leverkusen, FC Bayern München, Borussia Mönchengladbach, 1. FC Köln, Hüber Yannick, Weiler Jörg, Sport – Leuchtturm Essen",
+              "published": "2026-12-17T17:36:47+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bvb-schnappte-bayern-supertalent-jan-luca-riedl-weg-6b212b4c21942aee3d534fec"
+            },
+            {
+              "title": "1. FC Köln: Stürmer erstmals Startelf-Kandidat: Köln mit Ache-Wucht zum ersten Auswärtssieg?",
+              "description": "erste Bundesliga, 1. FC Köln, Fußball, El Mala Said, Kwasniok Lukas, Ache Ragnar, Bülter Marius, Sport – Leuchtturm Essen, Spieltag 14",
+              "published": "2026-12-17T14:59:11+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/1-fc-koeln-stuermer-erstmals-startelf-kandidat-koeln-mit-ache-wucht-zum-ersten-auswaertssieg-6b2396c1551c32674851e899"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 6
+            }
+          ],
+          "total_matches": 6,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2912,
+          "output_tokens": 416,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1577,
+              "output_tokens": 97
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1335,
+              "output_tokens": 319
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp für den Bruchweg: 2:1 für die Nullfünfer, und das ist kein Wunschdenken. Mainz geht mit knapp der Hälfte aller Chancen als leichter Favorit ins Spiel, mehr Vorteil als ein Münzwurf, aber weit weg von einem Spaziergang. Die Geißböcke aus Köln bringen genug Zug nach vorne mit, um den Mainzern in der MEWA Arena ordentlich einzuheizen, und mit knapp drei Toren im Schnitt darf man sich auf ein munteres Hin und Her einstellen statt auf rheinischen Grabenkampf. Am Ende sehe ich die Rot-Weißen vom Rhein mit dem Heimvorteil hauchdünn vorne, und die Kölner fahren mit einem Tor im Gepäck, aber ohne Punkte zurück an den Dom.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FSV Mainz 05 gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.0,
+        "model_probability": 0.4698,
+        "implied_probability": 0.5,
+        "edge": -0.0605,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "1. FSV Mainz 05 gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 2.0,
+          "model_probability": 0.4698,
+          "implied_probability": 0.5,
+          "edge": -0.0605,
+          "expected_value_eur": -0.72,
+          "stake_eur": 11.84,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "ce8a6ea467e055e75ee678c6e2479fe4"
     },
     {
       "home": "Bayer 04 Leverkusen",
       "away": "Eintracht Frankfurt",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "a6090ce98d3215cadf16bbc419a8688d09ae8783826203ec448ecb9fdb09b7ac",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.612,
+      "factors": {
+        "expected_goals": [
+          2.67,
+          1.36
+        ],
+        "probabilities": {
+          "home": 0.662,
+          "draw": 0.173,
+          "away": 0.165
+        },
+        "raw_probabilities": {
+          "home": 0.639,
+          "draw": 0.184,
+          "away": 0.177
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.663,
+          "draw": 0.173,
+          "away": 0.164,
+          "weight": 0.956
+        },
+        "home_advantage": 0.234,
+        "trained_on_matches": 730,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, SC Freiburg, RB Leipzig, Eintracht Frankfurt, Werder Bremen, SV Elversberg, FC Augsburg 1907, VfB Stuttgart, 1. FC Köln, Mainz 05, Hamburger SV, SC Paderborn 07, FC Schalke, 1. FC Union Berlin, Borussia Mönchengladbach, erste Bundesliga, Spieltag 14",
+              "published": "2026-12-18T23:08:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+            },
+            {
+              "title": "Frankfurt hat keine Probleme gegen Freiburg",
+              "description": "Eintracht Frankfurt hat auch sein fünftes Pflichtspiel in Folge gewonnen. Gegen Freiburg war das Spiel schon nach der ersten Halbzeit entschieden.",
+              "published": "2026-12-18T20:42:49+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/regional/hr/hr-ungefaehrdeter-sieg-zum-jahresende-eintracht-jubelt-zum-jahresende-100.html"
+            },
+            {
+              "title": "Eintracht Frankfurt: Wechsel-Freigabe für Ebnoutalib schon im Winter?",
+              "description": "Eintracht Frankfurt, erste Bundesliga, Bundesliga, Sport - Leuchtturm Zentral, Hütter Adi, Hardung Timmo, Chatzialexiou Joti, Ebnoutalib Younes",
+              "published": "2026-12-18T15:33:18+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-wechsel-freigabe-fuer-ebnoutalib-schon-im-winter-6b22b69710ac5a83e014b79f"
+            },
+            {
+              "title": "Eintracht Frankfurt: Abwehr-Star schlief 2 Jahre unter einem Löwen",
+              "description": "Eintracht Frankfurt, erste Bundesliga, Hütter Adi, Bundesliga, Sport - Leuchtturm Zentral, Fussball Bundesliga, Deutsche Bank Park",
+              "published": "2026-12-18T12:30:52+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-abwehr-star-schlief-2-jahre-unter-einem-loewen-6b24fdf0c07b4235d01656f6"
+            },
+            {
+              "title": "Eintracht Frankfurt: So will Hütter nächste Leverkusen-Haue verhindern",
+              "description": "Eintracht Frankfurt, erste Bundesliga, Hütter Adi, Bundesliga, Götze Mario, Burkardt Jonathan, Ebnoutalib Younes, Sport - Leuchtturm Zentral",
+              "published": "2026-12-18T11:31:42+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/eintracht-frankfurt-so-will-huetter-naechste-leverkusen-haue-verhindern-6b24f1236ec86d15206c51ab"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 7
+            }
+          ],
+          "total_matches": 8,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2891,
+          "output_tokens": 276,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1548,
+              "output_tokens": 89
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1343,
+              "output_tokens": 187
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp: 2:1 für die Werkself, und das ist eher vorsichtig angesetzt. In der BayArena ist Leverkusen klarer Favorit. Rund zwei von drei Anläufen gehen hier an Schwarz-Rot, dazu riecht das Ganze nach Toren auf beiden Seiten. Die Adler vom Main bringen genug Biss mit, um einmal zuzuschlagen, aber am Ende dürfte Frankfurt mit leeren Händen zurück an den Main fliegen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "Bayer 04 Leverkusen gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.4,
+        "model_probability": 0.6388,
+        "implied_probability": 0.7143,
+        "edge": -0.1057,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "Bayer 04 Leverkusen gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.4,
+          "model_probability": 0.6388,
+          "implied_probability": 0.7143,
+          "edge": -0.1057,
+          "expected_value_eur": -2.27,
+          "stake_eur": 21.5,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "907ed47950f2084a3314cc24ec6de2f0"
     },
     {
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "8577154f5a4c7c6a9985897f927be0cb0ce0e7dbe310d6db91d68a55945a36a8",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.53,
+      "factors": {
+        "expected_goals": [
+          2.29,
+          1.25
+        ],
+        "probabilities": {
+          "home": 0.609,
+          "draw": 0.201,
+          "away": 0.191
+        },
+        "raw_probabilities": {
+          "home": 0.468,
+          "draw": 0.25,
+          "away": 0.282
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.615,
+          "draw": 0.198,
+          "away": 0.186,
+          "weight": 0.956
+        },
+        "home_advantage": 0.234,
+        "trained_on_matches": 730,
+        "news_checked": 1,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, SC Freiburg, RB Leipzig, Eintracht Frankfurt, Werder Bremen, SV Elversberg, FC Augsburg 1907, VfB Stuttgart, 1. FC Köln, Mainz 05, Hamburger SV, SC Paderborn 07, FC Schalke, 1. FC Union Berlin, Borussia Mönchengladbach, erste Bundesliga, Spieltag 14",
+              "published": "2026-12-18T23:08:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 1
+            }
+          ],
+          "total_matches": 1,
+          "returned": 1,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2394,
+          "output_tokens": 358,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1066,
+              "output_tokens": 71
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1328,
+              "output_tokens": 287
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Ich tippe 2:1 für den FC Augsburg, und wer in der Fuggerstadt etwas anderes erwartet, hat zu lange in der Kneipe am Rathausplatz gesessen. Mit gut sechzig Prozent Siegchance sind die Rot-Grün-Weißen vor eigenem Publikum der klare Favorit, und die Zahlen deuten eher auf einen munteren Schlagabtausch als auf einen zähen Abnutzungskampf hin. Die Paderborner aus Ostwestfalen dürften trotzdem mindestens einmal treffen, denn hinten ist auch der FCA nicht immer dicht wie ein Augsburger Stadttor. Am Ende sollte die Heimelf aber genug Druck machen, um die drei Punkte in Schwaben zu behalten.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Augsburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.5,
+        "model_probability": 0.4684,
+        "implied_probability": 0.6667,
+        "edge": -0.2974,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "FC Augsburg gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.5,
+          "model_probability": 0.4684,
+          "implied_probability": 0.6667,
+          "edge": -0.2974,
+          "expected_value_eur": -3.5,
+          "stake_eur": 11.77,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "48eee011e413519bd9bb6a5ee338cc55"
     },
     {
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "f1e9dd857a387fd4bb4c11f8fc962bf0c1499a6cec84b6984016a2f0999a7f1c",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.44,
+      "factors": {
+        "expected_goals": [
+          1.96,
+          1.16
+        ],
+        "probabilities": {
+          "home": 0.558,
+          "draw": 0.227,
+          "away": 0.215
+        },
+        "raw_probabilities": {
+          "home": 0.65,
+          "draw": 0.182,
+          "away": 0.168
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.554,
+          "draw": 0.229,
+          "away": 0.217,
+          "weight": 0.956
+        },
+        "home_advantage": 0.234,
+        "trained_on_matches": 730,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "HSV: Claus Costa verlängert seinen Vertrag bis 2029",
+              "description": "Hamburger SV, erste Bundesliga, Costa Claus, Polzin Merlin, Krüger Kathleen, Huwer Eric, Sport - Leuchtturm Hamburg",
+              "published": "2026-12-19T09:08:26+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/hsv-claus-costa-verlaengert-seinen-vertrag-bis-2029-6b2592749b79b6c7ac3e978e"
+            },
+            {
+              "title": "Vorzeitige Bescherung: HSV verlängert mit Costa",
+              "description": "Am Samstagnachmittag tritt der Hamburger SV zum Jahreskehraus bei der SV Elversberg an, bereits am frühen Morgen verkündete der Vorjahres-Aufsteiger die Vertragsverlängerung mit Sportdirektor Claus Costa. Das neue Arbeitspapier ist wie das von Merlin Polzin bis 2029 gültig.",
+              "published": "2026-12-19T08:00:00+00:00",
+              "source": "kicker",
+              "source_label": "Kicker",
+              "url": "https://www.kicker.de/vorzeitige-bescherung-hsv-verlaengert-mit-costa-1282462/artikel#omrss"
+            },
+            {
+              "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, SC Freiburg, RB Leipzig, Eintracht Frankfurt, Werder Bremen, SV Elversberg, FC Augsburg 1907, VfB Stuttgart, 1. FC Köln, Mainz 05, Hamburger SV, SC Paderborn 07, FC Schalke, 1. FC Union Berlin, Borussia Mönchengladbach, erste Bundesliga, Spieltag 14",
+              "published": "2026-12-18T23:08:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+            },
+            {
+              "title": "HSV: Mutiger Kabinen-Auftritt! Taktik-Knirps (9) beeindruckt Trainer Merlin Polzin.",
+              "description": "Hamburger SV, Polzin Merlin, zweite Bundesliga, erste Bundesliga, Trainingseinheit, Sport - Leuchtturm Hamburg",
+              "published": "2026-12-18T21:11:08+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/hsv-mutiger-kabinen-auftritt-taktik-knirps-9-beeindruckt-trainer-merlin-polzin-6b251b30c696b5361dcb3dc1"
+            },
+            {
+              "title": "HSV: Was steckt dahinter? Verkürzter Urlaub für drei Stars",
+              "description": "Hamburger SV, Polzin Merlin, erste Bundesliga, zweite Bundesliga, Muheim Miro, Moffi Terem, Poulsen Yussuf, Bilal Nadir, Sport - Leuchtturm Hamburg",
+              "published": "2026-12-18T16:44:32+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/hsv-was-steckt-dahinter-verkuerzter-urlaub-fuer-drei-stars-6b252fea27544939c2f0e3d7"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 9
+            }
+          ],
+          "total_matches": 10,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2912,
+          "output_tokens": 352,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1583,
+              "output_tokens": 91
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1329,
+              "output_tokens": 261
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "2:1 für Elversberg, und zwar ohne schlechtes Gewissen: Die SVE geht als klarer Favorit in dieses Duell an der Kaiserlinde, mit gut 56 Prozent Siegchance auf ihrer Seite. Der große Dino von der Elbe reist zwar mit Raute auf der Brust und jeder Menge Tradition im Gepäck an, aber im kleinen Spiesen-Elversberg zählt das herzlich wenig, wenn die Saarländer das Tempo machen. Ein Gegentor für die Hausherren ist durchaus drin, denn der HSV kann vorne immer mal zustechen. Am Ende dürfte das Dorf aber wieder einmal über die Großstadt lachen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SV 07 Elversberg gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.67,
+        "model_probability": 0.6495,
+        "implied_probability": 0.5988,
+        "edge": 0.0847,
+        "expected_value_eur": 2.68,
+        "stake_eur": 31.61,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1264,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "SV 07 Elversberg gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.67,
+          "model_probability": 0.6495,
+          "implied_probability": 0.5988,
+          "edge": 0.0847,
+          "expected_value_eur": 1.87,
+          "stake_eur": 22.12,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "ebf503e7065c337cf92677cbf5cd0c07"
     },
     {
       "home": "RB Leipzig",

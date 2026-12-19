@@ -5,8 +5,52 @@
   "type": "kombi",
   "mode": "paper",
   "market": "h2h_90min",
-  "status": "sealed",
+  "status": "revealed",
   "hash": "1dac0c395e75fd5b406e91acb2201712034de37c1a1813d3f7860eac479a0be3",
   "sealed_at_utc": "2026-12-18T14:31:42Z",
-  "reveal_after_utc": "2026-12-19T14:30:00Z"
+  "reveal_after_utc": "2026-12-19T14:30:00Z",
+  "legs": [
+    {
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "kickoff_utc": "2026-12-18T19:30:00Z",
+      "selection": "home",
+      "selection_label": "FC Bayern München gewinnt",
+      "odds_decimal": 1.3,
+      "model_probability": 0.8447,
+      "implied_probability": 0.7692,
+      "edge": 0.0982,
+      "source": "tipico_de",
+      "source_label": "Tipico"
+    },
+    {
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "selection": "home",
+      "selection_label": "SV 07 Elversberg gewinnt",
+      "odds_decimal": 1.7,
+      "model_probability": 0.6496,
+      "implied_probability": 0.5882,
+      "edge": 0.1043,
+      "source": "tipico_de",
+      "source_label": "Tipico"
+    }
+  ],
+  "leg_count": 2,
+  "total_odds": 2.21,
+  "combined_probability": 0.5487,
+  "combined_edge": 0.2127,
+  "stake_eur": 43.94,
+  "potential_payout_eur": 97.11,
+  "staking": {
+    "mode": "fractional_kelly",
+    "bankroll_eur": 1000.0,
+    "kelly_fraction": 0.1758,
+    "applied_kelly_fraction": 0.25,
+    "min_stake_eur": 10.0,
+    "max_stake_eur": 100.0
+  },
+  "created_utc": "2026-12-18T14:31:10Z",
+  "salt": "697dd295ac35042847dacec766444b4d"
 }
