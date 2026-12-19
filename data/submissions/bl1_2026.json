@@ -119,6 +119,11 @@
     },
     {
       "home_key": "bayer04leverkusen",
+      "away_key": "eintrachtfrankfurt",
+      "verified_at_utc": "2026-12-19T10:33:36Z"
+    },
+    {
+      "home_key": "bayer04leverkusen",
       "away_key": "rbleipzig",
       "verified_at_utc": "2026-09-20T09:32:30Z"
     },
@@ -268,6 +273,11 @@
       "verified_at_utc": "2026-10-31T10:33:49Z"
     },
     {
+      "home_key": "fcaugsburg",
+      "away_key": "scpaderborn07",
+      "verified_at_utc": "2026-12-19T10:33:36Z"
+    },
+    {
       "home_key": "fcbayernmunchen",
       "away_key": "1fckoln",
       "verified_at_utc": "2026-11-20T15:32:34Z"
@@ -326,6 +336,11 @@
       "home_key": "fcschalke04",
       "away_key": "vfbstuttgart",
       "verified_at_utc": "2026-11-21T13:32:06Z"
+    },
+    {
+      "home_key": "fsvmainz05",
+      "away_key": "1fckoln",
+      "verified_at_utc": "2026-12-19T10:33:36Z"
     },
     {
       "home_key": "fsvmainz05",
@@ -511,6 +526,11 @@
       "home_key": "svelversberg",
       "away_key": "fsvmainz05",
       "verified_at_utc": "2026-10-30T15:31:55Z"
+    },
+    {
+      "home_key": "svelversberg",
+      "away_key": "hamburgersv",
+      "verified_at_utc": "2026-12-19T10:33:36Z"
     },
     {
       "home_key": "svelversberg",
