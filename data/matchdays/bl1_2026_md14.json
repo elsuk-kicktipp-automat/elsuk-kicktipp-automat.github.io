@@ -946,9 +946,191 @@
       "home": "RB Leipzig",
       "away": "Borussia Dortmund",
       "kickoff_utc": "2026-12-19T17:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "c5b6405afec7c9e97e4e4b29d446639ddef8aa2ac4cf702a79398001b4b1995e",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.321,
+      "factors": {
+        "expected_goals": [
+          2.15,
+          1.55
+        ],
+        "probabilities": {
+          "home": 0.514,
+          "draw": 0.215,
+          "away": 0.271
+        },
+        "raw_probabilities": {
+          "home": 0.355,
+          "draw": 0.246,
+          "away": 0.399
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.521,
+          "draw": 0.214,
+          "away": 0.265,
+          "weight": 0.956
+        },
+        "home_advantage": 0.234,
+        "trained_on_matches": 730,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: RB Leipzig gegen Borussia Dortmund - Bundesliga",
+              "description": "14. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 18:30 Uhr. Borussia Dortmund spielt in Leipzig. Reporter: Jan Günther",
+              "published": "2026-12-19T18:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/rb-leipzig-gegen-borussia-dortmund,audiostream-rb-leipzig-gegen-borussia-dortmund-112.html"
+            },
+            {
+              "title": "BVB-Berater Matthias Sammer: „Ich kann nicht glauben, dass er zur Debatte steht“",
+              "description": "RB Leipzig, erste Bundesliga, Gomez Mario, Fußball, Borussia Dortmund, Demichelis Martin, Kayser Sebastian, Sport - Leuchtturm Leipzig, Regio Sport Dortmund, Regio Sport Leipzig",
+              "published": "2026-12-19T14:20:11+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bvb-berater-matthias-sammer-ich-kann-nicht-glauben-dass-er-zur-debatte-steht-6b2450eec07b4235d0164e77"
+            },
+            {
+              "title": "Als Haaland Upamecano auf den Boden schickte",
+              "description": "Im Pokalfinale der Saison 2020/21 standen sich Borussia Dortmund und RB Leipzig gegenüber. Die BVB-Offensive rund um Erling Haaland und Jadon Sancho blühte auf und verwies RB in seine Schranken.",
+              "published": "2026-12-19T10:37:13+00:00",
+              "source": "kicker",
+              "source_label": "Kicker",
+              "url": "https://www.kicker.de/als-haaland-upamecano-auf-den-boden-schickte-1282331/video#omrss"
+            },
+            {
+              "title": "Ab 18.30 Uhr live - Leipzig fordert Spitzenreiter Dortmund",
+              "description": "Im Topspiel am Samstagabend tritt Tabellenführer Borussia Dortmund bei RB Leipzig an.",
+              "published": "2026-12-19T10:53:41+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker"
+            },
+            {
+              "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, SC Freiburg, RB Leipzig, Eintracht Frankfurt, Werder Bremen, SV Elversberg, FC Augsburg 1907, VfB Stuttgart, 1. FC Köln, Mainz 05, Hamburger SV, SC Paderborn 07, FC Schalke, 1. FC Union Berlin, Borussia Mönchengladbach, erste Bundesliga, Spieltag 14",
+              "published": "2026-12-18T23:08:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 1
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 3
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 14
+            }
+          ],
+          "total_matches": 18,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2861,
+          "output_tokens": 340,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1534,
+              "output_tokens": 80
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1327,
+              "output_tokens": 260
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp: 2:1 für RB Leipzig, und zwar mit Ansage. Die Roten Bullen gehen bei gut jeder zweiten Wette als Sieger vom Platz, das ist kein Selbstläufer, aber eine klare Favoritenrolle vor heimischem Publikum in der Red Bull Arena. Der BVB reist aus dem Revier nicht zum Kaffeekränzchen an, auf beiden Seiten deutet alles auf Tore hin, gut zwei für Leipzig und eineinhalb für Schwarz-Gelb. Wer hier auf ein müdes 0:0 setzt, hat entweder ein Herz für Langeweile oder sein Bier schon zu lange stehen lassen.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          2,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "RB Leipzig gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.87,
+        "model_probability": 0.3549,
+        "implied_probability": 0.5348,
+        "edge": -0.3364,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "RB Leipzig gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.87,
+          "model_probability": 0.3549,
+          "implied_probability": 0.5348,
+          "edge": -0.3364,
+          "expected_value_eur": -1.78,
+          "stake_eur": 5.28,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "edc7d784d6c998ba05fdcf4917164324"
     }
   ]
 }
