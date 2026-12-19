@@ -213,6 +213,38 @@
         }
       },
       "salt": "ad5eb67449217033991f31412b652ed6"
+    },
+    {
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Köln",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "status": "sealed",
+      "hash": "fa4002400318224dea3e2eee0dbc5293de7b590b13eefbdd79c02fc50a0af565",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "status": "sealed",
+      "hash": "a6090ce98d3215cadf16bbc419a8688d09ae8783826203ec448ecb9fdb09b7ac",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "status": "sealed",
+      "hash": "8577154f5a4c7c6a9985897f927be0cb0ce0e7dbe310d6db91d68a55945a36a8",
+      "paper_bet_status": "sealed"
+    },
+    {
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "kickoff_utc": "2026-12-19T14:30:00Z",
+      "status": "sealed",
+      "hash": "f1e9dd857a387fd4bb4c11f8fc962bf0c1499a6cec84b6984016a2f0999a7f1c",
+      "paper_bet_status": "sealed"
     }
   ]
 }
