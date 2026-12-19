@@ -4,47 +4,47 @@
   "matchday": 14,
   "stage": "14. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 3,
-  "matches_scored": 1,
-  "matches_open": 5,
+  "points_total": 6,
+  "matches_scored": 4,
+  "matches_open": 2,
   "hits": {
     "exact": 0,
-    "goal_diff": 1,
+    "goal_diff": 2,
     "tendency": 0,
-    "miss": 0
+    "miss": 2
   },
   "shadow_points": {
-    "most_probable": 2,
-    "elo_favorite": 2,
-    "always_draw": 0,
+    "most_probable": 11,
+    "elo_favorite": 5,
+    "always_draw": 6,
     "llm_adjusted": 2
   },
   "shadow_matches": {
-    "most_probable": 1,
-    "elo_favorite": 1,
-    "always_draw": 1,
+    "most_probable": 4,
+    "elo_favorite": 4,
+    "always_draw": 4,
     "llm_adjusted": 1
   },
-  "brier_avg": 0.1137,
+  "brier_avg": 0.5397,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
-    "stake_total_eur": 81.83,
+    "stake_total_eur": 113.44,
     "payout_total_eur": 106.38,
-    "profit_total_eur": 24.55,
-    "roi": 0.3,
-    "bets_scored": 1,
+    "profit_total_eur": -7.06,
+    "roi": -0.0622,
+    "bets_scored": 2,
     "bets_won": 1,
     "bankroll_start_eur": 1000.0
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 25.0,
-      "payout_total_eur": 32.5,
-      "profit_total_eur": 7.5,
-      "roi": 0.3,
-      "bets_scored": 1,
-      "bets_won": 1,
+      "stake_total_eur": 70.73,
+      "payout_total_eur": 50.16,
+      "profit_total_eur": -20.57,
+      "roi": -0.2908,
+      "bets_scored": 4,
+      "bets_won": 2,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -109,7 +109,56 @@
       "home": "1. FSV Mainz 05",
       "away": "1. FC Köln",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        2
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 2,
+        "elo_favorite": 0,
+        "always_draw": 2
+      },
+      "brier": 0.8601,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "1. FSV Mainz 05 gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.0,
+        "model_probability": 0.4698,
+        "implied_probability": 0.5,
+        "edge": -0.0605,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 11.84,
+          "payout_eur": 0.0,
+          "profit_eur": -11.84
+        }
+      }
     },
     {
       "home": "Bayer 04 Leverkusen",
@@ -121,13 +170,111 @@
       "home": "FC Augsburg",
       "away": "SC Paderborn 07",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        3,
+        2
+      ],
+      "points": 3,
+      "shadow_points": {
+        "most_probable": 3,
+        "elo_favorite": 3,
+        "always_draw": 0
+      },
+      "brier": 0.2298,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Augsburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.5,
+        "model_probability": 0.4684,
+        "implied_probability": 0.6667,
+        "edge": -0.2974,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 11.77,
+          "payout_eur": 17.66,
+          "profit_eur": 5.89
+        }
+      }
     },
     {
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
       "kickoff_utc": "2026-12-19T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        1,
+        1
+      ],
+      "points": 0,
+      "shadow_points": {
+        "most_probable": 4,
+        "elo_favorite": 0,
+        "always_draw": 4
+      },
+      "brier": 0.9551,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SV 07 Elversberg gewinnt",
+        "status": "recommended",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.67,
+        "model_probability": 0.6495,
+        "implied_probability": 0.5988,
+        "edge": 0.0847,
+        "expected_value_eur": 2.68,
+        "stake_eur": 31.61,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.1264,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "lost",
+        "stake_eur": 31.61,
+        "payout_eur": 0.0,
+        "profit_eur": -31.61
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "lost",
+          "stake_eur": 22.12,
+          "payout_eur": 0.0,
+          "profit_eur": -22.12
+        }
+      }
     },
     {
       "home": "RB Leipzig",

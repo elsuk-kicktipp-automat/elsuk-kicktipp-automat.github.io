@@ -21,7 +21,12 @@
       "implied_probability": 0.7692,
       "edge": 0.0982,
       "source": "tipico_de",
-      "source_label": "Tipico"
+      "source_label": "Tipico",
+      "result": [
+        2,
+        0
+      ],
+      "won": true
     },
     {
       "home": "SV 07 Elversberg",
@@ -34,7 +39,12 @@
       "implied_probability": 0.5882,
       "edge": 0.1043,
       "source": "tipico_de",
-      "source_label": "Tipico"
+      "source_label": "Tipico",
+      "result": [
+        1,
+        1
+      ],
+      "won": false
     }
   ],
   "leg_count": 2,
@@ -52,5 +62,12 @@
     "max_stake_eur": 100.0
   },
   "created_utc": "2026-12-18T14:31:10Z",
-  "salt": "697dd295ac35042847dacec766444b4d"
+  "salt": "697dd295ac35042847dacec766444b4d",
+  "result": {
+    "outcome": "lost",
+    "stake_eur": 43.94,
+    "payout_eur": 0.0,
+    "profit_eur": -43.94,
+    "settled_at_utc": "2026-12-19T16:25:43Z"
+  }
 }
