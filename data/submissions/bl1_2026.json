@@ -414,6 +414,11 @@
     },
     {
       "home_key": "rbleipzig",
+      "away_key": "borussiadortmund",
+      "verified_at_utc": "2026-12-19T13:32:19Z"
+    },
+    {
+      "home_key": "rbleipzig",
       "away_key": "eintrachtfrankfurt",
       "verified_at_utc": "2026-10-10T12:32:03Z"
     },
