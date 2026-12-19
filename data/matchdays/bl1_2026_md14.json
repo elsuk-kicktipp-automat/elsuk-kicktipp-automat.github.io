@@ -245,6 +245,14 @@
       "status": "sealed",
       "hash": "f1e9dd857a387fd4bb4c11f8fc962bf0c1499a6cec84b6984016a2f0999a7f1c",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
+      "status": "sealed",
+      "hash": "c5b6405afec7c9e97e4e4b29d446639ddef8aa2ac4cf702a79398001b4b1995e",
+      "paper_bet_status": "sealed"
     }
   ]
 }

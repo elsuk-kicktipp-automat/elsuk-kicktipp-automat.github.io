@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 3,
   "matches_scored": 1,
-  "matches_open": 4,
+  "matches_open": 5,
   "hits": {
     "exact": 0,
     "goal_diff": 1,
@@ -127,6 +127,12 @@
       "home": "SV 07 Elversberg",
       "away": "Hamburger SV",
       "kickoff_utc": "2026-12-19T14:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "kickoff_utc": "2026-12-19T17:30:00Z",
       "status": "sealed"
     }
   ]
