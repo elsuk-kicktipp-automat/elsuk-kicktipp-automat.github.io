@@ -1147,6 +1147,14 @@
       "status": "sealed",
       "hash": "ceb1f9d8aea48d793e648b71a3a788134d5f88effdb395844c4809201e573e56",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "kickoff_utc": "2026-12-20T18:30:00Z",
+      "status": "sealed",
+      "hash": "b50bacb56d9e8ae7851ab0e05f815bb60dd00b92902c1c8095c3d767be723afb",
+      "paper_bet_status": "sealed"
     }
   ]
 }

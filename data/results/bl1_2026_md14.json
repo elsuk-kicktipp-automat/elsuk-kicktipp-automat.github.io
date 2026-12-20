@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 10,
   "matches_scored": 6,
-  "matches_open": 2,
+  "matches_open": 3,
   "hits": {
     "exact": 0,
     "goal_diff": 2,
@@ -390,6 +390,12 @@
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
       "kickoff_utc": "2026-12-20T16:30:00Z",
+      "status": "sealed"
+    },
+    {
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "kickoff_utc": "2026-12-20T18:30:00Z",
       "status": "sealed"
     }
   ]
