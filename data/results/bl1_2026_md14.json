@@ -4,13 +4,13 @@
   "matchday": 14,
   "stage": "14. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 14,
-  "matches_scored": 7,
-  "matches_open": 2,
+  "points_total": 16,
+  "matches_scored": 8,
+  "matches_open": 1,
   "hits": {
     "exact": 1,
     "goal_diff": 2,
-    "tendency": 2,
+    "tendency": 3,
     "miss": 2
   },
   "shadow_points": {
@@ -20,12 +20,12 @@
     "llm_adjusted": 2
   },
   "shadow_matches": {
-    "most_probable": 7,
-    "elo_favorite": 7,
-    "always_draw": 7,
+    "most_probable": 8,
+    "elo_favorite": 8,
+    "always_draw": 8,
     "llm_adjusted": 1
   },
-  "brier_avg": 0.4434,
+  "brier_avg": 0.4293,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,12 +39,12 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 107.72,
-      "payout_total_eur": 110.55,
-      "profit_total_eur": 2.83,
-      "roi": 0.0263,
-      "bets_scored": 7,
-      "bets_won": 5,
+      "stake_total_eur": 117.84,
+      "payout_total_eur": 128.26,
+      "profit_total_eur": 10.42,
+      "roi": 0.0884,
+      "bets_scored": 8,
+      "bets_won": 6,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -439,7 +439,56 @@
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
       "kickoff_utc": "2026-12-20T16:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        1,
+        2
+      ],
+      "result": [
+        1,
+        5
+      ],
+      "points": 2,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 0,
+        "always_draw": 0
+      },
+      "brier": 0.331,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "TSG Hoffenheim gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.75,
+        "model_probability": 0.4396,
+        "implied_probability": 0.5714,
+        "edge": -0.2307,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 10.12,
+          "payout_eur": 17.71,
+          "profit_eur": 7.59
+        }
+      }
     },
     {
       "home": "FC Schalke 04",
