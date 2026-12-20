@@ -4,28 +4,28 @@
   "matchday": 14,
   "stage": "14. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 10,
-  "matches_scored": 6,
-  "matches_open": 3,
+  "points_total": 14,
+  "matches_scored": 7,
+  "matches_open": 2,
   "hits": {
-    "exact": 0,
+    "exact": 1,
     "goal_diff": 2,
     "tendency": 2,
     "miss": 2
   },
   "shadow_points": {
     "most_probable": 15,
-    "elo_favorite": 9,
+    "elo_favorite": 13,
     "always_draw": 6,
     "llm_adjusted": 2
   },
   "shadow_matches": {
-    "most_probable": 6,
-    "elo_favorite": 6,
-    "always_draw": 6,
+    "most_probable": 7,
+    "elo_favorite": 7,
+    "always_draw": 7,
     "llm_adjusted": 1
   },
-  "brier_avg": 0.4477,
+  "brier_avg": 0.4434,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,12 +39,12 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 97.51,
-      "payout_total_eur": 90.13,
-      "profit_total_eur": -7.38,
-      "roi": -0.0757,
-      "bets_scored": 6,
-      "bets_won": 4,
+      "stake_total_eur": 107.72,
+      "payout_total_eur": 110.55,
+      "profit_total_eur": 2.83,
+      "roi": 0.0263,
+      "bets_scored": 7,
+      "bets_won": 5,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -384,7 +384,56 @@
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "kickoff_utc": "2026-12-20T14:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 4,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 4,
+        "always_draw": 0
+      },
+      "brier": 0.4177,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Freiburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 2.0,
+        "model_probability": 0.4412,
+        "implied_probability": 0.5,
+        "edge": -0.1176,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 10.21,
+          "payout_eur": 20.42,
+          "profit_eur": 10.21
+        }
+      }
     },
     {
       "home": "1. FC Union Berlin",
