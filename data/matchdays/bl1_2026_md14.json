@@ -1136,9 +1136,191 @@
       "home": "SC Freiburg",
       "away": "VfB Stuttgart",
       "kickoff_utc": "2026-12-20T14:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "0d092e5b9aa6c2799c6536d2fe8df4ca16877e33c57ac3a16e509ecc9edab431",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        2,
+        1
+      ],
+      "advance_tip": null,
+      "expected_points": 1.261,
+      "factors": {
+        "expected_goals": [
+          1.63,
+          1.19
+        ],
+        "probabilities": {
+          "home": 0.472,
+          "draw": 0.257,
+          "away": 0.27
+        },
+        "raw_probabilities": {
+          "home": 0.441,
+          "draw": 0.24,
+          "away": 0.319
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.474,
+          "draw": 0.258,
+          "away": 0.268,
+          "weight": 0.957
+        },
+        "home_advantage": 0.238,
+        "trained_on_matches": 735,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: SC Freiburg gegen VfB Stuttgart - Bundesliga",
+              "description": "14. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 15:30 Uhr. VfB Stuttgart spielt in Freiburg. Reporter: Michael Bollenbacher",
+              "published": "2026-12-20T15:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-vfb-stuttgart,audiostream-sc-freiburg-gegen-vfb-stuttgart-108.html"
+            },
+            {
+              "title": "Ab 15.30 Uhr live - Freiburg kann auf Platz zwei klettern",
+              "description": "Der SC Freiburg empfängt den VfB Stuttgart - und würde mit einem Sieg aufgrund der Dortmunder Niederlage auf Platz zwei überwintern.",
+              "published": "2026-12-20T10:43:25+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194275/sc-freiburg_vfb-stuttgart/liveticker"
+            },
+            {
+              "title": "Wackelt der Rekord? Bayern-Frauen treffen auf Angstgegner Cardoso",
+              "description": "Hamburger SV, erste Bundesliga, FC Bayern München, SC Freiburg, 1. FC Union Berlin, Frauen Fußball, Cardoso Esteban Rodolfo, FC 08 Homburg",
+              "published": "2026-12-20T10:27:23+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/wackelt-der-rekord-bayern-frauen-treffen-auf-angstgegner-cardoso-6b279761b95cbfb855acce8b"
+            },
+            {
+              "title": "Frauen des 1. FC Köln glänzen im letzten Spiel des Jahres",
+              "description": "Starker Jahresabschluss für die Frauen des 1. FC Köln: Gegen Aufsteiger VfB Stuttgart gelang ein souveräner Sieg.",
+              "published": "2026-12-19T14:11:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/regional/wdr/wdr-frauen-des-1-fc-koeln-glaenzen-im-letzten-spiel-des-jahres-100.html"
+            },
+            {
+              "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
+              "description": "1899 Hoffenheim, Bayer Leverkusen, Borussia Dortmund, FC Bayern München, VfL Wolfsburg, SC Freiburg, RB Leipzig, Eintracht Frankfurt, Werder Bremen, SV Elversberg, FC Augsburg 1907, VfB Stuttgart, 1. FC Köln, Mainz 05, Hamburger SV, SC Paderborn 07, FC Schalke, 1. FC Union Berlin, Borussia Mönchengladbach, erste Bundesliga, Spieltag 14",
+              "published": "2026-12-18T23:08:38+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 4
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 7
+            }
+          ],
+          "total_matches": 11,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2836,
+          "output_tokens": 354,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1509,
+              "output_tokens": 87
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1327,
+              "output_tokens": 267
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp: 2:1 für den Sport-Club, weil die Breisgauer daheim im Europa-Park-Stadion einfach den längeren Atem haben. Leichter Vorteil für Freiburg, mit knapp der Hälfte der Chancen auf einen Heimsieg, aber kein Freifahrtschein, denn die Roten aus Cannstatt bringen genug Wucht mit, um zumindest einmal einzunetzen. Ein Torfestival wird's eher nicht, aber auch kein müder Abnutzungskampf: Das Badisch-Schwäbische Derby verspricht Feuer auf den Rängen und ein Ergebnis, bei dem die Freiburger am Ende knapp, aber verdient die Nase vorn haben.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "SC Freiburg gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 22,
+        "odds_decimal": 2.0,
+        "model_probability": 0.4412,
+        "implied_probability": 0.5,
+        "edge": -0.1176,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "home",
+          "selection_label": "SC Freiburg gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 22,
+          "odds_decimal": 2.0,
+          "model_probability": 0.4412,
+          "implied_probability": 0.5,
+          "edge": -0.1176,
+          "expected_value_eur": -1.2,
+          "stake_eur": 10.21,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "a08f486301833f89052dbcad58368c48"
     },
     {
       "home": "1. FC Union Berlin",
