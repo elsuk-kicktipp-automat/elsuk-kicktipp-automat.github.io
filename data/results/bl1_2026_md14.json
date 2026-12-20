@@ -6,7 +6,7 @@
   "model_version": "dixon-coles-elo-3-market-llm-news",
   "points_total": 10,
   "matches_scored": 6,
-  "matches_open": 0,
+  "matches_open": 1,
   "hits": {
     "exact": 0,
     "goal_diff": 2,
@@ -379,6 +379,12 @@
           "profit_eur": 4.59
         }
       }
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "kickoff_utc": "2026-12-20T14:30:00Z",
+      "status": "sealed"
     }
   ]
 }

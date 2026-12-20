@@ -1131,6 +1131,14 @@
         }
       },
       "salt": "edc7d784d6c998ba05fdcf4917164324"
+    },
+    {
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "kickoff_utc": "2026-12-20T14:30:00Z",
+      "status": "sealed",
+      "hash": "0d092e5b9aa6c2799c6536d2fe8df4ca16877e33c57ac3a16e509ecc9edab431",
+      "paper_bet_status": "sealed"
     }
   ]
 }
