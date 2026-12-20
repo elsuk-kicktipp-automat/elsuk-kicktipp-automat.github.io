@@ -1326,9 +1326,191 @@
       "home": "1. FC Union Berlin",
       "away": "TSG Hoffenheim",
       "kickoff_utc": "2026-12-20T16:30:00Z",
-      "status": "sealed",
+      "status": "revealed",
       "hash": "ceb1f9d8aea48d793e648b71a3a788134d5f88effdb395844c4809201e573e56",
-      "paper_bet_status": "sealed"
+      "paper_bet_status": "sealed",
+      "tip": [
+        1,
+        2
+      ],
+      "advance_tip": null,
+      "expected_points": 1.373,
+      "factors": {
+        "expected_goals": [
+          1.32,
+          2.0
+        ],
+        "probabilities": {
+          "home": 0.243,
+          "draw": 0.226,
+          "away": 0.53
+        },
+        "raw_probabilities": {
+          "home": 0.307,
+          "draw": 0.253,
+          "away": 0.44
+        },
+        "elo": {
+          "home": null,
+          "away": null,
+          "beta": 0.0
+        },
+        "market": {
+          "home": 0.241,
+          "draw": 0.225,
+          "away": 0.535,
+          "weight": 0.957
+        },
+        "home_advantage": 0.238,
+        "trained_on_matches": 735,
+        "news_checked": 5,
+        "news_sources": {
+          "snippets": [
+            {
+              "title": "Live hören: 1. FC Union Berlin gegen TSG Hoffenheim - Bundesliga",
+              "description": "14. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 17:30 Uhr. TSG Hoffenheim spielt in Berlin.",
+              "published": "2026-12-20T17:15:00+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/fussball/bundesliga/1-fc-union-berlin-gegen-tsg-hoffenheim,audiostream-1-fc-union-berlin-gegen-tsg-hoffenheim-100.html"
+            },
+            {
+              "title": "Ab 14 Uhr live - Leipzig empfängt Hoffenheim",
+              "description": "Die TSG Hoffenheim ist in der Frauen-Bundesliga zuletzt etwas abgerutscht. In Leipzig sollten dringend drei Punkte her, um vorn dranzubleiben.",
+              "published": "2026-12-20T10:48:08+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306379/rb-leipzig_tsg-hoffenheim/liveticker"
+            },
+            {
+              "title": "Wackelt der Rekord? Bayern-Frauen treffen auf Angstgegner Cardoso",
+              "description": "Hamburger SV, erste Bundesliga, FC Bayern München, SC Freiburg, 1. FC Union Berlin, Frauen Fußball, Cardoso Esteban Rodolfo, FC 08 Homburg",
+              "published": "2026-12-20T10:27:23+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/wackelt-der-rekord-bayern-frauen-treffen-auf-angstgegner-cardoso-6b279761b95cbfb855acce8b"
+            },
+            {
+              "title": "Bayer Leverkusen: Elferpunkt-Zoff und Rot beim 4:1 gegen Frankfurt",
+              "description": "Fußball, 1. FC Union Berlin, 1899 Hoffenheim, Eintracht Frankfurt, Bayer Leverkusen, Aufmacher-Bereich, super-a-teaser",
+              "published": "2026-12-19T20:40:48+01:00",
+              "source": "bild",
+              "source_label": "BILD",
+              "url": "https://www.bild.de/sport/fussball/bayer-leverkusen-elferpunkt-zoff-und-rot-beim-4-1-gegen-frankfurt-6b2693008046f03a1d38d879"
+            },
+            {
+              "title": "Wehen Wiesbaden kassiert Last-Minute-Pleite in Hoffenheim",
+              "description": "Der SV Wehen Wiesbaden tut sich bei der Reserve der TSG Hoffenheim offensiv lange schwer. Als alles nach einem torlosen Unentschieden aussieht, schlagen die Gastgeber dann noch eiskalt zu.",
+              "published": "2026-12-19T16:17:47+01:00",
+              "source": "sportschau",
+              "source_label": "Sportschau",
+              "url": "https://www.sportschau.de/regional/hr/hr-3-liga-sv-wehen-wiesbaden-kassiert-last-minute-pleite-in-hoffenheim-100.html"
+            }
+          ],
+          "checked": 3,
+          "sources": [
+            {
+              "source": "kicker",
+              "label": "Kicker",
+              "checked": true,
+              "matches": 0
+            },
+            {
+              "source": "sportschau",
+              "label": "Sportschau",
+              "checked": true,
+              "matches": 3
+            },
+            {
+              "source": "bild",
+              "label": "BILD",
+              "checked": true,
+              "matches": 5
+            }
+          ],
+          "total_matches": 8,
+          "returned": 5,
+          "has_news": true
+        },
+        "llm_adjustment": null,
+        "llm_usage": {
+          "input_tokens": 2749,
+          "output_tokens": 327,
+          "calls": [
+            {
+              "zweck": "news",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1412,
+              "output_tokens": 73
+            },
+            {
+              "zweck": "begruendung",
+              "model": "claude-opus-5-5",
+              "input_tokens": 1337,
+              "output_tokens": 254
+            }
+          ]
+        },
+        "method_version": 9
+      },
+      "begruendung": "Mein Tipp für die Alte Försterei: 1:2, die Kraichgauer nehmen die drei Punkte mit nach Sinsheim. Hoffenheim kommt als klarer Favorit nach Köpenick, mit gut jedem zweiten Ausgang auf ihrer Seite, und die Gäste sollten im Schnitt zwei Treffer in den Kasten bringen. Die Eisernen werden sich vor ihrer rot-weißen Wand mit allem wehren, was die Wuhlheide hergibt, und ein Tor ist ihnen allemal zuzutrauen. Am Ende dürfte die Offensive der TSG aber ein Stück zu viel sein für die Köpenicker Abwehr.",
+      "begruendung_source": "llm",
+      "shadow_tips": {
+        "most_probable": [
+          1,
+          1
+        ],
+        "elo_favorite": [
+          2,
+          1
+        ],
+        "always_draw": [
+          1,
+          1
+        ]
+      },
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "away",
+        "selection_label": "TSG Hoffenheim gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 1.75,
+        "model_probability": 0.4396,
+        "implied_probability": 0.5714,
+        "edge": -0.2307,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "shadow_bets": {
+        "locker": {
+          "mode": "paper",
+          "variant": "locker",
+          "market": "h2h_90min",
+          "selection": "away",
+          "selection_label": "TSG Hoffenheim gewinnt",
+          "status": "recommended",
+          "source": "tipico_de",
+          "source_label": "Tipico",
+          "bookmaker_count": 23,
+          "odds_decimal": 1.75,
+          "model_probability": 0.4396,
+          "implied_probability": 0.5714,
+          "edge": -0.2307,
+          "expected_value_eur": -2.33,
+          "stake_eur": 10.12,
+          "staking_mode": "confidence",
+          "bankroll_eur": 1000.0
+        }
+      },
+      "salt": "8a173372c7832c7614a8f1843ad16f02"
     },
     {
       "home": "FC Schalke 04",
