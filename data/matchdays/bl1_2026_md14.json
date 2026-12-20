@@ -1139,6 +1139,14 @@
       "status": "sealed",
       "hash": "0d092e5b9aa6c2799c6536d2fe8df4ca16877e33c57ac3a16e509ecc9edab431",
       "paper_bet_status": "sealed"
+    },
+    {
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "kickoff_utc": "2026-12-20T16:30:00Z",
+      "status": "sealed",
+      "hash": "ceb1f9d8aea48d793e648b71a3a788134d5f88effdb395844c4809201e573e56",
+      "paper_bet_status": "sealed"
     }
   ]
 }
