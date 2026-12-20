@@ -4,28 +4,28 @@
   "matchday": 14,
   "stage": "14. Spieltag",
   "model_version": "dixon-coles-elo-3-market-llm-news",
-  "points_total": 16,
-  "matches_scored": 8,
-  "matches_open": 1,
+  "points_total": 20,
+  "matches_scored": 9,
+  "matches_open": 0,
   "hits": {
-    "exact": 1,
+    "exact": 2,
     "goal_diff": 2,
     "tendency": 3,
     "miss": 2
   },
   "shadow_points": {
     "most_probable": 15,
-    "elo_favorite": 13,
+    "elo_favorite": 17,
     "always_draw": 6,
     "llm_adjusted": 2
   },
   "shadow_matches": {
-    "most_probable": 8,
-    "elo_favorite": 8,
-    "always_draw": 8,
+    "most_probable": 9,
+    "elo_favorite": 9,
+    "always_draw": 9,
     "llm_adjusted": 1
   },
-  "brier_avg": 0.4293,
+  "brier_avg": 0.4415,
   "advance_points_total": 0,
   "advance_scored": 0,
   "paper_betting": {
@@ -39,12 +39,12 @@
   },
   "shadow_betting": {
     "locker": {
-      "stake_total_eur": 117.84,
-      "payout_total_eur": 128.26,
-      "profit_total_eur": 10.42,
-      "roi": 0.0884,
-      "bets_scored": 8,
-      "bets_won": 6,
+      "stake_total_eur": 122.84,
+      "payout_total_eur": 140.01,
+      "profit_total_eur": 17.17,
+      "roi": 0.1398,
+      "bets_scored": 9,
+      "bets_won": 7,
       "bankroll_start_eur": 1000.0
     }
   },
@@ -494,7 +494,56 @@
       "home": "FC Schalke 04",
       "away": "Borussia Mönchengladbach",
       "kickoff_utc": "2026-12-20T18:30:00Z",
-      "status": "revealed"
+      "status": "revealed",
+      "tip": [
+        2,
+        1
+      ],
+      "result": [
+        2,
+        1
+      ],
+      "points": 4,
+      "shadow_points": {
+        "most_probable": 0,
+        "elo_favorite": 4,
+        "always_draw": 0
+      },
+      "brier": 0.5389,
+      "paper_bet": {
+        "mode": "paper",
+        "market": "h2h_90min",
+        "selection": "home",
+        "selection_label": "FC Schalke 04 gewinnt",
+        "status": "skipped_no_value",
+        "source": "tipico_de",
+        "source_label": "Tipico",
+        "bookmaker_count": 23,
+        "odds_decimal": 2.35,
+        "model_probability": 0.2914,
+        "implied_probability": 0.4255,
+        "edge": -0.3151,
+        "expected_value_eur": -0.0,
+        "stake_eur": 0.0,
+        "max_stake_eur": 100.0,
+        "kelly_fraction": 0.0,
+        "applied_kelly_fraction": 0.25,
+        "bankroll_eur": 1000.0
+      },
+      "paper_bet_result": {
+        "outcome": "skipped",
+        "stake_eur": 0.0,
+        "payout_eur": 0.0,
+        "profit_eur": 0.0
+      },
+      "shadow_bet_results": {
+        "locker": {
+          "outcome": "won",
+          "stake_eur": 5.0,
+          "payout_eur": 11.75,
+          "profit_eur": 6.75
+        }
+      }
     }
   ]
 }
